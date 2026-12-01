@@ -37,7 +37,36 @@ async function main(args) {
   const [command, ...rest] = args;
   if (command === 'hook') { await hook(rest[0]); return; }
   if (!command || ['--help', '-h', 'help'].includes(command)) {
-    console.log('Usage: tells scan [paths...] [--json|--md] [--all] [--domain a,b] [--lang en] [--stdin --as file.ext] [--diff [ref]]\n       tells rules [--json] | explain <id> | brief init [--force]\n       tells registry add|list|check [--json] | judges [--json] | corpus <dir> [--json]');
+    console.log('Usage: tells scan [paths...] [--json|--md] [--all] [--domain a,b] [--lang en] [--stdin --as file.ext] [--diff [ref]]\n       tells rules [--json] | explain <id> | brief init [--force]\n       tells registry add|list|check [--json] | judges [--json] | corpus <dir> [--json]\n       tells shot <url-or-file> [--out dir] [--sizes 1440x900,390x844] [--json] [--timeout 30]\n       tells crossjudge <blind|reader|code> <paths...> [--with codex|agy|gemini] [--out file] [--timeout 300] [--reader "one line"]');
+    return;
+  }
+  if (command === 'shot' || command === 'crossjudge') {
+    const options = { paths: [] };
+    const values = new Set(command === 'shot' ? ['--out', '--sizes', '--timeout'] : ['--with', '--out', '--timeout', '--reader']);
+    for (let i = 0; i < rest.length; i++) {
+      const arg = rest[i];
+      if (arg === '--') { options.paths.push(...rest.slice(i + 1)); break; }
+      if (values.has(arg)) {
+        if (!rest[i + 1] || rest[i + 1].startsWith('--')) throw new Error(`Missing value for ${arg}`);
+        options[arg.slice(2)] = rest[++i];
+      } else if (arg === '--json' && command === 'shot') options.json = true;
+      else if (arg.startsWith('-')) throw new Error(`Unknown option: ${arg}`);
+      else options.paths.push(arg);
+    }
+    if (options.timeout !== undefined) {
+      options.timeout = Number(options.timeout);
+      if (!Number.isFinite(options.timeout) || options.timeout <= 0 || options.timeout * 1000 > 2147483647) throw new Error('--timeout must be a positive number of seconds (at most 2147483)');
+    }
+    if (command === 'shot') {
+      if (options.paths.length !== 1) throw new Error('Usage: tells shot <url-or-file> [--out dir] [--sizes 1440x900,390x844] [--json] [--timeout 30]');
+      const { shot, parseSizes, formatShot } = await import('../lib/shot.mjs');
+      const result = await shot({ ...options, target: options.paths[0], sizes: parseSizes(options.sizes) });
+      console.log(options.json ? JSON.stringify(result, null, 2) : formatShot(result));
+      if (result.findings.some(finding => finding.severity === 'strong')) process.exitCode = 1;
+    } else {
+      const { crossjudge } = await import('../lib/crossjudge.mjs');
+      console.log(await crossjudge({ ...options, kind: options.paths.shift() }));
+    }
     return;
   }
   const options = parseOptions(rest);
@@ -104,13 +133,8 @@ async function main(args) {
     else if (operation === 'list') console.log(['Project\tPath\tFonts\tColors', ...data.map(p => `${p.name}\t${p.path}\t${p.fonts.join(', ')}\t${p.colors.join(', ')}`)].join('\n'));
     else console.log(data.length ? data.map(r => `${r.project.name}\t${r.fonts.length} shared fonts\t${r.colors.length} near colors\t${r.project.path}`).join('\n') : 'No similar projects.');
   } else if (command === 'judges') {
-    const available = name => {
-      const suffixes = process.platform === 'win32' ? (process.env.PATHEXT || '.EXE;.CMD;.BAT').split(';') : [''];
-      return (process.env.PATH || '').split(path.delimiter).some(dir => suffixes.some(ext => {
-        try { const file = path.join(dir, name + ext); fs.accessSync(file, process.platform === 'win32' ? fs.constants.F_OK : fs.constants.X_OK); return fs.statSync(file).isFile(); } catch { return false; }
-      }));
-    };
-    const data = Object.fromEntries(['codex', 'agy', 'gemini'].map(name => [name, available(name)]));
+    const { detectJudges } = await import('../lib/executables.mjs');
+    const data = detectJudges();
     console.log(options.json ? JSON.stringify(data, null, 2) : Object.entries(data).map(([k, v]) => `${k}\t${v}`).join('\n'));
   } else if (command === 'corpus') {
     if (!options.paths.length) throw new Error('Usage: tells corpus <dir> [--json]');
@@ -131,6 +155,6 @@ async function main(args) {
 
 main(process.argv.slice(2)).catch(error => {
   if (process.argv[2] === 'hook') return;
-  console.error(`tells: ${error.message}`);
-  process.exitCode = 2;
+  console.error(`tells: ${error.message.replace(/[\r\n]+/g, ' ')}`);
+  process.exitCode = error.exitCode || 2;
 });

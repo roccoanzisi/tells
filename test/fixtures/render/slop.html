@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generic launch</title>
+<style>
+  body { margin: 0; background: white; color: #171717; font-family: Arial, sans-serif; }
+  main { padding: 40px 24px; text-align: center; }
+  .pill { display: inline-block; border-radius: 24px; padding: 8px 16px; background: #eee; }
+  h1 { font-size: 48px; margin: 12px 0; }
+  .gradient { background: linear-gradient(90deg, #9333ea, #2563eb); background-clip: text; -webkit-background-clip: text; color: transparent; }
+  .eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; margin-top: 30px; }
+  .cards { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  .card { width: 180px; height: 140px; padding: 20px; border-radius: 16px; background: #fafafa; box-shadow: 0 2px 6px #ccc; }
+  .icon { display: inline-block; font-size: 28px; }
+  .glass { backdrop-filter: blur(12px); }
+  .faint { color: #ccc; }
+  .wide { width: 800px; height: 20px; }
+</style>
+<main>
+  <div class="pill">New release</div>
+  <h1 class="gradient">Unlock your potential</h1>
+  <a href="#features">Get started</a> <button>Learn more</button>
+  <div class="eyebrow">Why choose us</div>
+  <h2 id="features">Everything you need</h2>
+  <div class="cards">
+    <article class="card"><span class="icon">🚀</span><h3>Launch faster</h3><p>Start today.</p></article>
+    <article class="card"><span class="icon">✨</span><h3>Work smarter</h3><p>See results.</p></article>
+    <article class="card"><span class="icon">💡</span><h3>Dream bigger</h3><p>Go further.</p></article>
+  </div>
+  <p class="faint">This paragraph has insufficient contrast.</p>
+  <div class="glass">A frosted surface</div>
+  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Crect width='20' height='20'/%3E%3C/svg%3E">
+  <div class="wide">A fixed-width section</div>
+</main>
+</html>
