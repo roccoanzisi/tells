@@ -43,3 +43,25 @@ competent with only mild tells. Recall over "everything a model wrote" is
 the wrong target and would push rules into flagging good text. Next: label
 the corpus (slop / mixed / fine) with blind judges and report recall on
 "slop" and flag rate on "fine" separately.
+
+## R2b / R2c — labeled metric, rendered UI, second model (2026-12-01)
+
+- Slop corpus labeled blind (Codex): 15 slop, 9 mixed, 9 fine. Metric is
+  now recall on labeled slop and flags on fine, reported apart.
+- New rules from what was missed: unfilled template fields, placeholder
+  install URLs, testimonials declared as data.
+- `tells shot`: real-browser screenshots (desktop/mobile) + computed-style
+  probe (fonts, palette, gradients, eyebrows, card grids, emoji icons,
+  contrast, overflow, alt). Caught the yoga landing's tracked-caps
+  eyebrows and identical cards, which source rules missed.
+- `tells crossjudge`: blind opinion from codex/agy/gemini. Verified with
+  codex on the yoga screenshots: "VERDICT: generic", 8/10 AI-looking.
+- JSX extraction fixed (class strings no longer read as visible text).
+
+| Metric | R2 partial | Now |
+|---|---|---|
+| Labeled slop caught | — | 13/15 (86.7%) |
+| Fine pieces wrongly flagged | — | 0/9 |
+| Human: strong per 10k words | 0.023 | 0.035 |
+| Human: files flagged | 3.6% | 3.6% |
+| Tests | 218 | 269 |
