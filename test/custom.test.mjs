@@ -18,6 +18,11 @@ import sectionDividers from '../lib/custom/sectionDividers.mjs';
 import uniformRhythm from '../lib/custom/uniformRhythm.mjs';
 import unsourcedStats from '../lib/custom/unsourcedStats.mjs';
 import fakeTestimonials from '../lib/custom/fakeTestimonials.mjs';
+import gradientText from '../lib/custom/gradientText.mjs';
+import eyebrowLabel from '../lib/custom/eyebrowLabel.mjs';
+import badgeAboveHeadline from '../lib/custom/badgeAboveHeadline.mjs';
+import identicalCards from '../lib/custom/identicalCards.mjs';
+import iconTileCards from '../lib/custom/iconTileCards.mjs';
 const segment = (text, scope = 'code') => ({ text, scope });
 
 test('em dash and bold thresholds are strict and report every member', () => {
@@ -90,4 +95,24 @@ test('copy matchers detect unsourced stats and fake testimonials in uitext', () 
   assert.equal(fakeTestimonials(segment('"Saved hours." — Sarah M., CTO  "Love it." — Carlos R., Founder', 'uitext')).length, 2);
   assert.equal(fakeTestimonials(segment('"Cut review time in half." — Elena Perez, VP of Product  "Shipped faster." — Marco Silva, Director', 'uitext')).length, 2);
   assert.equal(fakeTestimonials(segment('Reported by Dr. Alice Bennett in October 2024.', 'uitext')).length, 0);
+});
+test('UI custom matchers detect gradient text, eyebrow labels, badges, identical cards and icon tiles', () => {
+  assert.equal(gradientText(segment('bg-gradient-to-r from-teal-400 to-blue-500 bg-clip-text text-transparent', 'class')).length, 1);
+  assert.equal(gradientText(segment('.hero { background-clip: text; color: transparent; }', 'css')).length, 1);
+  assert.equal(gradientText(segment('text-zinc-900', 'class')).length, 0);
+
+  assert.equal(eyebrowLabel(segment('<span class="text-xs uppercase tracking-wider">Overview</span><h1>Queue</h1>', 'html')).length, 1);
+  assert.equal(eyebrowLabel(segment('.eyebrow { text-transform: uppercase; letter-spacing: 0.1em; }', 'css')).length, 1);
+  assert.equal(eyebrowLabel(segment('<span class="text-xs uppercase tracking-wider">Column</span><table></table>', 'html')).length, 0);
+
+  assert.equal(badgeAboveHeadline(segment('<span class="rounded-full px-3 py-1 text-xs bg-indigo-50 border">v2</span><h1>Title</h1>', 'html')).length, 1);
+  assert.equal(badgeAboveHeadline(segment('<span class="rounded-full px-3 py-1 text-xs bg-indigo-50">Tag</span><p>Body</p>', 'html')).length, 0);
+
+  const cards = '<div class="rounded-xl border p-6">1</div><div class="p-6 rounded-xl border">2</div><div class="border p-6 rounded-xl">3</div>';
+  assert.equal(identicalCards(segment(cards, 'html')).length, 1);
+  assert.equal(identicalCards(segment('<section class="rounded-2xl p-4">A</section><section class="rounded-2xl p-4">B</section><section class="rounded-2xl p-4">C</section>', 'html')).length, 0);
+
+  const tiles = '<div class="w-10 h-10 rounded-lg bg-blue-50 justify-center"></div><h3>One</h3><div class="w-10 h-10 rounded-lg bg-blue-50 justify-center"></div><h3>Two</h3><div class="w-10 h-10 rounded-lg bg-blue-50 justify-center"></div><h3>Three</h3>';
+  assert.equal(iconTileCards(segment(tiles, 'html')).length, 1);
+  assert.equal(iconTileCards(segment('<div class="w-10 h-10 rounded-lg bg-blue-50 justify-center"></div><h3>One</h3>', 'html')).length, 0);
 });

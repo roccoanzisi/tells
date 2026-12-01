@@ -2,129 +2,726 @@
   {
     "id": "ui.class.purpleBlue",
     "domain": "ui",
-    "langs": [
-      "*"
-    ],
+    "langs": ["*"],
     "scope": "class",
     "severity": "strong",
     "match": {
-      "regex": "(?=[^\\n]*\\bbg-gradient-to-r\\b)(?=[^\\n]*\\bfrom-purple-[\\w/]+)(?=[^\\n]*\\bto-blue-[\\w/]+)[^\\n]+",
+      "regex": "(?=[^\\n]*\\bbg-(?:gradient|linear)-to-[rblt]{1,2}\\b)(?=[^\\n]*\\bfrom-(?:purple|violet|indigo)-[\\w/]+)(?=[^\\n]*\\bto-(?:blue|indigo|cyan)-[\\w/]+)[^\\n]+",
       "flags": ""
     },
-    "message": "A familiar purple-to-blue gradient template.",
-    "fix": "Choose colors from the project material.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "message": "Default purple-to-blue gradient template.",
+    "fix": "Choose flat brand colors derived from the project referent.",
+    "fp": "Brand palettes built explicitly around violet and blue.",
+    "source": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
     "examples": {
-      "bad": [
-        "bg-gradient-to-r from-purple-500 to-blue-500"
-      ],
-      "good": [
-        "bg-red-800 text-white"
-      ]
+      "bad": ["bg-gradient-to-r from-purple-500 to-blue-500"],
+      "good": ["bg-stone-900 text-stone-50"]
     }
   },
   {
     "id": "ui.class.rounded",
     "domain": "ui",
-    "langs": [
-      "*"
-    ],
+    "langs": ["*"],
     "scope": "class",
     "severity": "weak",
     "match": {
-      "lexicon": [
-        "rounded-2xl"
-      ],
+      "lexicon": ["rounded-2xl"],
       "wholeWord": true,
       "caseInsensitive": true
     },
-    "message": "Repeated large rounding creates a generic card grid.",
-    "fix": "Choose a radius that suits the content hierarchy.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "message": "Repeated large border radius creates a uniform card-grid template.",
+    "fix": "Pick a corner radius scale matched to the content hierarchy.",
+    "fp": "Design systems whose component tokens standardize on 16px radii.",
+    "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
     "examples": {
-      "bad": [
-        "rounded-2xl p-6"
-      ],
-      "good": [
-        "border-b p-4"
-      ]
+      "bad": ["rounded-2xl p-6"],
+      "good": ["border-b p-4"]
     }
   },
   {
     "id": "ui.css.purpleBlue",
     "domain": "ui",
-    "langs": [
-      "*"
-    ],
+    "langs": ["*"],
     "scope": "css",
     "severity": "strong",
     "match": {
-      "regex": "linear-gradient\\([^;{}]*(?:purple|#(?:a855f7|9333ea|8b5cf6)|(?:270|271|280)(?:deg)?)[^;{}]*(?:blue|#(?:3b82f6|2563eb)|(?:217|220|240)(?:deg)?)[^;{}]*\\)",
+      "regex": "(?:linear|radial|conic)-gradient\\([^;{}]*(?:purple|violet|indigo|#(?:a855f7|9333ea|8b5cf6|7c3aed|6366f1|4f46e5)|(?:270|271|280)(?:deg)?)[^;{}]*(?:blue|indigo|#(?:3b82f6|2563eb)|(?:217|220|240)(?:deg)?)[^;{}]*\\)",
       "flags": "i"
     },
-    "message": "A familiar purple-to-blue gradient template.",
-    "fix": "Use project-specific colors and hierarchy.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "message": "Default purple-to-blue CSS gradient template.",
+    "fix": "Use flat project-specific colors and typographic hierarchy.",
+    "fp": "Brand assets with an explicit violet-blue identity.",
+    "source": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
     "examples": {
-      "bad": [
-        "background: linear-gradient(90deg, purple, blue);"
-      ],
-      "good": [
-        "background: linear-gradient(90deg, red, orange);"
-      ]
+      "bad": ["background: linear-gradient(90deg, #8b5cf6, #3b82f6);"],
+      "good": ["background: #faf7f2;"]
     }
   },
   {
     "id": "ui.css.inter",
     "domain": "ui",
-    "langs": [
-      "*"
-    ],
+    "langs": ["*"],
     "scope": "css",
     "severity": "weak",
     "match": {
-      "regex": "font-family\\s*:\\s*[\"']?Inter\\b",
+      "regex": "font-family\\s*:\\s*[\"']?(?:Inter|Geist|Space Grotesk)\\b",
       "flags": "i"
     },
-    "message": "Inter repeated across projects may reflect a default.",
-    "fix": "Choose typography for this material and audience.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "message": "Default AI template sans-serif repeated across unrelated projects.",
+    "fix": "Choose a typeface suited to the publication's voice and density.",
+    "fp": "Products that deliberately adopt Inter or Geist as their UI font.",
+    "source": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
     "examples": {
-      "bad": [
-        "font-family: Inter, sans-serif;"
-      ],
-      "good": [
-        "font-family: Georgia, serif;"
-      ]
+      "bad": ["font-family: Inter, sans-serif;"],
+      "good": ["font-family: 'Source Serif 4', Georgia, serif;"]
     }
   },
   {
     "id": "ui.html.emojiIcon",
     "domain": "ui",
-    "langs": [
-      "*"
-    ],
+    "langs": ["*"],
     "scope": "html",
     "severity": "weak",
     "match": {
-      "regex": "<(?:h[1-6]|(?:div|article)[^>]*class=[\"'][^\"']*card[^\"']*[\"'])[^>]*>\\s*(?:<[^>]+>\\s*)?\\p{Extended_Pictographic}",
+      "regex": "<(?:h[1-6]|(?:div|article)[^>]*class(?:Name)?=[\"'][^\"']*card[^\"']*[\"'])[^>]*>\\s*(?:<[^>]+>\\s*)?\\p{Extended_Pictographic}",
       "flags": "u"
     },
-    "message": "An emoji is being used as a generic section icon.",
-    "fix": "Use meaningful labels or artwork from the project.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "message": "Emoji used as a generic section or feature-card icon.",
+    "fix": "Use a coherent icon set, custom artwork, or plain text labels.",
+    "fp": "Social or playful consumer apps built around emoji communication.",
+    "source": "https://raw.githubusercontent.com/yetone/kill-ai-slop/main/skill/references/detection.md",
+    "examples": {
+      "bad": ["<h2>🚀 Launch</h2>"],
+      "good": ["<h2>Queue latency</h2>"]
+    }
+  },
+  {
+    "id": "ui.gradientText",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["class", "css"],
+    "severity": "weak",
+    "match": {
+      "custom": "gradientText",
+      "options": {}
+    },
+    "message": "Gradient-filled text substitutes decoration for typographic hierarchy.",
+    "fix": "Set headlines in one solid color and reserve contrast for interactive controls.",
+    "fp": "Brand wordmarks or chromatic campaign posters.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent"],
+      "good": ["text-zinc-900 font-semibold"]
+    }
+  },
+  {
+    "id": "ui.html.eyebrowLabel",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["html", "css"],
+    "severity": "weak",
+    "match": {
+      "custom": "eyebrowLabel",
+      "options": {}
+    },
+    "message": "Tiny tracked-uppercase eyebrow label stacked directly above a headline.",
+    "fix": "Fold the category into the headline or omit the decorative kicker.",
+    "fp": "Table headers, editorial section indexes, or nav group labels.",
+    "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+    "examples": {
+      "bad": ["<span class=\"text-xs uppercase tracking-widest text-amber-700\">Features</span><h1>Billing</h1>"],
+      "good": ["<h1>Billing exports and tax rules</h1>"]
+    }
+  },
+  {
+    "id": "ui.html.badgeAboveHeadline",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "custom": "badgeAboveHeadline",
+      "options": {}
+    },
+    "message": "Pill badge placed directly above the hero H1 repeats a SaaS template.",
+    "fix": "State the news inside the headline or below it where context belongs.",
+    "fp": "Linked release announcement banners with a real changelog link.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["<span class=\"rounded-full px-3 py-1 text-xs bg-amber-100 border\">New v2.0</span><h1>Manage invoices</h1>"],
+      "good": ["<h1>Manage invoices</h1><p>Version 2.0 adds batch CSV export.</p>"]
+    }
+  },
+  {
+    "id": "ui.html.identicalCards",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "custom": "identicalCards",
+      "options": {}
+    },
+    "message": "Three or more card elements repeat identical border, radius, and padding classes.",
+    "fix": "Vary layout hierarchy or use a simpler list/table when items share structure.",
+    "fp": "Catalog grids rendered from real uniform product entries.",
+    "source": "https://raw.githubusercontent.com/Laith0003/ux-skill/HEAD/data/anti-patterns.json",
+    "examples": {
+      "bad": ["<div class=\"rounded-xl border p-6\">A</div><div class=\"rounded-xl border p-6\">B</div><div class=\"rounded-xl border p-6\">C</div>"],
+      "good": ["<ul class=\"divide-y\"><li>A</li><li>B</li><li>C</li></ul>"]
+    }
+  },
+  {
+    "id": "ui.html.iconTileCards",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "custom": "iconTileCards",
+      "options": {}
+    },
+    "message": "Three or more feature cards stack a tinted rounded icon box above a heading.",
+    "fix": "Vary presentation, drop decorative icons, or lead with real interface previews.",
+    "fp": "Feature catalogs with distinct, domain-specific iconography.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
       "bad": [
-        "<h2>🚀 Launch</h2>"
+        "<div class=\"w-10 h-10 rounded-lg bg-blue-50 flex justify-center\">1</div><h3>Fast</h3><div class=\"w-10 h-10 rounded-lg bg-blue-50 flex justify-center\">2</div><h3>Safe</h3><div class=\"w-10 h-10 rounded-lg bg-blue-50 flex justify-center\">3</div><h3>Simple</h3>"
       ],
-      "good": [
-        "<h2>Queue latency</h2>"
-      ]
+      "good": ["<section><h3>Batch CSV import</h3><p>Parses 10,000 rows locally.</p></section>"]
+    }
+  },
+  {
+    "id": "ui.class.glowBlob",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["class", "css"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?=[^\\n]*\\bblur-(?:2xl|3xl|\\[\\d{2,3}px\\]))(?=[^\\n]*\\brounded-full\\b)[^\\n]+|filter\\s*:\\s*blur\\(\\s*(?:[4-9]\\d|\\d{3,})px",
+      "flags": "i"
+    },
+    "message": "Large blurred background orb adds generic aurora atmosphere.",
+    "fix": "Remove decorative blur blobs and rely on clear spacing and surface contrast.",
+    "fp": "Creative installations or photography overlays.",
+    "source": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
+    "examples": {
+      "bad": ["absolute -top-24 w-96 h-96 rounded-full blur-3xl bg-purple-500/20"],
+      "good": ["bg-stone-100 border-b border-stone-200"]
+    }
+  },
+  {
+    "id": "ui.class.glassmorphism",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["class", "css"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:\\bbackdrop-blur(?:-\\w+)?\\b[^\\n]*\\bbg-[\\w-]+/\\d+\\b|\\bbackdrop-filter\\s*:\\s*blur\\()",
+      "flags": "i"
+    },
+    "message": "Frosted-glass backdrop blur applied as default card chrome.",
+    "fix": "Reserve backdrop blur for overlays floating over moving imagery.",
+    "fp": "Sticky navigation bars floating over full-bleed photography.",
+    "source": "https://raw.githubusercontent.com/yetone/kill-ai-slop/main/skill/references/detection.md",
+    "examples": {
+      "bad": ["backdrop-blur-md bg-white/10 border border-white/20"],
+      "good": ["bg-white border border-stone-200"]
+    }
+  },
+  {
+    "id": "ui.class.statusDot",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "class",
+    "severity": "weak",
+    "match": {
+      "regex": "(?=[^\\n]*\\brounded-full\\b)(?=[^\\n]*\\b(?:h|w|size)-(?:1\\.5|2|2\\.5|3)\\b)(?=[^\\n]*\\banimate-(?:pulse|ping)\\b)[^\\n]+",
+      "flags": ""
+    },
+    "message": "Pulsing colored status dot fakes live telemetry.",
+    "fix": "Show a pulsing indicator only when backed by an active connection or stream.",
+    "fp": "Real WebSocket or health-check status indicators.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["w-2 h-2 rounded-full bg-emerald-500 animate-pulse"],
+      "good": ["text-xs text-stone-600"]
+    }
+  },
+  {
+    "id": "ui.class.sideTabAccent",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["class", "css"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:(?=[^\\n]*\\bborder-l-(?:4|8|\\[[3-8]px\\])\\b)(?=[^\\n]*\\brounded-)[^\\n]+|border-left\\s*:\\s*[3-8]px\\s+solid\\b)",
+      "flags": "i"
+    },
+    "message": "Thick colored left-edge accent stripe applied to rounded cards.",
+    "fix": "Use a plain border or callout rule only for genuine alerts or quotations.",
+    "fp": "Callout alerts or blockquotes with semantic status colors.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["rounded-lg border-l-4 border-indigo-500 p-4"],
+      "good": ["border border-stone-300 p-4"]
+    }
+  },
+  {
+    "id": "ui.class.ghostCard",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "class",
+    "severity": "weak",
+    "match": {
+      "regex": "(?=[^\\n]*\\bborder\\b)(?=[^\\n]*\\bshadow-(?:xl|2xl)\\b)(?=[^\\n]*\\brounded-)[^\\n]+",
+      "flags": ""
+    },
+    "message": "Hairline border combined with wide soft shadow creates redundant card framing.",
+    "fix": "Choose either a crisp border or subtle elevation, not both together.",
+    "fp": "Floating popovers or menus requiring contrast over dark surfaces.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["rounded-xl border border-gray-200 shadow-2xl p-6"],
+      "good": ["rounded-md border border-stone-200 p-6"]
+    }
+  },
+  {
+    "id": "ui.class.transitionAll",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["class", "css"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:\\btransition-all\\b|transition\\s*:\\s*all\\b)",
+      "flags": "i"
+    },
+    "message": "'transition-all' animates layout properties indiscriminately.",
+    "fix": "Animate only specific GPU-composited properties like transform or opacity.",
+    "fp": "Simple interactive prototypes with no layout shifts.",
+    "source": "https://raw.githubusercontent.com/nyrthoughts/anti-slop-design/main/scripts/lint-tells.sh",
+    "examples": {
+      "bad": ["transition-all duration-300 hover:bg-stone-100"],
+      "good": ["transition-colors duration-150 hover:bg-stone-100"]
+    }
+  },
+  {
+    "id": "ui.class.hoverScale",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "class",
+    "severity": "weak",
+    "match": {
+      "regex": "\\bhover:(?:scale-10[2-9]|scale-110|-translate-y-[1-4])\\b",
+      "flags": ""
+    },
+    "message": "Hover lift or scale on static containers adds false interactive affordance.",
+    "fix": "Reserve hover transforms for clickable links and action cards.",
+    "fp": "Interactive gallery thumbnails or selectable item cards.",
+    "source": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
+    "examples": {
+      "bad": ["p-6 rounded-xl hover:scale-105 hover:-translate-y-1"],
+      "good": ["p-6 border border-stone-200"]
+    }
+  },
+  {
+    "id": "ui.class.centeredFullscreenHero",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "class",
+    "severity": "weak",
+    "match": {
+      "regex": "(?=[^\\n]*\\bmin-h-screen\\b)(?=[^\\n]*\\btext-center\\b)(?=[^\\n]*\\bjustify-center\\b)[^\\n]+",
+      "flags": ""
+    },
+    "message": "Full-viewport centered hero pushes primary content below the fold.",
+    "fix": "Size the hero to its content and align copy to a clear grid.",
+    "fp": "Single-purpose event announcements or centered login screens.",
+    "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
+    "examples": {
+      "bad": ["min-h-screen flex flex-col items-center justify-center text-center px-6"],
+      "good": ["py-16 max-w-5xl mx-auto px-6"]
+    }
+  },
+  {
+    "id": "ui.css.neonGlow",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["class", "css"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:(?:shadow|drop-shadow)-\\[0_0_\\d+px|box-shadow\\s*:\\s*0\\s+0\\s+(?:1[5-9]|[2-9]\\d|\\d{3,})px[^;\\n]*(?:#|rgba?\\(|hsla?\\())",
+      "flags": "i"
+    },
+    "message": "Heavy neon box-shadow glow repeats dark-mode SaaS cliché.",
+    "fix": "Use subtle elevation or crisp 1px borders instead of glowing halos.",
+    "fp": "Game UIs or hardware status indicators.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["box-shadow: 0 0 24px rgba(139, 92, 246, 0.5);"],
+      "good": ["border: 1px solid #d6d3d1;"]
+    }
+  },
+  {
+    "id": "ui.css.bounceEasing",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "css",
+    "severity": "weak",
+    "match": {
+      "regex": "cubic-bezier\\(\\s*[-\\d.]+\\s*,\\s*(?:-[\\d.]+|1\\.[1-9]\\d*|[2-9][\\d.]*)\\s*,\\s*[-\\d.]+\\s*,\\s*(?:-[\\d.]+|1\\.[1-9]\\d*|[2-9][\\d.]*)\\s*\\)",
+      "flags": "i"
+    },
+    "message": "Overshooting bounce/elastic easing distracts in routine UI transitions.",
+    "fix": "Use a restrained ease-out curve for functional interface motion.",
+    "fp": "Playful games or physics-driven interactive canvases.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1.2);"],
+      "good": ["transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);"]
+    }
+  },
+  {
+    "id": "ui.css.magicZIndex",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["class", "css"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:z-index\\s*:\\s*9{3,}|\\bz-\\[9{3,}\\])",
+      "flags": "i"
+    },
+    "message": "Arbitrary high z-index (999/9999) bypasses stacking context discipline.",
+    "fix": "Define a small named z-index scale or isolate stacking contexts.",
+    "fp": "Third-party portal overrides.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["z-index: 9999;"],
+      "good": ["z-index: var(--z-modal);"]
+    }
+  },
+  {
+    "id": "ui.css.decorativeTexture",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["css", "html"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:repeating-(?:linear|radial)-gradient|<feTurbulence\\b)",
+      "flags": "i"
+    },
+    "message": "Repeating stripe gradient or noise SVG overlay used as Wave 2 surface filler.",
+    "fix": "Remove decorative surface noise unless grounded in the project's visual medium.",
+    "fp": "Print-inspired editorial publications or analog photography portfolios.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["background-image: repeating-linear-gradient(45deg, #0001 0 1px, transparent 1px 8px);"],
+      "good": ["background-color: #ffffff;"]
+    }
+  },
+  {
+    "id": "ui.css.wave2Serif",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["css", "html", "class"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:\\b(?:Fraunces|Instrument Serif|DM Serif Display|Playfair Display|Newsreader|Cormorant Garamond)\\b|(?=[^\\n]*\\bfont-serif\\b)(?=[^\\n]*\\bitalic\\b)(?=[^\\n]*\\btext-(?:5xl|6xl|7xl|8xl|9xl)\\b)[^\\n]+)",
+      "flags": ""
+    },
+    "message": "Wave 2 stock display serif or oversized italic serif hero headline.",
+    "fix": "Verify the typeface fits the brand rather than serving as an anti-Inter default.",
+    "fp": "Editorial publications, literary journals, or hospitality brands.",
+    "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
+    "examples": {
+      "bad": ["font-family: 'Instrument Serif', Georgia, serif;"],
+      "good": ["font-family: 'IBM Plex Sans', system-ui, sans-serif;"]
+    }
+  },
+  {
+    "id": "ui.wave2.warmCream",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["css", "html"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:#(?:f4f1ea|faf8f5|fdfbf7|f5f0e6)\\b[^\\n]{0,200}#(?:d97757|c86446)|#(?:d97757|c86446)\\b[^\\n]{0,200}#(?:f4f1ea|faf8f5|fdfbf7|f5f0e6))",
+      "flags": "i"
+    },
+    "message": "Wave 2 warm-cream and terracotta palette combination repeated across domains.",
+    "fix": "Derive surface and accent colors from the actual product subject.",
+    "fp": "Ceramics, bakery, or hospitality brands built around clay and paper tones.",
+    "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+    "examples": {
+      "bad": ["background: #f4f1ea; color: #d97757;"],
+      "good": ["background: #ffffff; color: #1f2937;"]
+    }
+  },
+  {
+    "id": "ui.html.fakeBrowserChrome",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": "bg-red-\\d{3}[^>]*>[\\s\\S]{0,200}?bg-yellow-\\d{3}[^>]*>[\\s\\S]{0,200}?bg-green-\\d{3}",
+      "flags": ""
+    },
+    "message": "Hand-drawn macOS traffic-light window chrome wraps a mocked preview.",
+    "fix": "Show a real product screenshot or minimal border without fake window dots.",
+    "fp": "Developer tools documenting desktop window controls.",
+    "source": "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md",
+    "examples": {
+      "bad": ["<span class=\"w-3 h-3 rounded-full bg-red-500\"></span><span class=\"w-3 h-3 rounded-full bg-yellow-500\"></span><span class=\"w-3 h-3 rounded-full bg-green-500\"></span>"],
+      "good": ["<img src=\"/screenshots/ledger.png\" alt=\"Monthly ledger view\" />"]
+    }
+  },
+  {
+    "id": "ui.html.decorativeNumbering",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": ">\\s*01\\.?\\s*<[\\s\\S]{0,600}?>\\s*02\\.?\\s*<",
+      "flags": ""
+    },
+    "message": "Decorative '01 / 02 / 03' index labels simulate editorial structure.",
+    "fix": "Let headings and ordered steps carry sequence without ornamental numerals.",
+    "fp": "Real numbered chapters, timelines, or sequential installation steps.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["<span>01</span><h3>Connect</h3><span>02</span><h3>Sync</h3>"],
+      "good": ["<ol><li>Connect your bank feed</li><li>Verify column mapping</li></ol>"]
+    }
+  },
+  {
+    "id": "ui.html.coloredHeadlineWord",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": "<h1\\b[^>]*>[^<]*<span\\b[^>]*class(?:Name)?=[\"'{\\u0060][^\"'\\u0060]*\\b(?:text-(?:purple|violet|indigo|blue|emerald|amber|rose)-\\d{3}|text-primary|bg-clip-text)",
+      "flags": ""
+    },
+    "message": "Single accent-colored word inside the hero headline follows a landing-page cliché.",
+    "fix": "Set the headline in one color and use concise wording for emphasis.",
+    "fp": "Brand wordmarks where two-tone color is part of the logo.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["<h1>Ship faster with <span class=\"text-indigo-500\">confidence</span></h1>"],
+      "good": ["<h1>Ship payroll batches on schedule</h1>"]
+    }
+  },
+  {
+    "id": "ui.html.genericAlt",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": "\\balt\\s*=\\s*[\"'](?:image|img|photo|picture|screenshot|logo|icon|banner)[\"']",
+      "flags": "i"
+    },
+    "message": "Generic alt text gives screen-reader users no description of the image.",
+    "fix": "Describe what the image depicts, or use alt=\"\" for purely decorative assets.",
+    "fp": "Placeholders during early wireframing before assets are supplied.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["<img src=\"hero.png\" alt=\"screenshot\" />"],
+      "good": ["<img src=\"hero.png\" alt=\"Invoice approval queue showing 3 pending items\" />"]
+    }
+  },
+  {
+    "id": "ui.html.placeholderImg",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": "(?:placehold\\.co|via\\.placeholder\\.com|picsum\\.photos)",
+      "flags": "i"
+    },
+    "message": "External placeholder image URL left in markup.",
+    "fix": "Replace with a real project asset or an explicit local placeholder slot.",
+    "fp": "Wireframe demos explicitly marked as unfinished prototypes.",
+    "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
+    "examples": {
+      "bad": ["<img src=\"https://placehold.co/600x400\" alt=\"Preview\" />"],
+      "good": ["<img src=\"/images/workshop-bench.jpg\" alt=\"Woodshop assembly bench\" />"]
+    }
+  },
+  {
+    "id": "ui.html.marquee",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["html", "class", "css"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:\\banimate-marquee\\b|@keyframes\\s+marquee\\b|<marquee\\b)",
+      "flags": "i"
+    },
+    "message": "Auto-scrolling marquee ticker distracts and hides items without pause controls.",
+    "fix": "Display partner logos or updates statically, or add a pause control.",
+    "fp": "Live financial tickers with explicit pause/stop accessibility controls.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["<div class=\"flex animate-marquee gap-8\">Logos</div>"],
+      "good": ["<ul class=\"flex flex-wrap gap-6\"><li>Logo</li></ul>"]
+    }
+  },
+  {
+    "id": "ui.html.avatarStack",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": "-space-x-[2-4][^>]*>[\\s\\S]{0,400}?rounded-full[\\s\\S]{0,400}?rounded-full[\\s\\S]{0,400}?rounded-full",
+      "flags": ""
+    },
+    "message": "Overlapping avatar stack used as generic social-proof decoration.",
+    "fix": "Show real named contributors or drop the decorative avatar cluster.",
+    "fp": "Document collaborators or active workspace members.",
+    "source": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
+    "examples": {
+      "bad": ["<div class=\"flex -space-x-3\"><img class=\"rounded-full\" /><img class=\"rounded-full\" /><img class=\"rounded-full\" /></div>"],
+      "good": ["<p>Reviewed by three external auditors in May 2026.</p>"]
+    }
+  },
+  {
+    "id": "ui.html.bentoGrid",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": "\\bgrid\\b[^>]{0,120}>[\\s\\S]{0,400}?\\b(?:col|row)-span-[2-4]\\b[\\s\\S]{0,400}?\\b(?:col|row)-span-[2-4]\\b",
+      "flags": ""
+    },
+    "message": "Asymmetric bento grid spans used as a generic marketing layout.",
+    "fix": "Let content hierarchy determine layout instead of forcing multi-span boxes.",
+    "fp": "Operational dashboards or media galleries with varying widget density.",
+    "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
+    "examples": {
+      "bad": ["<div class=\"grid grid-cols-3 gap-4\"><div class=\"col-span-2\">A</div><div class=\"row-span-2\">B</div></div>"],
+      "good": ["<div class=\"space-y-6\"><article>A</article><article>B</article></div>"]
+    }
+  },
+  {
+    "id": "ui.css.decorativeGrid",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["css", "class"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:background-size\\s*:\\s*\\d+px\\s+\\d+px[^}]*linear-gradient|linear-gradient[^}]*background-size\\s*:\\s*\\d+px\\s+\\d+px|\\bbg-grid(?:-\\w+)?\\b|bg-\\[linear-gradient\\(to_right)",
+      "flags": "i"
+    },
+    "message": "Decorative grid-line background repeats a generic developer-tool motif.",
+    "fix": "Remove decorative background grids unless they represent a real coordinate canvas.",
+    "fp": "CAD editors, graphing tools, or map viewports.",
+    "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
+    "examples": {
+      "bad": ["bg-[linear-gradient(to_right,#80808012_1px,transparent_1px)]"],
+      "good": ["bg-stone-50"]
+    }
+  },
+  {
+    "id": "ui.class.indigoAccent",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "class",
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:bg|text|ring|border)-(?:indigo|violet|purple)-(?:500|600)\\b",
+      "flags": ""
+    },
+    "message": "Default Tailwind indigo/violet/purple accent repeated across templates.",
+    "fix": "Choose accent colors derived from the project's brand or domain palette.",
+    "fp": "Products whose brand identity intentionally uses indigo or violet.",
+    "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
+    "examples": {
+      "bad": ["bg-indigo-600 text-white hover:bg-indigo-500"],
+      "good": ["bg-emerald-800 text-white hover:bg-emerald-900"]
+    }
+  },
+  {
+    "id": "ui.html.googleFont",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["html", "code"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:fonts\\.googleapis\\.com/css2\\?[^\"'\\s>]*family=(?:Inter|Geist|Space\\+Grotesk|Playfair\\+Display|Instrument\\+Serif|Fraunces|DM\\+Serif)|from\\s+[\"']next/font/google[\"'][^;\\n]*(?:Inter|Geist|Space_Grotesk|Playfair_Display|Instrument_Serif|Fraunces))",
+      "flags": ""
+    },
+    "message": "Stock Wave 1/Wave 2 Google Font import repeated across generated pages.",
+    "fix": "Verify the typeface was chosen for the project's reading density and tone.",
+    "fp": "Applications that intentionally standardize on these fonts.",
+    "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
+    "examples": {
+      "bad": ["<link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap\" rel=\"stylesheet\" />"],
+      "good": ["<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap\" rel=\"stylesheet\" />"]
+    }
+  },
+  {
+    "id": "ui.html.pricingPopular",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": "(?:\\bFree\\b|\\bStarter\\b|\\bBasic\\b)[\\s\\S]{0,2000}\\b(?:Most Popular|Más popular|Mais popular)\\b[\\s\\S]{0,2000}\\bEnterprise\\b",
+      "flags": "i"
+    },
+    "message": "Three-tier Free/Pro/Enterprise pricing template with a 'Most Popular' badge.",
+    "fix": "Match pricing structure and tier names to the actual product billing model.",
+    "fp": "Real SaaS products operating a three-tier Pro/Enterprise model.",
+    "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
+    "examples": {
+      "bad": ["<section><div>Free</div><div><span>Most Popular</span>Pro</div><div>Enterprise</div></section>"],
+      "good": ["<section><div>Pay as you go: $0.02 per invoice</div></section>"]
+    }
+  },
+  {
+    "id": "ui.code.lucideSparkles",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["code", "html"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\{[^}\\n]*\\b(?:Sparkles|Zap|Rocket|Brain)\\b[^}\\n]*\\}\\s*from\\s*[\"']lucide-react[\"']|<Sparkles\\b",
+      "flags": ""
+    },
+    "message": "Generic Sparkles/Zap/Rocket/Brain icon trope used as AI decoration.",
+    "fix": "Use domain-specific icons tied to concrete actions or drop decorative icons.",
+    "fp": "Rocketry, electrical telemetry, or literal spark indicators.",
+    "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
+    "examples": {
+      "bad": ["import { Sparkles, Rocket, Zap } from 'lucide-react';"],
+      "good": ["import { Download, FileSpreadsheet } from 'lucide-react';"]
+    }
+  },
+  {
+    "id": "ui.wave2.creamSerifTerracotta",
+    "domain": "ui",
+    "langs": ["*"],
+    "scope": ["html", "css"],
+    "severity": "strong",
+    "match": {
+      "regex": "(?:Fraunces|Instrument[+ ]Serif|Playfair[+ ]Display|Newsreader|DM[+ ]Serif|Cormorant)[\\s\\S]{0,6000}(?:#(?:f4f1ea|faf8f5|fdfbf7|f5f0e6|f9f6f0)|\\bbg-(?:amber|stone|orange)-50\\b)[\\s\\S]{0,6000}(?:#(?:d97757|c86446|c2410c|e07a5f)\\b|\\b(?:text|bg)-(?:orange|amber)-[67]00\\b)|#(?:f4f1ea|faf8f5|fdfbf7|f5f0e6|f9f6f0)[\\s\\S]{0,6000}(?:Fraunces|Instrument[+ ]Serif|Playfair[+ ]Display|Newsreader|DM[+ ]Serif|Cormorant)[\\s\\S]{0,6000}(?:#(?:d97757|c86446|c2410c|e07a5f)\\b|\\b(?:text|bg)-(?:orange|amber)-[67]00\\b)|#(?:d97757|c86446|e07a5f)\\b[\\s\\S]{0,6000}(?:Fraunces|Instrument[+ ]Serif|Playfair[+ ]Display|Newsreader|DM[+ ]Serif|Cormorant)",
+      "flags": "i"
+    },
+    "message": "Wave 2 convergence kit: warm cream surface, display serif headline, and terracotta accent.",
+    "fix": "Verify that the palette and serif pairing reflect this specific brand rather than an anti-Inter preset.",
+    "fp": "Artisanal ceramics, print editorial, or bakery brands explicitly grounded in these materials.",
+    "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+    "examples": {
+      "bad": ["<style>body{background:#f4f1ea;font-family:'Instrument Serif',serif;color:#d97757}</style>"],
+      "good": ["<style>body{background:#ffffff;font-family:'IBM Plex Sans',sans-serif;color:#111827}</style>"]
     }
   }
 ]
