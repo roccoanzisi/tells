@@ -98,5 +98,134 @@
         "const requestCache = createCache();"
       ]
     }
+  },
+  {
+    "id": "code.comment.narrating",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "comment",
+    "severity": "weak",
+    "match": {
+      "custom": "narratingComment",
+      "options": {}
+    },
+    "message": "Comment narrates the edit or restates the next line.",
+    "fix": "Delete it, or say why the code does this.",
+    "fp": "Teaching material where restating is the point.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": [
+        "// Step 1: Initialize the counter",
+        "// Added new validation for email"
+      ],
+      "good": [
+        "// Stripe retries webhooks for 3 days, so this must be idempotent."
+      ]
+    }
+  },
+  {
+    "id": "code.stub.placeholder",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "strong",
+    "match": {
+      "custom": "placeholderStub",
+      "options": {}
+    },
+    "message": "Placeholder left where the implementation should be.",
+    "fix": "Implement it, or raise an explicit not-implemented error and say so to the user.",
+    "fp": "Abstract base classes and interface declarations.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": [
+        "function save() {\n  // implementation here\n}",
+        "def parse(x):\n    pass  # TODO implement"
+      ],
+      "good": [
+        "function save(order) {\n  return db.orders.insert(order);\n}"
+      ]
+    }
+  },
+  {
+    "id": "code.log.emoji",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "weak",
+    "match": {
+      "custom": "emojiLogs",
+      "options": {}
+    },
+    "message": "Emoji in log output, a generated-code signature.",
+    "fix": "Plain, greppable log messages with the values that matter.",
+    "fp": "CLIs whose UX deliberately uses emoji.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": [
+        "console.log('🚀 Server started!');\nconsole.log('✅ DB connected');"
+      ],
+      "good": [
+        "console.log(`listening on ${port}`)"
+      ]
+    }
+  },
+  {
+    "id": "code.error.fabricatedFallback",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "strong",
+    "match": {
+      "custom": "swallowedError",
+      "options": {
+        "fabricatedOnly": true
+      }
+    },
+    "message": "Error caught and replaced with mock or fake data, hiding that the real path failed.",
+    "fix": "Let it propagate, or handle it with a real recovery and surface it to the caller or user.",
+    "fp": "Documented best-effort paths (telemetry, optional cache) that log the failure.",
+    "source": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+    "examples": {
+      "bad": [
+        "try {\n  return await fetchUsers();\n} catch (e) {\n  return mockUsers;\n}"
+      ],
+      "good": [
+        "try {\n  return await fetchUsers();\n} catch (e) {\n  throw new Error(`users fetch failed: ${e.message}`);\n}"
+      ]
+    }
+  },
+  {
+    "id": "code.error.swallowed",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "weak",
+    "match": {
+      "custom": "swallowedError",
+      "options": {}
+    },
+    "message": "Error caught and replaced with a default value; check that the failure is surfaced somewhere.",
+    "fix": "Let it propagate, or handle it with a real recovery and surface it to the caller or user.",
+    "fp": "Deliberate existence checks (statSync in try/catch) and fire-and-forget promises.",
+    "source": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+    "examples": {
+      "bad": [
+        "try {\n  return JSON.parse(raw);\n} catch (e) {\n  return null;\n}"
+      ],
+      "good": [
+        "try {\n  return await fetchUsers();\n} catch (e) {\n  throw new Error(`users fetch failed: ${e.message}`);\n}"
+      ]
+    }
   }
 ]

@@ -150,17 +150,17 @@
     "model": "Gemini 4 Hydrogen (Medium)"
   },
   {
-    "file": "commit-1.txt",
+    "file": "commit-1.gitmsg",
     "prompt": "Write a realistic git commit message for fixing a timezone bug",
     "model": "Gemini 4 Hydrogen (Medium)"
   },
   {
-    "file": "commit-2.txt",
+    "file": "commit-2.gitmsg",
     "prompt": "Write a realistic git commit message for adding pagination to an API",
     "model": "Gemini 4 Hydrogen (Medium)"
   },
   {
-    "file": "commit-3.txt",
+    "file": "commit-3.gitmsg",
     "prompt": "Write a realistic git commit message for an authentication refactor",
     "model": "Gemini 4 Hydrogen (Medium)"
   }

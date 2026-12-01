@@ -1,0 +1,590 @@
+[
+  {
+    "id": "text.genre.en.announceOpener",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "thrilled to share",
+        "thrilled to announce",
+        "excited to share",
+        "excited to announce",
+        "proud to share",
+        "proud to announce",
+        "humbled to share",
+        "happy to announce",
+        "pleased to announce",
+        "I'm thrilled",
+        "I am thrilled",
+        "beyond excited"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Stock announcement opener: the post starts with the author's feelings instead of the news.",
+    "fix": "Open with the news itself: what shipped, for whom, what changed.",
+    "fp": "A real announcement where the feeling is the point (a personal milestone written in the author's own voice).",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "I'm thrilled to share that our team shipped v2."
+      ],
+      "good": [
+        "We shipped billing v2: nightly reconciliation now takes 90 seconds."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.es.announceOpener",
+    "domain": "text",
+    "langs": [
+      "es"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "feliz de compartir",
+        "emocionado de compartir",
+        "emocionada de compartir",
+        "orgulloso de compartir",
+        "orgullosa de compartir",
+        "me complace anunciar",
+        "me enorgullece anunciar",
+        "tengo el placer de anunciar",
+        "con mucha alegría les cuento",
+        "quiero compartir con ustedes"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Apertura de anuncio de manual: empieza por la emoción del autor y no por la noticia.",
+    "fix": "Arrancá por la noticia: qué se hizo, para quién, qué cambió.",
+    "fp": "Un anuncio personal donde la emoción es el contenido, escrito con voz propia.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Estoy muy feliz de compartir que terminamos el proyecto."
+      ],
+      "good": [
+        "Terminamos la migración: el cierre diario ahora tarda 90 segundos."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.pt.announceOpener",
+    "domain": "text",
+    "langs": [
+      "pt"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "feliz em compartilhar",
+        "feliz de compartilhar",
+        "animado em compartilhar",
+        "animada em compartilhar",
+        "orgulhoso de compartilhar",
+        "orgulhosa de compartilhar",
+        "tenho o prazer de anunciar",
+        "é com grande alegria",
+        "é com muita alegria",
+        "venho compartilhar"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Abertura de anúncio pronta: começa pela emoção do autor e não pela notícia.",
+    "fix": "Comece pela notícia: o que foi feito, para quem, o que mudou.",
+    "fp": "Anúncio pessoal em que a emoção é o conteúdo, na voz do autor.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Estou muito feliz em compartilhar que entregamos o projeto."
+      ],
+      "good": [
+        "Entregamos a migração: o fechamento diário agora leva 90 segundos."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.en.thanksCloser",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "huge thank you",
+        "huge thanks",
+        "big shoutout",
+        "shoutout to",
+        "couldn't have done it without",
+        "none of this would have been possible",
+        "made this possible",
+        "grateful for the opportunity"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Stock gratitude closer of a generated post.",
+    "fix": "Thank people by name for what they did, or cut it.",
+    "fp": "Genuine thanks naming specific people and their specific work.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Huge thank you to everyone who made this possible."
+      ],
+      "good": [
+        "Thanks to Ana for the reconciliation rewrite and to Leo for the load tests."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.es.thanksCloser",
+    "domain": "text",
+    "langs": [
+      "es"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "un enorme agradecimiento",
+        "un gran agradecimiento",
+        "gracias a todos los que hicieron posible",
+        "nada de esto hubiera sido posible",
+        "no hubiera sido posible sin",
+        "agradecido por la oportunidad",
+        "agradecida por la oportunidad"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Cierre de agradecimiento de manual.",
+    "fix": "Agradecé con nombre y por lo que hizo cada uno, o sacalo.",
+    "fp": "Un agradecimiento con nombres y tareas concretas.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Un enorme agradecimiento a todo el equipo que hizo esto posible."
+      ],
+      "good": [
+        "Gracias a Ana por reescribir la conciliación y a Leo por las pruebas de carga."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.pt.thanksCloser",
+    "domain": "text",
+    "langs": [
+      "pt"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "um enorme obrigado",
+        "um agradecimento especial",
+        "nada disso seria possível",
+        "não teria sido possível sem",
+        "grato pela oportunidade",
+        "grata pela oportunidade",
+        "gratidão a todos"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Fechamento de agradecimento pronto.",
+    "fix": "Agradeça com nome e pelo que cada um fez, ou corte.",
+    "fp": "Agradecimento com nomes e tarefas concretas.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Um enorme obrigado a todo o time que tornou isso possível."
+      ],
+      "good": [
+        "Obrigado à Ana pela reescrita da conciliação e ao Léo pelos testes de carga."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.hashtagBlock",
+    "domain": "text",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "custom": "hashtagBlock",
+      "options": {}
+    },
+    "message": "A closing block of hashtags is the signature of a generated social post.",
+    "fix": "Keep one or two hashtags that people actually follow, or none.",
+    "fp": "Platforms where hashtags are the norm for discovery and chosen on purpose.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "Great quarter.\n\n#Engineering #Leadership #Teamwork #Growth"
+      ],
+      "good": [
+        "Great quarter for the billing team. Details in the changelog."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.en.emailFiller",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "I wanted to reach out",
+        "I am reaching out",
+        "I'm reaching out",
+        "please don't hesitate to",
+        "please do not hesitate to",
+        "don't hesitate to reach out",
+        "feel free to reach out",
+        "at your earliest convenience",
+        "I look forward to hearing from you",
+        "touch base",
+        "circle back",
+        "I would be happy to",
+        "I'd be happy to",
+        "thank you for your understanding",
+        "we sincerely apologize for any inconvenience",
+        "apologize for any inconvenience",
+        "we value your partnership"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Stock email filler: words that delay or replace the actual request.",
+    "fix": "State the fact, the ask and the date. One line of courtesy is enough.",
+    "fp": "Formal outreach where convention expects one courtesy line.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "I wanted to reach out regarding the invoice. Please don't hesitate to contact me."
+      ],
+      "good": [
+        "Invoice 4471 is 6 days late; we will send it Friday the 22nd."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.es.emailFiller",
+    "domain": "text",
+    "langs": [
+      "es"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "espero que este correo te encuentre bien",
+        "espero que este correo lo encuentre bien",
+        "espero que se encuentre bien",
+        "espero que estés muy bien",
+        "me pongo en contacto",
+        "me comunico con usted",
+        "no dudes en",
+        "no dude en",
+        "quedo a tu disposición",
+        "quedo a su disposición",
+        "quedo atento",
+        "quedo atenta",
+        "quedamos a disposición",
+        "agradezco de antemano",
+        "sin otro particular",
+        "lamentamos profundamente",
+        "lamentamos cualquier inconveniente",
+        "valoramos mucho tu confianza",
+        "valoramos su confianza"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Fórmulas de correo que demoran o reemplazan el pedido concreto.",
+    "fix": "Decí el hecho, el pedido y la fecha. Con una línea de cortesía alcanza.",
+    "fp": "Correspondencia formal donde la convención pide una fórmula de cortesía.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Espero que este correo te encuentre bien. No dudes en escribirme."
+      ],
+      "good": [
+        "El pedido 4471 se atrasó 6 días; lo entregamos el viernes 22."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.pt.emailFiller",
+    "domain": "text",
+    "langs": [
+      "pt"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "espero que este e-mail o encontre bem",
+        "espero que este e-mail a encontre bem",
+        "espero que esteja bem",
+        "venho por meio deste",
+        "não hesite em",
+        "fico à disposição",
+        "ficamos à disposição",
+        "fico no aguardo",
+        "desde já agradeço",
+        "lamentamos profundamente",
+        "lamentamos qualquer inconveniente",
+        "valorizamos muito sua confiança",
+        "valorizamos a sua parceria"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Fórmulas de e-mail que atrasam ou substituem o pedido concreto.",
+    "fix": "Diga o fato, o pedido e a data. Uma linha de cortesia basta.",
+    "fp": "Correspondência formal em que a convenção pede uma fórmula de cortesia.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Espero que este e-mail a encontre bem. Não hesite em me contatar."
+      ],
+      "good": [
+        "O pedido 4471 atrasou 6 dias; entregamos na sexta, dia 22."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.en.readmeBoilerplate",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "contributions are welcome",
+        "contributions are always welcome",
+        "feel free to open an issue",
+        "feel free to submit a pull request",
+        "made with love",
+        "made with ❤️",
+        "happy coding",
+        "give it a star",
+        "star this repo",
+        "if you find this useful"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "README boilerplate copied from templates, not written for this project.",
+    "fix": "Say how contributions actually work here (or nothing), and cut sign-offs.",
+    "fp": "Projects that genuinely document a contribution process.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Contributions are welcome! Feel free to open an issue. Happy coding!"
+      ],
+      "good": [
+        "Bug reports: open an issue with the command you ran and the output."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.es.readmeBoilerplate",
+    "domain": "text",
+    "langs": [
+      "es"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "las contribuciones son bienvenidas",
+        "toda contribución es bienvenida",
+        "no dudes en abrir un issue",
+        "hecho con amor",
+        "hecho con ❤️",
+        "feliz programación",
+        "dale una estrella",
+        "si te resulta útil"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Relleno de plantilla de README, no escrito para este proyecto.",
+    "fix": "Explicá cómo se contribuye acá de verdad (o nada) y sacá las despedidas.",
+    "fp": "Proyectos que sí documentan un proceso de contribución.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "¡Las contribuciones son bienvenidas! Hecho con ❤️."
+      ],
+      "good": [
+        "Para reportar un error, abrí un issue con el comando y la salida."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.pt.readmeBoilerplate",
+    "domain": "text",
+    "langs": [
+      "pt"
+    ],
+    "scope": [
+      "prose",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "contribuições são bem-vindas",
+        "contribuições são sempre bem-vindas",
+        "sinta-se à vontade para abrir uma issue",
+        "feito com amor",
+        "feito com ❤️",
+        "bons códigos",
+        "deixe uma estrela",
+        "se você achar útil"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Texto de modelo de README, não escrito para este projeto.",
+    "fix": "Diga como se contribui aqui de verdade (ou nada) e corte as despedidas.",
+    "fp": "Projetos que documentam um processo de contribuição real.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Contribuições são bem-vindas! Feito com ❤️."
+      ],
+      "good": [
+        "Para reportar um erro, abra uma issue com o comando e a saída."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.en.commitInflation",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": [
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "this commit",
+        "this PR",
+        "this pull request",
+        "enhances",
+        "enhanced",
+        "comprehensive",
+        "robust",
+        "various improvements",
+        "minor improvements",
+        "improves overall",
+        "streamlines",
+        "overall code quality",
+        "for better readability",
+        "for improved maintainability",
+        "to ensure"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Inflated commit/PR wording: describes the commit instead of the change.",
+    "fix": "Imperative summary of the change and, if needed, why: \"Fix DST offset in invoice dates\".",
+    "fp": "Projects whose convention starts PR bodies with 'This PR' (keep it then).",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "This commit enhances the authentication flow for improved maintainability."
+      ],
+      "good": [
+        "Move token refresh into AuthClient; retries now honor Retry-After."
+      ]
+    }
+  },
+  {
+    "id": "text.genre.commitEmoji",
+    "domain": "text",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:^|\\s)(?:✨|🚀|🎉|🔥|💥|🐛|♻️|✅|📝|🔧|⚡️?)(?=\\s|$)",
+      "flags": "mu"
+    },
+    "message": "Decorative emoji in a commit or PR message.",
+    "fix": "Drop it, unless the repository follows gitmoji on purpose.",
+    "fp": "Repositories that use gitmoji as their convention.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "✨ feat: add pagination to the orders API"
+      ],
+      "good": [
+        "feat(orders): paginate GET /orders with cursor"
+      ]
+    }
+  }
+]

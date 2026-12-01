@@ -15,3 +15,31 @@ Seed rules only (21 rules).
 | Human: strong findings per 10k words | 0.035 (862k words, 604 files) |
 | Human: files flagged | 2.5% |
 | Slop (gemini, tuning): files flagged | 21.2% (7/33) |
+
+## R2 (partial) — rule packs (2026-12-01)
+
+agy wrote text-en/es/pt, copy and UI packs before running out of quota;
+Claude fixed four engine bugs found while diagnosing misses and added a
+genre pack (social posts, email, README, commit messages; en/es/pt).
+
+Engine fixes: custom matchers load automatically (four were written but
+never wired, two had syntax errors); emoji bullets now include lines that
+start with an emoji; commit message files (`COMMIT_EDITMSG`, `.gitmsg`)
+are scanned as messages; minified-file heuristic no longer drops prose.
+False positives removed: Python `raise NotImplementedError` (abstract
+methods) and `catch { return null }` existence checks are not strong; only
+fallbacks that fabricate data (mock/fake/sample, `{success: true}`) are.
+
+| Metric | R1 | R2 partial |
+|---|---|---|
+| Rules | 21 | 187 |
+| Human: strong per 10k words | 0.035 | 0.023 |
+| Human: files flagged | 2.5% | 3.6% |
+| Slop (gemini): files flagged | 21.2% | 39.4% |
+
+Method finding: not every generated piece is slop. One of the three
+generated commit messages is a good commit message; several READMEs are
+competent with only mild tells. Recall over "everything a model wrote" is
+the wrong target and would push rules into flagging good text. Next: label
+the corpus (slop / mixed / fine) with blind judges and report recall on
+"slop" and flag rate on "fine" separately.
