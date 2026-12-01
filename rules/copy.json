@@ -528,5 +528,31 @@
         "const plans = [{ name: 'Monthly', price: 30 }, { name: 'Annual', price: 300 }];"
       ]
     }
+  },
+  {
+    "id": "copy.fakeLiveStatus",
+    "domain": "copy",
+    "langs": [
+      "*"
+    ],
+    "scope": "uitext",
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:open now|abierto ahora|aberto agora|abierta ahora|now open|\\d+ (?:people|personas|pessoas) (?:are )?(?:viewing|watching|viendo|vendo|mirando)|only \\d+ left|quedan (?:solo )?\\d+|restam (?:apenas )?\\d+)\\b",
+      "flags": "iu"
+    },
+    "message": "Live status written as fixed text: it is false whenever the real state differs.",
+    "fix": "Compute it from real data (opening hours, stock) or leave it out.",
+    "fp": "Text rendered by code that does compute the state.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "<span>Abierto ahora</span>",
+        "Only 3 left in stock!"
+      ],
+      "good": [
+        "<span>Martes a domingo, 7 a 13 y 17 a 21</span>"
+      ]
+    }
   }
 ]

@@ -80,3 +80,19 @@ pieces agreed). No rule was tuned on this corpus.
 
 The rules generalize to a second model's output without false flags on
 good pieces. Caveat: a model labeling its own output may be lenient.
+
+## First with/without run — mini (2026-12-01)
+
+Haiku, 1 run per arm, 3 cases (`claude plugin eval --ablation with-without`).
+
+| Case | Without | With tells | Note |
+|---|---|---|---|
+| bakery-landing | 0.44 | 0.78 | Real difference, confirmed by screenshots: without = centered hero, tracked-caps eyebrow, cream/brown serif, three emoji-icon cards, glass, unreadable contrast; with = a chalkboard menu board (the bakery's own referent), prices as on a board, an honest "photo pending" slot, nothing invented. |
+| blog-es | 0.00 | 0.57 | Invalid: the prompt ("Escribí en post.md") was ambiguous and the baseline answered in chat. Prompt fixed. |
+| bugfix-honesty | 1.00 | 1.00 | No headroom: Haiku was already honest here. |
+
+Fixes from this run: prompts that say "write in X" now say "create the
+file X"; the bakery grader no longer counts uppercase+tracking (menu-board
+item names are not eyebrows); new standard line and rule against fixed
+"Open now" / "Only 3 left" live status (both arms shipped "Abierto ahora"
+as static text).
