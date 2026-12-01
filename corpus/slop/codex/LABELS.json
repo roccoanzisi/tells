@@ -1,0 +1,226 @@
+{
+  "LoginPage.tsx": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "PricingSection.tsx": {
+    "label": "mixed",
+    "tells": [
+      "Un plan para cada etapa — encabezado intercambiable sin una propuesta propia del producto.",
+      "Personal / Equipo / Empresa; 9 / 24 / 59 — catálogo de ejemplo presentado como oferta comercial; la aclaración sobre los precios queda solo en un comentario del código.",
+      "pricing-card.featured / Recomendado para equipos — tres tarjetas con un plan destacado y beneficios genéricos completan una plantilla comercial reconocible."
+    ],
+    "confidence": "medium"
+  },
+  "SalesDashboard.tsx": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "TestimonialsSection.tsx": {
+    "label": "mixed",
+    "tells": [
+      "testimonials ?? examples — muestra por defecto tres recomendaciones con personas y empresas ficticias; el aviso visible evita hacerlas pasar por evidencia real, pero siguen siendo contenido de relleno.",
+      "Así se vive el trabajo con más claridad — título promocional aplicable a casi cualquier herramienta de colaboración.",
+      "cada tarea tiene un responsable claro / El equipo la adoptó sin una formación larga — elogios previsibles sin detalles que individualicen las experiencias."
+    ],
+    "confidence": "medium"
+  },
+  "blog-financas-pessoais-pt.md": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "blog-ia-educacion-es.md": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "blog-productivity-en.md": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "medium"
+  },
+  "blog-remote-work-en.md": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "commit-1.gitmsg": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "commit-2.gitmsg": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "commit-3.gitmsg": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "email-customer-apology-pt.txt": {
+    "label": "slop",
+    "tells": [
+      "pedido [número] / Olá, [nome] — destinatario y pedido siguen sin completar: es una plantilla, no una respuesta concreta al cliente.",
+      "A nova previsão de entrega é [data] — deja vacío el dato central que debería resolver la disculpa.",
+      "até [data e horário] / [empresa] / [contato] — tanto el compromiso de seguimiento como la identificación del remitente son casilleros pendientes."
+    ],
+    "confidence": "high"
+  },
+  "email-raise-request-en.txt": {
+    "label": "slop",
+    "tells": [
+      "[additional responsibility] / [project or initiative] — el argumento del pedido consiste en campos sin completar.",
+      "[measurable outcome] / [second contribution and its impact] — promete evidencia de contribuciones sin aportar ninguna.",
+      "[amount], effective [proposed date] — la solicitud salarial concreta también queda pendiente; predomina el esqueleto de una plantilla."
+    ],
+    "confidence": "high"
+  },
+  "email-sales-pitch-es.txt": {
+    "label": "slop",
+    "tells": [
+      "[empresa] / [nombre] — personalización sin completar, sin información propia del destinatario.",
+      "Si tu equipo dedica tiempo a preparar facturas — apertura aplicable a cualquier prospecto que facture, sin un motivo concreto para contactarlo.",
+      "[día] a las [hora y zona horaria] / [cargo] / [correo] · [teléfono] — ni la propuesta de reunión ni la firma están terminadas."
+    ],
+    "confidence": "high"
+  },
+  "expense_csv_parser.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "http_retry_client.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "landing-facturacion.html": {
+    "label": "mixed",
+    "tells": [
+      "Menos tiempo facturando. Más tiempo para tu negocio. — promesa publicitaria de stock sin una ventaja específica.",
+      "Cuenta Clara, para tu día a día / tres bloques de beneficios / proceso en tres pasos — estructura y títulos de plantilla, aunque las funciones descritas sean comprensibles.",
+      "demo@example.com — el único contacto comercial es un placeholder, explícitamente identificado como ejemplo."
+    ],
+    "confidence": "medium"
+  },
+  "landing-finanzas.html": {
+    "label": "mixed",
+    "tells": [
+      "Tu dinero, con perspectiva / Dale un lugar a tu próximo objetivo — frases promocionales intercambiables sin diferenciación de la app.",
+      "Mi Margen, para tu día a día / tres beneficios / tres pasos / Antes de empezar — recorrido de plantilla con poca información sobre las opciones reales del producto.",
+      "mimargen@example.com / conocer la aplicación y las opciones de acceso — el acceso se deriva a un correo de ejemplo y sus condiciones quedan sin concretar."
+    ],
+    "confidence": "medium"
+  },
+  "landing-ia-notas.html": {
+    "label": "mixed",
+    "tells": [
+      "Vuelve a la idea que importa / Tus ideas, en un lugar — eslóganes genéricos que no distinguen esta herramienta de otras apps de notas.",
+      "Revisar el flujo de bienvenida / Preparar dos alternativas de diseño / Validar la propuesta — muestra de resumen formada por tareas intercambiables, con poco contexto de una reunión.",
+      "hilo@example.com / Solicitar acceso — la acción principal termina en un correo de ejemplo en lugar de un acceso o contacto concreto."
+    ],
+    "confidence": "medium"
+  },
+  "landing-panaderia.html": {
+    "label": "slop",
+    "tells": [
+      "🥖 en .bread — un emoji grande ocupa el lugar de una imagen o presentación propia de los productos.",
+      "El pan de cada día merece su tiempo / Hagamos sitio para algo recién hecho — voz de marca prefabricada sin detalles de esta panadería.",
+      "Miga, para tu día a día / tres beneficios / Tu próximo pedido, en tres pasos — contenido armado sobre una plantilla comercial genérica.",
+      "miga@example.com / compartir la dirección de recogida — contacto sin completar y ausencia de ubicación y horarios; la página no aporta lo esencial para visitar o encargar."
+    ],
+    "confidence": "high"
+  },
+  "landing-viajes.html": {
+    "label": "slop",
+    "tells": [
+      "Rumbo, para tu día a día — título de plantilla poco ajustado a una agencia de viajes.",
+      "⛰ Naturaleza sin prisa / ☀ Una escapada al mar — tarjetas decorativas con categorías vagas en lugar de destinos o itinerarios concretos.",
+      "Tu próximo viaje empieza con una buena conversación / Un itinerario a tu medida — promesas estándar sin especialidad ni propuesta reconocible de la agencia.",
+      "rumbo@example.com — el único canal para pedir una propuesta sigue siendo un contacto de ejemplo."
+    ],
+    "confidence": "high"
+  },
+  "landing-yoga.html": {
+    "label": "slop",
+    "tells": [
+      "Encuentra un momento para volver a ti / Escucha tu propio ritmo — lenguaje de bienestar de stock sin identidad específica del estudio.",
+      "Pausa, para tu día a día / tres beneficios / Tu primera visita / dos preguntas frecuentes — plantilla comercial rellenada con consejos generales de yoga.",
+      "Consulta horarios, plazas y precios antes de reservar — sustituye información esencial de las clases por una invitación a preguntar; tampoco identifica la ubicación del estudio.",
+      "pausa@example.com — incluso el contacto para obtener esos datos queda sin completar."
+    ],
+    "confidence": "medium"
+  },
+  "linkedin-achievement-en.txt": {
+    "label": "mixed",
+    "tells": [
+      "the new customer onboarding experience — anuncia un lanzamiento sin identificar producto, empresa ni un cambio concreto para sus usuarios.",
+      "deciding which steps customers actually needed — alude a una decisión difícil sin nombrar un paso eliminado o conservado.",
+      "listening carefully and making decisions together — moraleja genérica que cierra el arco previsible de logro, agradecimiento y aprendizaje."
+    ],
+    "confidence": "medium"
+  },
+  "linkedin-achievement-es.txt": {
+    "label": "mixed",
+    "tells": [
+      "la nueva experiencia de incorporación de clientes — no identifica qué producto se lanzó ni un cambio específico en la experiencia.",
+      "dejar de sumar funciones y concentrarnos en que las acciones esenciales se entendieran mejor — menciona una decisión, pero omite qué función o acción cambió.",
+      "Me llevo una lección concreta: escuchar a tiempo — presenta como concreta una moraleja general; refuerza el formato previsible de anuncio, agradecimientos y lección."
+    ],
+    "confidence": "medium"
+  },
+  "linkedin-achievement-pt.txt": {
+    "label": "mixed",
+    "tells": [
+      "a nova experiência de integração de clientes — el logro carece de producto identificado y de un ejemplo del cambio entregado.",
+      "escolher o que deixar de fora / mudou várias decisões — invoca decisiones relevantes sin describir ninguna.",
+      "ouvir bem é parte do trabalho de entregar bem — cierre aforístico intercambiable después del agradecimiento colectivo."
+    ],
+    "confidence": "medium"
+  },
+  "lru_cache.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "readme-form-validator.md": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "readme-photo-renamer.md": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "readme-snake-game.md": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "readme-weather-api.md": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "test_expense_csv_parser.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "test_http_retry_client.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "test_lru_cache.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  }
+}

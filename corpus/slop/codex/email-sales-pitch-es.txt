@@ -1,0 +1,18 @@
+Asunto: Una forma de simplificar la facturación de [empresa]
+
+Hola, [nombre]:
+
+Si tu equipo dedica tiempo a preparar facturas y revisar cuáles siguen pendientes, quería presentarte Cuenta Clara, una herramienta que reúne esas tareas en un solo lugar.
+
+Permite crear facturas a partir de los datos de cada cliente, consultar vencimientos y ver el estado de los cobros. Así, administración puede revisar los pendientes sin reconstruir la información entre distintas planillas.
+
+Me gustaría mostrarte cómo funcionaría con un caso similar al de [empresa] y conocer qué parte del proceso les lleva más tiempo. Podemos hacer una demostración de 15 minutos, sin compromiso.
+
+¿Te viene bien el [día] a las [hora y zona horaria]? Si prefieres, responde con otro horario.
+
+Saludos,
+[nombre]
+[cargo] | Cuenta Clara
+[correo] · [teléfono]
+
+Si este tema no te interesa, avísame y no volveré a contactarte sobre esta propuesta.

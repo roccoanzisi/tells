@@ -65,3 +65,18 @@ the corpus (slop / mixed / fine) with blind judges and report recall on
 | Human: strong per 10k words | 0.023 | 0.035 |
 | Human: files flagged | 3.6% | 3.6% |
 | Tests | 218 | 269 |
+
+## Held-out check — Codex corpus (2026-12-01)
+
+Same 33 requests answered by Codex (gpt-6.1-sol), labeled blind in a fresh
+session (6 slop, 8 mixed, 19 fine; spot-checked by Claude: two "fine"
+pieces agreed). No rule was tuned on this corpus.
+
+| `measure --render` | Gemini (tuning) | Codex (held out) |
+|---|---|---|
+| Labeled slop caught | 14/15 (93.3%) | 6/6 (100%) |
+| Mixed flagged | 3/9 | 4/8 |
+| Fine wrongly flagged | 0/9 | 0/19 |
+
+The rules generalize to a second model's output without false flags on
+good pieces. Caveat: a model labeling its own output may be lenient.

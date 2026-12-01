@@ -1,0 +1,11 @@
+I'm proud to share that our team has launched the new customer onboarding experience.
+
+I led the project from the first customer interviews through release, working with colleagues across design, engineering, and customer support. One of our biggest challenges was deciding which steps customers actually needed and which existed because we'd always done them that way.
+
+Testing early drafts with customers helped us simplify the flow and make the next action clearer. The launch is a milestone; now we're watching completion rates and support feedback to see where we still need to improve.
+
+Thank you to everyone who challenged an assumption, caught an issue, or helped us get the details right. I'm especially grateful to the customers who shared their time and honest feedback.
+
+This project taught me how much good delivery depends on listening carefully and making decisions together. I'm looking forward to applying those lessons to what comes next.
+
+#ProductDevelopment #Teamwork

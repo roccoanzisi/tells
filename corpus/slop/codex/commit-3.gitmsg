@@ -1,0 +1,13 @@
+refactor(auth): centralize access token validation
+
+Move bearer token parsing and claim validation into a shared verifier
+used by HTTP middleware and WebSocket authentication. Keep transport
+error formatting in each adapter.
+
+Inject the clock and signing-key provider so expiration checks can be
+tested without sleeping or accessing the network. Preserve existing
+issuer, audience, and expiration requirements and the public error
+responses.
+
+Add coverage for missing tokens, expired credentials, invalid audiences,
+and signing-key rotation across both authentication entry points.

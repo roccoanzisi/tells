@@ -1,0 +1,11 @@
+fix(reports): calculate daily ranges in the account timezone
+
+Build report boundaries from the account's local calendar date before
+converting them to UTC. The previous implementation truncated UTC
+timestamps, placing late-evening transactions in the following day's
+report for accounts west of UTC.
+
+Use an exclusive next-day boundary so daylight saving transitions do
+not assume every local day contains exactly 24 hours.
+
+Add regression coverage for non-UTC accounts and both DST transitions.

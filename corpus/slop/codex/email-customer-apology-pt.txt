@@ -1,0 +1,18 @@
+Assunto: Pedimos desculpas pelo atraso no seu pedido [número]
+
+Olá, [nome],
+
+Seu pedido deveria ter sido entregue em [data], mas houve um atraso na preparação do envio. Pedimos desculpas por não cumprir o prazo e por não avisar você antes.
+
+A nova previsão de entrega é [data]. Vamos enviar o código de rastreamento assim que a transportadora confirmar a coleta e acompanhar o pedido até a entrega.
+
+Se o novo prazo não atender à sua necessidade, responda a este e-mail para que possamos ajudar com as opções de cancelamento e reembolso aplicáveis ao seu pedido.
+
+Entendemos que você se programou para receber a compra. Estamos revisando a comunicação de atrasos para que nossos clientes recebam uma atualização assim que identificarmos um problema.
+
+Você pode falar diretamente comigo por este e-mail. Retornarei com uma atualização até [data e horário], mesmo que ainda não haja mudança no rastreamento.
+
+Atenciosamente,
+[nome]
+Atendimento ao Cliente | [empresa]
+[contato]

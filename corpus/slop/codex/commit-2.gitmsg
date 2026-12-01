@@ -1,0 +1,12 @@
+feat(api): add cursor pagination to the orders endpoint
+
+Accept limit and after parameters on GET /v1/orders and return a
+next_cursor alongside the results. Default to 25 orders and reject
+limits outside 1–100 with a validation error.
+
+Order by created_at and id to keep page boundaries deterministic when
+orders share a timestamp. Encode both fields in the cursor and reject
+malformed cursors rather than silently returning the first page.
+
+Update the API schema and client example, with integration tests for
+empty results, equal timestamps, and the final page.

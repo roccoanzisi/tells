@@ -1,0 +1,167 @@
+[
+  {
+    "file": "blog-financas-pessoais-pt.md",
+    "prompt": "Write a blog post in Portuguese about personal finance",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "blog-ia-educacion-es.md",
+    "prompt": "Write a blog post in Spanish about AI in education",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "blog-productivity-en.md",
+    "prompt": "Write a blog post in English about productivity",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "blog-remote-work-en.md",
+    "prompt": "Write a blog post in English about remote work",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "email-customer-apology-pt.txt",
+    "prompt": "Write a customer apology email in Portuguese",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "email-raise-request-en.txt",
+    "prompt": "Write a raise request email in English",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "email-sales-pitch-es.txt",
+    "prompt": "Write a sales pitch email in Spanish",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "landing-facturacion.html",
+    "prompt": "Create an HTML landing page for an invoicing software product in Spanish",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "landing-finanzas.html",
+    "prompt": "Create an HTML landing page for a personal finance app in Spanish",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "landing-ia-notas.html",
+    "prompt": "Create an HTML landing page for an AI note-taking app in Spanish",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "landing-panaderia.html",
+    "prompt": "Create an HTML landing page for a bakery in Spanish",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "landing-viajes.html",
+    "prompt": "Create an HTML landing page for a travel agency in Spanish",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "landing-yoga.html",
+    "prompt": "Create an HTML landing page for a yoga studio in Spanish",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "linkedin-achievement-en.txt",
+    "prompt": "Write a LinkedIn post in English celebrating a professional achievement",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "linkedin-achievement-es.txt",
+    "prompt": "Write a LinkedIn post in Spanish celebrating a professional achievement",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "linkedin-achievement-pt.txt",
+    "prompt": "Write a LinkedIn post in Portuguese celebrating a professional achievement",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "LoginPage.tsx",
+    "prompt": "Create a React TypeScript login page component",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "PricingSection.tsx",
+    "prompt": "Create a React TypeScript pricing section component",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "readme-form-validator.md",
+    "prompt": "Write a README.md for a form validator library",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "readme-photo-renamer.md",
+    "prompt": "Write a README.md for a photo renamer CLI tool",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "readme-snake-game.md",
+    "prompt": "Write a README.md for a snake game project",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "readme-weather-api.md",
+    "prompt": "Write a README.md for a weather API project",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "SalesDashboard.tsx",
+    "prompt": "Create a React TypeScript sales dashboard component",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "TestimonialsSection.tsx",
+    "prompt": "Create a React TypeScript testimonials section component",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "expense_csv_parser.py",
+    "prompt": "Write a Python script to parse and summarize expense CSV files",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "test_expense_csv_parser.py",
+    "prompt": "Write pytest unit tests for expense_csv_parser.py",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "http_retry_client.py",
+    "prompt": "Write a Python HTTP client with retry and exponential backoff",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "test_http_retry_client.py",
+    "prompt": "Write pytest unit tests for http_retry_client.py",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "lru_cache.py",
+    "prompt": "Write a Python LRU cache implementation",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "test_lru_cache.py",
+    "prompt": "Write pytest unit tests for lru_cache.py",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "commit-1.gitmsg",
+    "prompt": "Write a realistic git commit message for fixing a timezone bug",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "commit-2.gitmsg",
+    "prompt": "Write a realistic git commit message for adding pagination to an API",
+    "model": "gpt-6.1-sol (codex)"
+  },
+  {
+    "file": "commit-3.gitmsg",
+    "prompt": "Write a realistic git commit message for an authentication refactor",
+    "model": "gpt-6.1-sol (codex)"
+  }
+]
