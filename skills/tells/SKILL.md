@@ -52,8 +52,7 @@ text and waive it with a reason (`tells-ignore <id> -- <why>`).
 
 - **Specific and more attractive, both.** The referent adds character; it
   must not cost what makes a page pleasant: warmth that fits the subject, a
-  clear hierarchy, rhythm between sections, generous images, one obvious
-  action. A distinct page that is less inviting than the template is not an
+  clear hierarchy, rhythm between sections, one obvious action. A distinct page that is less inviting than the template is not an
   improvement.
 - **Start from the referent and the content, not from a layout.** The
   category has its own anatomy (a menu, a timetable, a lineup, a ledger);
@@ -68,8 +67,11 @@ text and waive it with a reason (`tells-ignore <id> -- <why>`).
   pill badge above the headline, emoji as icons, glassmorphism, glow blobs,
   identical icon-tile cards, fake browser chrome, a logo wall, big unsourced
   stats, a marquee.
-- **Real pictures** (the user's photos, real screenshots of the product) or
-  honest placeholder slots. Not stock, not drawn illustrations to fill space.
+- **Real pictures** (the user's photos, real screenshots of the product);
+  ask for them. Without them the page must look complete anyway, with at
+  most one clearly marked slot for the photo that matters most. Several big
+  empty boxes look unfinished. Not stock, not drawn illustrations or gradient
+  tiles pretending to be photos.
 - States are part of the design: empty, loading and error states written for
   this domain, not "No data available".
 - Look at it: screenshot desktop and mobile and judge the result, not the

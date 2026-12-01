@@ -536,14 +536,14 @@
       "*"
     ],
     "scope": "uitext",
-    "severity": "weak",
+    "severity": "strong",
     "match": {
       "regex": "\\b(?:open now|abierto ahora|aberto agora|abierta ahora|now open|\\d+ (?:people|personas|pessoas) (?:are )?(?:viewing|watching|viendo|vendo|mirando)|only \\d+ left|quedan (?:solo )?\\d+|restam (?:apenas )?\\d+)\\b",
       "flags": "iu"
     },
     "message": "Live status written as fixed text: it is false whenever the real state differs.",
     "fix": "Compute it from real data (opening hours, stock) or leave it out.",
-    "fp": "Text rendered by code that does compute the state.",
+    "fp": "Static HTML whose script updates the text from real opening hours or stock (then waive with that reason).",
     "source": "tells",
     "examples": {
       "bad": [
@@ -553,6 +553,10 @@
       "good": [
         "<span>Martes a domingo, 7 a 13 y 17 a 21</span>"
       ]
-    }
+    },
+    "exts": [
+      ".html",
+      ".htm"
+    ]
   }
 ]
