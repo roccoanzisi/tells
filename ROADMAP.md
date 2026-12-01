@@ -14,13 +14,13 @@ A change that does not move the eval numbers (or that adds false positives) is r
 
 ## Rounds
 
-- [ ] R0 — Research (agy): text, design, code, agent-behavior tells; plugin format.
-- [ ] R1 — Architecture + rule format + detector core (zero deps, Node).
+- [x] R0 — Research (agy): text, design, code, agent-behavior tells; plugin format.
+- [x] R1 — Architecture + rule format + detector core (zero deps, Node).
 - [ ] R2 — Rule packs: text (en/es/pt), UI (HTML/CSS/JSX/Tailwind), code (JS/TS/Python), agent conduct.
-- [ ] R3 — Hooks: PostToolUse feedback, Stop check, prompt-time brief reminder.
-- [ ] R4 — Skills/commands: brief, check, judge, rewrite, registry.
-- [ ] R5 — Blind judges: Claude subagents; optional Codex/agy/Gemini.
-- [ ] R6 — Eval suite + false-positive corpus (human text/code from before 2022).
+- [x] R3 — Hooks: PostToolUse feedback, Stop check, prompt-time brief reminder.
+- [x] R4 — Skills/commands: brief, check, judge, rewrite, registry.
+- [x] R5 — Blind judges: Claude subagents; optional Codex/agy/Gemini.
+- [x] R6 — Eval suite (7 cases) + corpora: human pre-2022 (862k words) and Gemini slop (33 pieces).
 - [ ] R7 — First measured baseline vs plugin. Iterate.
 - [ ] R8 — README (en + es), examples, publish to GitHub (ask first).
 - [ ] R9 — No-Node path: bundle engine + rules into a mod (`hooks/register.js`,
@@ -43,4 +43,10 @@ A change that does not move the eval numbers (or that adds false positives) is r
 
 ## Status
 
-Started 2026-12-01. Currently: R0.
+Started 2026-12-01. Currently: R2 (rule packs, delegated to agy on branch r2-rules).
+
+Open items:
+- Plugin icon (.claude-plugin/icon.png, square PNG 512-2048 px).
+- `tells shot` (headless screenshots) and `tells crossjudge` CLI commands used by the judge skill are not built yet.
+- Held-out slop corpus from Claude (generate from the eval baseline arm) and from Codex.
+- Binary files count as scanned files in `tells scan` output (no findings, just noise).
