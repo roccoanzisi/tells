@@ -21,7 +21,7 @@ A change that does not move the eval numbers (or that adds false positives) is r
 - [x] R4 — Skills/commands: brief, check, judge, rewrite, registry.
 - [x] R5 — Blind judges: Claude subagents; optional Codex/agy/Gemini.
 - [x] R6 — Eval suite (7 cases) + corpora: human pre-2022 (862k words) and Gemini slop (33 pieces).
-- [ ] R2b — Label the slop corpus (slop / mixed / fine) with blind judges; report recall on slop and flag rate on fine separately. Tune rules on that.
+- [x] R2b — Label the slop corpus (slop / mixed / fine) with blind judges; report recall on slop and flag rate on fine separately. Tune rules on that.
 - [ ] R2c — `tells shot`: real-browser screenshots + computed styles (fonts, colors, contrast, radii), desktop and mobile; blind judge sees the screenshots. Needed to beat Hallmark on UI.
 - [ ] R2d — `tells crossjudge`: one opinion from codex / agy / gemini when installed.
 - [ ] R7 — First measured baseline vs plugin. Iterate.
@@ -55,6 +55,7 @@ Effect over comfort: defaults always on the side that removes more slop.
 Started 2026-12-01. Currently: R2 (rule packs, delegated to agy on branch r2-rules).
 
 Open items:
+- JSX extraction bug: string literals inside `{...}` attribute expressions (className={`...`}) leak into uitext. Fix in lib/extract.mjs markup().
 - Plugin icon (.claude-plugin/icon.png, square PNG 512-2048 px).
 - `tells shot` (headless screenshots) and `tells crossjudge` CLI commands used by the judge skill are not built yet.
 - Held-out slop corpus from Claude (generate from the eval baseline arm) and from Codex.
