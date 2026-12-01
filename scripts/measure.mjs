@@ -7,6 +7,8 @@ import { fileURLToPath } from 'node:url';
 import { scan } from '../lib/engine.mjs';
 import { loadConfig } from '../lib/config.mjs';
 import { walkFiles } from '../lib/files.mjs';
+import { shot } from '../lib/shot.mjs';
+import os from 'node:os';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -16,6 +18,26 @@ const opt = (name, fallback) => {
 };
 const humanDir = opt('--human', [path.join(root, 'corpus/human')])[0];
 const slopDirs = opt('--slop', fs.readdirSync(path.join(root, 'corpus/slop')).map(d => path.join(root, 'corpus/slop', d)));
+
+const render = args.includes('--render');
+const shotDir = fs.mkdtempSync(path.join(os.tmpdir(), 'tells-measure-'));
+
+// Rendered evidence joins the source evidence under the same rule as the engine:
+// any strong finding, or at least minWeakHits weak UI signals (render ids counted once).
+async function withRender(result) {
+  if (!render || !/\.html?$/i.test(result.file)) return result;
+  try {
+    const out = await shot({ target: result.file, out: shotDir });
+    const strong = out.findings.filter(f => f.severity === 'strong');
+    const weakIds = new Set(out.findings.filter(f => f.severity === 'weak').map(f => f.id));
+    const sourceWeak = (result.weakHits || []).filter(f => f.domain === 'ui' || f.domain === 'copy').length;
+    result.render = { strong: strong.length, weakIds: [...weakIds] };
+    if (strong.length || weakIds.size + sourceWeak >= 3) result.renderFlag = true;
+  } catch (error) {
+    result.render = { error: error.message };
+  }
+  return result;
+}
 
 function run(dir) {
   const real = fs.realpathSync(dir);
@@ -57,8 +79,8 @@ const report = {
 };
 
 for (const dir of slopDirs) {
-  const results = run(dir);
-  const flagged = results.filter(r => r.findings.some(f => f.severity === 'strong') || r.clusters.length);
+  const results = await Promise.all(run(dir).map(withRender));
+  const flagged = results.filter(r => r.findings.some(f => f.severity === 'strong') || r.clusters.length || r.renderFlag);
   report.slop[path.basename(dir)] = {
     files: results.length,
     flagged: flagged.length,
@@ -87,6 +109,7 @@ for (const dir of slopDirs) {
   }
 }
 
+fs.rmSync(shotDir, { recursive: true, force: true });
 if (args.includes('--json')) {
   console.log(JSON.stringify(report, null, 2));
 } else {
