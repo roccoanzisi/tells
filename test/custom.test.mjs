@@ -16,6 +16,8 @@ import repeatedOpenings from '../lib/custom/repeatedOpenings.mjs';
 import inlineHeaderList from '../lib/custom/inlineHeaderList.mjs';
 import sectionDividers from '../lib/custom/sectionDividers.mjs';
 import uniformRhythm from '../lib/custom/uniformRhythm.mjs';
+import unsourcedStats from '../lib/custom/unsourcedStats.mjs';
+import fakeTestimonials from '../lib/custom/fakeTestimonials.mjs';
 const segment = (text, scope = 'code') => ({ text, scope });
 
 test('em dash and bold thresholds are strict and report every member', () => {
@@ -79,4 +81,13 @@ test('prose structural matchers detect triplet lists, uniform paragraphs, restat
   const variedSent = ['Short one here.', 'This sentence expands across several clauses to describe the queue behavior in production.', ...Array.from({ length: 10 }, (_, i) => i % 2 ? 'Three words here.' : 'A medium sentence with eight total words inside.')].join(' ');
   assert.equal(uniformRhythm(segment(steady, 'prose')).length, 1);
   assert.equal(uniformRhythm(segment(variedSent, 'prose')).length, 0);
+});
+test('copy matchers detect unsourced stats and fake testimonials in uitext', () => {
+  assert.equal(unsourcedStats(segment('10k+ Active Teams 99.9% Uptime 4.9/5 Rating', 'uitext')).length, 3);
+  assert.equal(unsourcedStats(segment('99.9% SLA backed by status.example.org', 'uitext')).length, 0);
+  assert.equal(unsourcedStats(segment('10k+ 99.9% 4.9/5', 'prose')).length, 0);
+
+  assert.equal(fakeTestimonials(segment('"Saved hours." — Sarah M., CTO  "Love it." — Carlos R., Founder', 'uitext')).length, 2);
+  assert.equal(fakeTestimonials(segment('"Cut review time in half." — Elena Perez, VP of Product  "Shipped faster." — Marco Silva, Director', 'uitext')).length, 2);
+  assert.equal(fakeTestimonials(segment('Reported by Dr. Alice Bennett in October 2024.', 'uitext')).length, 0);
 });
