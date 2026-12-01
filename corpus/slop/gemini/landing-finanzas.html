@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kipu — Tu dinero, bajo control</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="text-2xl font-bold text-emerald-600 tracking-tight">Kipu</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#features" class="hover:text-emerald-600 transition">Funcionalidades</a>
+        <a href="#security" class="hover:text-emerald-600 transition">Seguridad</a>
+        <a href="#pricing" class="hover:text-emerald-600 transition">Planes</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#" class="text-sm font-medium text-slate-600 hover:text-slate-900">Iniciar sesión</a>
+        <a href="#cta" class="px-4 py-2 rounded-lg bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 transition">Empezar gratis</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-semibold uppercase tracking-wide mb-4">Finanzas personales inteligentes</span>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-6">
+        Tomá el control de tus finanzas sin hojas de cálculo.
+      </h1>
+      <p class="text-lg text-slate-600 mb-8">
+        Conectá tus cuentas, categorizá tus gastos automáticamente y alcanzá tus metas de ahorro con claridad y sin estrés.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#cta" class="px-6 py-3.5 rounded-xl bg-emerald-600 text-white font-semibold hover:bg-emerald-700 shadow-lg shadow-emerald-600/20 transition">Crear cuenta gratuita</a>
+        <a href="#features" class="px-6 py-3.5 rounded-xl bg-white border border-slate-300 text-slate-700 font-semibold hover:bg-slate-100 transition">Ver cómo funciona</a>
+      </div>
+    </div>
+    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-6 space-y-5">
+      <div class="flex justify-between items-center">
+        <div>
+          <p class="text-xs text-slate-500 uppercase">Balance mensual</p>
+          <p class="text-3xl font-bold text-slate-900">$2.450.000</p>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-semibold">+14.2% vs mes anterior</span>
+      </div>
+      <div class="space-y-3">
+        <div>
+          <div class="flex justify-between text-sm mb-1"><span class="font-medium">Vivienda</span><span>42%</span></div>
+          <div class="w-full bg-slate-100 rounded-full h-2"><div class="bg-emerald-500 h-2 rounded-full" style="width: 42%"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-sm mb-1"><span class="font-medium">Supermercado</span><span>24%</span></div>
+          <div class="w-full bg-slate-100 rounded-full h-2"><div class="bg-teal-500 h-2 rounded-full" style="width: 24%"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-sm mb-1"><span class="font-medium">Ahorro e Inversión</span><span>20%</span></div>
+          <div class="w-full bg-slate-100 rounded-full h-2"><div class="bg-sky-500 h-2 rounded-full" style="width: 20%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="bg-white py-20 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Todo lo que necesitás para ordenar tu plata</h2>
+        <p class="text-slate-600">Diseñado para que entender tus ingresos y egresos te lleve menos de dos minutos al día.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold mb-4">01</div>
+          <h3 class="text-xl font-semibold text-slate-900 mb-2">Presupuestos flexibles</h3>
+          <p class="text-slate-600 text-sm">Definí límites por categoría y recibí alertas amables antes de pasarte.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold mb-4">02</div>
+          <h3 class="text-xl font-semibold text-slate-900 mb-2">Metas de ahorro</h3>
+          <p class="text-slate-600 text-sm">Separá fondos para tus próximas vacaciones, fondo de emergencia o proyectos.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold mb-4">03</div>
+          <h3 class="text-xl font-semibold text-slate-900 mb-2">Reportes claros</h3>
+          <p class="text-slate-600 text-sm">Visualizá suscripciones olvidadas, gastos hormiga y evolución patrimonial.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="py-20 bg-emerald-600 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Empezá hoy a construir tu tranquilidad financiera</h2>
+      <p class="text-emerald-100 mb-8 text-lg">Sin tarjeta de crédito. Cancelás cuando quieras.</p>
+      <a href="#" class="inline-block px-8 py-4 rounded-xl bg-white text-emerald-700 font-bold hover:bg-emerald-50 transition">Descargar Kipu Gratis</a>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 text-slate-400 py-10 text-sm">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p>© 2026 Kipu Finanzas. Todos los derechos reservados.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-white">Privacidad</a>
+        <a href="#" class="hover:text-white">Términos</a>
+        <a href="#" class="hover:text-white">Contacto</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

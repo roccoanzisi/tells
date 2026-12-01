@@ -1,0 +1,12 @@
+É com muita alegria que compartilho um marco importante na minha trajetória: nesta semana, concluímos com sucesso a migração da nossa infraestrutura principal para uma arquitetura multi-região, garantindo ainda mais estabilidade para os nossos mais de 500 mil usuários ativos. 🎉
+
+Esse projeto começou há quatro meses com um objetivo claro: eliminar pontos únicos de falha e preparar o produto para o nosso próximo ciclo de crescimento. Não foi um caminho simples — exigiu planejamento cuidadoso, simulações de falhas e muita colaboração entre os times de SRE, backend e produto.
+
+Os resultados já aparecem:
+✅ Disponibilidade de 99,99% nos últimos 30 dias
+✅ Redução de 45% no tempo de resposta para usuários fora do eixo Sudeste
+✅ Deploys mais rápidos e seguros para todo o time de engenharia
+
+Sou muito grato pela confiança da liderança e pela parceria diária de colegas tão talentosos. Seguimos construindo! 🚀
+
+#EngenhariaDeSoftware #Cloud #SRE #TrabalhoEmEquipe #Carreira

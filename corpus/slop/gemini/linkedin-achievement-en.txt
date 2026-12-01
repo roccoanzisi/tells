@@ -1,0 +1,12 @@
+I’m thrilled to share that our team just shipped the v2.0 rewrite of our core billing pipeline—three weeks ahead of schedule and with zero downtime during migration. 🚀
+
+Six months ago, we were dealing with nightly batch jobs that took over four hours to reconcile and left our finance team waiting for numbers every morning. Instead of patching around the bottlenecks, we stepped back, redesigned the event-driven architecture from scratch, and invested heavily in automated integration tests.
+
+The result?
+✅ Reconciliation time dropped from 4 hours to under 90 seconds
+✅ 99.98% automated match rate
+✅ Happier customers and a much calmer on-call rotation
+
+Huge thank you to everyone on the engineering, product, and finance teams who made this possible. Projects like this remind me how much impact a focused, collaborative team can have when everyone pulls in the same direction.
+
+#Engineering #SoftwareArchitecture #Teamwork #Fintech #Leadership

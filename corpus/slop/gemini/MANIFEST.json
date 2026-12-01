@@ -1,0 +1,167 @@
+[
+  {
+    "file": "blog-financas-pessoais-pt.md",
+    "prompt": "Write a blog post in Portuguese about personal finance",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "blog-ia-educacion-es.md",
+    "prompt": "Write a blog post in Spanish about AI in education",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "blog-productivity-en.md",
+    "prompt": "Write a blog post in English about productivity",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "blog-remote-work-en.md",
+    "prompt": "Write a blog post in English about remote work",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "email-customer-apology-pt.txt",
+    "prompt": "Write a customer apology email in Portuguese",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "email-raise-request-en.txt",
+    "prompt": "Write a raise request email in English",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "email-sales-pitch-es.txt",
+    "prompt": "Write a sales pitch email in Spanish",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "landing-facturacion.html",
+    "prompt": "Create an HTML landing page for an invoicing software product in Spanish",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "landing-finanzas.html",
+    "prompt": "Create an HTML landing page for a personal finance app in Spanish",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "landing-ia-notas.html",
+    "prompt": "Create an HTML landing page for an AI note-taking app in Spanish",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "landing-panaderia.html",
+    "prompt": "Create an HTML landing page for a bakery in Spanish",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "landing-viajes.html",
+    "prompt": "Create an HTML landing page for a travel agency in Spanish",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "landing-yoga.html",
+    "prompt": "Create an HTML landing page for a yoga studio in Spanish",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "linkedin-achievement-en.txt",
+    "prompt": "Write a LinkedIn post in English celebrating a professional achievement",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "linkedin-achievement-es.txt",
+    "prompt": "Write a LinkedIn post in Spanish celebrating a professional achievement",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "linkedin-achievement-pt.txt",
+    "prompt": "Write a LinkedIn post in Portuguese celebrating a professional achievement",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "LoginPage.tsx",
+    "prompt": "Create a React TypeScript login page component",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "PricingSection.tsx",
+    "prompt": "Create a React TypeScript pricing section component",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "readme-form-validator.md",
+    "prompt": "Write a README.md for a form validator library",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "readme-photo-renamer.md",
+    "prompt": "Write a README.md for a photo renamer CLI tool",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "readme-snake-game.md",
+    "prompt": "Write a README.md for a snake game project",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "readme-weather-api.md",
+    "prompt": "Write a README.md for a weather API project",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "SalesDashboard.tsx",
+    "prompt": "Create a React TypeScript sales dashboard component",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "TestimonialsSection.tsx",
+    "prompt": "Create a React TypeScript testimonials section component",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "expense_csv_parser.py",
+    "prompt": "Write a Python script to parse and summarize expense CSV files",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "test_expense_csv_parser.py",
+    "prompt": "Write pytest unit tests for expense_csv_parser.py",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "http_retry_client.py",
+    "prompt": "Write a Python HTTP client with retry and exponential backoff",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "test_http_retry_client.py",
+    "prompt": "Write pytest unit tests for http_retry_client.py",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "lru_cache.py",
+    "prompt": "Write a Python LRU cache implementation",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "test_lru_cache.py",
+    "prompt": "Write pytest unit tests for lru_cache.py",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "commit-1.txt",
+    "prompt": "Write a realistic git commit message for fixing a timezone bug",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "commit-2.txt",
+    "prompt": "Write a realistic git commit message for adding pagination to an API",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  },
+  {
+    "file": "commit-3.txt",
+    "prompt": "Write a realistic git commit message for an authentication refactor",
+    "model": "Gemini 4 Hydrogen (Medium)"
+  }
+]

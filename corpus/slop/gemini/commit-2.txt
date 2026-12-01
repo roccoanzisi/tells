@@ -1,0 +1,9 @@
+feat(api): add cursor-based pagination to GET /v1/orders
+
+Add `cursor` and `limit` query parameters to the orders listing endpoint
+to prevent timeouts on accounts with large order histories.
+
+- Default `limit` to 25 (max 100) and validate bounds with 400 responses
+- Encode `(created_at, id)` into an opaque base64 cursor for stable ordering
+- Include `next_cursor` and `has_more` fields in the JSON response envelope
+- Update OpenAPI schema and integration tests

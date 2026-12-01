@@ -2,3 +2,5 @@ node_modules/
 evals/results/
 .tells-cache/
 *.log
+corpus/human
+__pycache__/

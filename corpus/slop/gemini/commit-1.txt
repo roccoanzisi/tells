@@ -1,0 +1,9 @@
+fix(billing): normalize invoice timestamps to UTC before date comparison
+
+Previously, invoice due dates were compared using naive local datetimes
+against UTC timestamps from the payment gateway, causing invoices created
+near midnight in negative UTC offsets to be marked overdue prematurely.
+
+- Convert all incoming gateway timestamps to timezone-aware UTC datetimes
+- Use `datetime.now(timezone.utc).date()` for overdue status evaluation
+- Add regression tests covering UTC-5 and UTC+9 boundary cases

@@ -1,0 +1,15 @@
+Assunto: Pedido de desculpas pela instabilidade no serviço em [Data]
+
+Olá, [Nome do Cliente],
+
+Escrevo pessoalmente para pedir sinceras desculpas pela interrupção que afetou sua conta no dia [Data], entre [Horário de início] e [Horário de término]. Sabemos o quanto a sua operação depende da nossa plataforma e entendemos o impacto que essa indisponibilidade causou à sua equipe.
+
+O incidente foi causado por uma falha em uma atualização de roteamento do nosso banco de dados principal. Assim que o problema foi identificado, nossa equipe de engenharia reverteu a alteração e restabeleceu o serviço completamente. Além disso, já implementamos validações adicionais no nosso pipeline de deploy para evitar que algo semelhante volte a acontecer.
+
+Como forma de reconhecimento pelo transtorno, aplicaremos automaticamente um crédito equivalente a [X]% na sua próxima fatura.
+
+Se precisar de qualquer esclarecimento adicional ou quiser conversar sobre o ocorrido, estou à inteira disposição. Agradecemos muito pela paciência e pela confiança contínua.
+
+Atenciosamente,
+[Seu Nome]
+Equipe de Suporte · [Nome da Empresa]

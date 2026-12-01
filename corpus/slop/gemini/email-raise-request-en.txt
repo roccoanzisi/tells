@@ -1,0 +1,14 @@
+Subject: Compensation Review Request — [Your Name]
+
+Hi [Manager's Name],
+
+I hope you're doing well. As we approach the upcoming review cycle, I wanted to schedule some time to discuss my current compensation and how it reflects my contributions over the past year.
+
+Since our last review, I’ve taken on expanded responsibilities across the team, including leading the migration of our checkout service (which reduced p95 latency by 38%) and mentoring two junior engineers through their onboarding. I’ve also consistently stepped in to coordinate cross-team releases and improve our incident response documentation.
+
+Based on these outcomes and current market benchmarks for Senior Backend Engineers in our region, I would like to discuss an adjustment to bring my base salary in line with the scope of my role, targeting an increase of 15%.
+
+I really enjoy working with you and the team, and I’m excited about the roadmap ahead. Would you be open to meeting for 20 minutes this week to talk through this?
+
+Best regards,
+[Your Name]

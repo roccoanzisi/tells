@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FacturaFlow — Facturación automática para equipos B2B</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+  <header class="border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white font-bold">F</div>
+        <span class="font-bold text-xl tracking-tight">FacturaFlow</span>
+      </div>
+      <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-600">
+        <a href="#producto" class="hover:text-indigo-600">Producto</a>
+        <a href="#integraciones" class="hover:text-indigo-600">Integraciones</a>
+        <a href="#precios" class="hover:text-indigo-600">Precios</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a href="#" class="text-sm font-medium text-slate-600">Entrar</a>
+        <a href="#" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition">Probar 14 días</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="max-w-7xl mx-auto px-6 py-24 text-center">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold mb-6">
+      <span>Nuevo</span>
+      <span>·</span>
+      <span>Conciliación bancaria en tiempo real</span>
+    </div>
+    <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight text-slate-900 max-w-4xl mx-auto mb-6">
+      Facturá, cobrá y conciliá en piloto automático.
+    </h1>
+    <p class="text-xl text-slate-600 max-w-2xl mx-auto mb-10">
+      Eliminá la carga manual de comprobantes. Emití facturas electrónicas recurrentes, automatizá recordatorios de pago y sincronizá todo con tu contabilidad.
+    </p>
+    <div class="flex justify-center gap-4">
+      <a href="#" class="px-7 py-3.5 rounded-xl bg-indigo-600 text-white font-semibold hover:bg-indigo-700 shadow-lg shadow-indigo-600/20 transition">Solicitar demo</a>
+      <a href="#producto" class="px-7 py-3.5 rounded-xl bg-slate-100 text-slate-800 font-semibold hover:bg-slate-200 transition">Ver documentación API</a>
+    </div>
+  </section>
+
+  <section id="producto" class="bg-slate-50 py-20 border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-8 rounded-2xl border border-slate-200">
+        <h3 class="text-lg font-bold mb-2">Facturación recurrente</h3>
+        <p class="text-slate-600 text-sm">Configurá suscripciones mensuales o por consumo con emisión y envío automático de PDF y XML.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl border border-slate-200">
+        <h3 class="text-lg font-bold mb-2">Cobranza inteligente</h3>
+        <p class="text-slate-600 text-sm">Links de pago embebidos y secuencias de seguimiento por email y WhatsApp para reducir la morosidad.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl border border-slate-200">
+        <h3 class="text-lg font-bold mb-2">Webhooks y API REST</h3>
+        <p class="text-slate-600 text-sm">Integrá tu propio producto en minutos con SDKs en Node.js, Python y Go.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="precios" class="max-w-5xl mx-auto px-6 py-20">
+    <h2 class="text-3xl font-bold text-center mb-12">Precios transparentes según tu volumen</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-semibold text-slate-900">Starter</h3>
+        <p class="text-3xl font-bold my-4">$29 <span class="text-sm font-normal text-slate-500">/mes</span></p>
+        <ul class="text-sm text-slate-600 space-y-2 mb-6">
+          <li>Hasta 200 facturas/mes</li>
+          <li>1 usuario administrador</li>
+          <li>Soporte por email</li>
+        </ul>
+        <a href="#" class="block text-center py-2.5 rounded-lg border border-slate-300 font-semibold text-sm hover:bg-slate-50">Empezar</a>
+      </div>
+      <div class="p-6 rounded-2xl border-2 border-indigo-600 bg-indigo-50/30">
+        <h3 class="font-semibold text-indigo-700">Growth</h3>
+        <p class="text-3xl font-bold my-4">$79 <span class="text-sm font-normal text-slate-500">/mes</span></p>
+        <ul class="text-sm text-slate-600 space-y-2 mb-6">
+          <li>Facturas ilimitadas</li>
+          <li>5 usuarios + roles</li>
+          <li>Acceso completo a API</li>
+        </ul>
+        <a href="#" class="block text-center py-2.5 rounded-lg bg-indigo-600 text-white font-semibold text-sm hover:bg-indigo-700">Probar gratis</a>
+      </div>
+      <div class="p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-semibold text-slate-900">Enterprise</h3>
+        <p class="text-3xl font-bold my-4">A medida</p>
+        <ul class="text-sm text-slate-600 space-y-2 mb-6">
+          <li>Multi-razón social</li>
+          <li>SLA garantizado 99.99%</li>
+          <li>Ejecutivo dedicado</li>
+        </ul>
+        <a href="#" class="block text-center py-2.5 rounded-lg border border-slate-300 font-semibold text-sm hover:bg-slate-50">Contactar ventas</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

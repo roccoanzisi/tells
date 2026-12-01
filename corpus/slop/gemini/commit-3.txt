@@ -1,0 +1,9 @@
+refactor(auth): extract token verification into dedicated AuthService
+
+Decouple JWT validation and session lookup from HTTP route middleware so
+authentication logic can be reused across REST handlers and WebSocket
+connections without duplicating header parsing.
+
+- Move signature verification and claims extraction into `AuthService.verify_token`
+- Replace ad-hoc `401` responses in middlewares with typed `AuthError` exceptions
+- Inject `AuthService` via FastAPI dependency overrides in unit tests
