@@ -44,7 +44,8 @@ test('crossjudge codex uses only blind rubric and artifacts, passes PNGs and san
   const { name, args } = argv();
   assert.equal(name, 'codex');
   assert.deepEqual(args.slice(0, 6), ['exec', '-s', 'read-only', '--skip-git-repo-check', '-C', cwd]);
-  assert.deepEqual(args.slice(8, -1), ['-i', paths[0]]);
+  assert.deepEqual(args.slice(8, -2), ['-i', paths[0]]);
+  assert.equal(args.at(-2), '--');
   assert.equal(args.at(-1), `${agent('blind')}\n\n${paths.join('\n')}`);
   const file = path.join(cwd, '.tells/judge/cross-blind.md');
   assert.equal(result.stdout.trim(), file);
