@@ -2,48 +2,28 @@
   {
     "id": "text.en.delve",
     "domain": "text",
-    "langs": [
-      "en"
-    ],
-    "scope": [
-      "prose",
-      "message",
-      "comment",
-      "string"
-    ],
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
     "severity": "weak",
     "match": {
-      "lexicon": [
-        "delve"
-      ],
+      "lexicon": ["delve", "delves", "delved", "delving"],
       "wholeWord": true,
       "caseInsensitive": true
     },
     "message": "Generic invitation to explore a topic.",
-    "fix": "Name the action: compare, inspect, or measure.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "fix": "Name the concrete operation: compare, inspect, or measure.",
+    "fp": "Fine in a direct quotation or literary criticism.",
     "source": "tells",
     "examples": {
-      "bad": [
-        "Let us delve into the topic."
-      ],
-      "good": [
-        "Compare the two cache traces."
-      ]
+      "bad": ["Let us delve into the topic."],
+      "good": ["Compare the two cache traces."]
     }
   },
   {
     "id": "text.en.notJust",
     "domain": "text",
-    "langs": [
-      "en"
-    ],
-    "scope": [
-      "prose",
-      "message",
-      "comment",
-      "string"
-    ],
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
     "severity": "strong",
     "match": {
       "regex": "\\b(?:it['’]s |this is )?not just\\b[^.!?\\n]{1,160},?\\s+(?:it['’]s|it is)\\b",
@@ -51,83 +31,94 @@
     },
     "message": "Formulaic not-just contrast.",
     "fix": "State the concrete benefit directly.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "fp": "Fine when correcting a real misconception about scope.",
+    "source": "https://github.com/petergyang/no-ai-slop",
     "examples": {
-      "bad": [
-        "It's not just a cache, it's a revolution."
-      ],
-      "good": [
-        "The cache stores the last eight requests."
-      ]
+      "bad": ["It's not just a cache, it's a revolution."],
+      "good": ["The cache stores the last eight requests."]
     }
   },
   {
     "id": "text.en.hopeHelps",
     "domain": "text",
-    "langs": [
-      "en"
-    ],
-    "scope": [
-      "prose",
-      "message",
-      "comment",
-      "string"
-    ],
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
     "severity": "strong",
     "match": {
-      "lexicon": [
-        "I hope this helps"
-      ],
+      "lexicon": ["I hope this helps", "hope this helps"],
       "wholeWord": true,
       "caseInsensitive": true
     },
-    "message": "A stock closing adds no information.",
+    "message": "A stock assistant closing leaked into the artifact.",
     "fix": "End with the result or a useful next step.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "fp": "Fine in a personal reply or live chat message.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
     "examples": {
-      "bad": [
-        "I hope this helps."
-      ],
-      "good": [
-        "The next batch starts at noon."
-      ]
+      "bad": ["I hope this helps."],
+      "good": ["The next batch starts at noon."]
+    }
+  },
+  {
+    "id": "text.en.chatbotLeakage",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "strong",
+    "match": {
+      "regex": "\\b(?:as an AI(?: language model| assistant)?|as a large language model|as of my (?:last )?(?:knowledge|training) (?:update|cutoff)|up to my last training|my knowledge cutoff|here['’]?s (?:a|an|the) (?:revised|updated|polished|improved|rewritten) (?:version|draft)|here is (?:a|an|the) (?:revised|updated|polished|improved|rewritten) (?:version|draft)|I can(?:not|'t) (?:fulfill|assist with) (?:this|that) request)\\b",
+      "flags": "i"
+    },
+    "message": "Chat-assistant framing leaked into the final document.",
+    "fix": "Remove the assistant wrapper and publish only the verified content.",
+    "fp": "Documentation or articles quoting chatbot responses explicitly.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:G15",
+    "examples": {
+      "bad": ["As a large language model, I cannot verify live pricing."],
+      "good": ["Pricing was checked on October 12 and excludes tax."]
+    }
+  },
+  {
+    "id": "text.en.generationArtifact",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": ["prose", "message", "comment", "string", "uitext"],
+    "severity": "strong",
+    "match": {
+      "regex": "(?:\\ue200(?:cite|filecite)\\ue202[^\\ue201\\r\\n]{1,400}\\ue201|contentReference\\[oaicite:\\d+\\]|\\boaicite\\b|\\battributionIndex\\b|\\bturn\\d+(?:search|view|fetch|file)\\d+\\b|utm_source=(?:chatgpt\\.com|openai|copilot\\.com)|referrer=grok\\.com|\\bINSERT_[A-Z_]*(?:URL|HERE|NAME|LINK|SOURCE)[A-Z_#\\d]*\\b|\\bPASTE_[A-Z_]+_HERE\\b|\\[(?:Insert|Your|Company|Product|Founder|Article) [A-Z][^\\]\\n]{0,40}\\])",
+      "flags": ""
+    },
+    "message": "Unresolved generation citation token, tracking parameter, or template placeholder.",
+    "fix": "Replace with the verified reference or real value before publishing.",
+    "fp": "Guides documenting LLM citation syntax or explicit form templates.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:G15",
+    "examples": {
+      "bad": ["Revenue grew 12% :contentReference[oaicite:2]{index=2}."],
+      "good": ["Revenue grew 12% in Q3 according to the annual filing."]
     }
   },
   {
     "id": "text.en.emDashDensity",
     "domain": "text",
-    "langs": [
-      "en"
-    ],
+    "langs": ["en"],
     "scope": "prose",
     "severity": "weak",
     "match": {
       "custom": "emDashDensity",
-      "options": {
-        "per1k": 6
-      }
+      "options": { "per1k": 6 }
     },
     "message": "Frequent em dashes create a repeated cadence.",
-    "fix": "Use periods or a direct sentence where appropriate.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "fix": "Use periods, commas, or parentheses where clauses need separation.",
+    "fp": "Editorial essays or literary prose with deliberate parenthetical style.",
+    "source": "https://www.ignorance.ai/p/the-field-guide-to-ai-slop",
     "examples": {
-      "bad": [
-        "One — two — three."
-      ],
-      "good": [
-        "The queue holds eight jobs."
-      ]
+      "bad": ["One — two — three."],
+      "good": ["The queue holds eight jobs."]
     }
   },
   {
     "id": "text.en.titleCaseHeadings",
     "domain": "text",
-    "langs": [
-      "en"
-    ],
+    "langs": ["en"],
     "scope": "prose",
     "severity": "weak",
     "match": {
@@ -135,51 +126,37 @@
       "options": {}
     },
     "message": "Repeated title case makes headings sound generic.",
-    "fix": "Use a specific heading in sentence case.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "fix": "Use sentence case unless project style requires title case.",
+    "fp": "Publications whose house style mandates title case.",
+    "source": "https://developers.google.com/style/highlights",
     "examples": {
-      "bad": [
-        "# Unlock the Power of Better Design"
-      ],
-      "good": [
-        "# Why the cache expires early"
-      ]
+      "bad": ["# Unlock the Power of Better Design"],
+      "good": ["# Why the cache expires early"]
     }
   },
   {
     "id": "text.en.boldDensity",
     "domain": "text",
-    "langs": [
-      "en"
-    ],
+    "langs": ["en"],
     "scope": "prose",
     "severity": "weak",
     "match": {
       "custom": "boldDensity",
-      "options": {
-        "per100": 5
-      }
+      "options": { "per100": 5 }
     },
     "message": "Dense bold spans compete for attention.",
-    "fix": "Keep emphasis for the most useful distinction.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "fix": "Reserve bold emphasis for UI control names or key distinctions.",
+    "fp": "Reference manuals that bold UI labels per style guide.",
+    "source": "https://developers.google.com/style/highlights",
     "examples": {
-      "bad": [
-        "**Fast** and **easy** and **powerful**."
-      ],
-      "good": [
-        "The cache expires after eight seconds."
-      ]
+      "bad": ["**Fast** and **easy** and **powerful**."],
+      "good": ["The cache expires after eight seconds."]
     }
   },
   {
     "id": "text.en.emojiBullets",
     "domain": "text",
-    "langs": [
-      "*"
-    ],
+    "langs": ["*"],
     "scope": "prose",
     "severity": "weak",
     "match": {
@@ -187,16 +164,1065 @@
       "options": {}
     },
     "message": "Emoji bullets repeat a decorative template.",
-    "fix": "Use descriptive list labels.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "fix": "Use descriptive text labels instead of decorative icons.",
+    "fp": "Internal social announcements or brand voices built around emojis.",
+    "source": "https://www.ignorance.ai/p/the-field-guide-to-ai-slop",
+    "examples": {
+      "bad": ["- 🚀 Launch the project"],
+      "good": ["- Deploy the queue worker"]
+    }
+  },
+  {
+    "id": "text.en.tripletLists",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "tripletLists",
+      "options": {}
+    },
+    "message": "Repeated three-item lists impose an artificial rule-of-three cadence.",
+    "fix": "List the actual number of items that exist, or merge small lists into prose.",
+    "fp": "Structured comparisons where every topic genuinely has three items.",
+    "source": "https://www.ignorance.ai/p/the-field-guide-to-ai-slop",
+    "examples": {
+      "bad": ["## Speed\n- Fast\n- Simple\n- Secure\n\n## Workflow\n- Build\n- Test\n- Ship\n\n## Growth\n- Plan\n- Run\n- Scale"],
+      "good": ["## Speed\n- Fast startup\n- Built-in retries\n\n## Release\n- Run tests\n- Check coverage\n- Publish tag\n- Verify checksum"]
+    }
+  },
+  {
+    "id": "text.en.uniformParagraphs",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "uniformParagraphs",
+      "options": {}
+    },
+    "message": "Paragraphs share nearly identical lengths across the document.",
+    "fix": "Give substantive points full paragraphs and keep brief remarks short.",
+    "fp": "Uniformly sized newsletter blurbs or textbook summaries.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
     "examples": {
       "bad": [
-        "- 🚀 Launch the project"
+        "First paragraph covers one general point with enough steady words to reach twenty two words in this specific example block.\n\nSecond paragraph covers one general point with enough steady words to reach twenty two words in this specific example block.\n\nThird paragraph covers one general point with enough steady words to reach twenty two words in this specific example block.\n\nFourth paragraph covers one general point with enough steady words to reach twenty two words in this specific example block.\n\nFifth paragraph covers one general point with enough steady words to reach twenty two words in this specific example block.\n\nSixth paragraph covers one general point with enough steady words to reach twenty two words in this specific example block."
       ],
-      "good": [
-        "- Deploy the queue worker"
-      ]
+      "good": ["Short intro line.\n\nA longer explanation of the database migration steps, including lock timeouts, index backfills, and rollback checks."]
+    }
+  },
+  {
+    "id": "text.en.restatedHeading",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "restatedHeading",
+      "options": {}
+    },
+    "message": "The opening sentence repeats the heading instead of answering it.",
+    "fix": "Start immediately with the answer, mechanism, or first new fact.",
+    "fp": "Educational texts that intentionally echo a section question.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["## Why does caching fail?\nCaching fails when keys expire early."],
+      "good": ["## Why does caching fail?\nStale entries accumulate whenever writes bypass the invalidation hook."]
+    }
+  },
+  {
+    "id": "text.en.closingQuestion",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "closingQuestion",
+      "options": {}
+    },
+    "message": "Formulaic closing question invites engagement without a real ask.",
+    "fix": "End on the last concrete point, or ask a specific question you need answered.",
+    "fp": "Community posts or emails soliciting genuine feedback.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["The migration finished at midnight.\n\nAll services stayed online during cutover. What do you think?"],
+      "good": ["The migration finished at midnight.\n\nAll services stayed online during cutover."]
+    }
+  },
+  {
+    "id": "text.en.repeatedOpenings",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "repeatedOpenings",
+      "options": {}
+    },
+    "message": "Three or more consecutive sentences start with the same word.",
+    "fix": "Vary sentence openings or combine closely related clauses.",
+    "fp": "Deliberate rhetorical anaphora in speeches or manifestos.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["Teams need visibility now. Teams want faster builds. Teams dislike flaky suites."],
+      "good": ["Teams need visibility into build times. Flaky suites slow merges more than slow compilers do."]
+    }
+  },
+  {
+    "id": "text.en.inlineHeaderList",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "inlineHeaderList",
+      "options": {}
+    },
+    "message": "List items follow a repeated '**Label:** description' template.",
+    "fix": "Write connected prose or use plain list items without bold lead-ins.",
+    "fp": "Glossaries or API parameter tables.",
+    "source": "https://github.com/petergyang/no-ai-slop",
+    "examples": {
+      "bad": ["- **Speed:** Fast execution.\n- **Safety:** Bounds checked.\n- **Clarity:** Plain errors."],
+      "good": ["- Executes in under 40 ms\n- Validates bounds on every write\n- Logs parse failures with line numbers"]
+    }
+  },
+  {
+    "id": "text.en.sectionDividers",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "sectionDividers",
+      "options": {}
+    },
+    "message": "Horizontal rules separate nearly every heading.",
+    "fix": "Remove decorative dividers; headings already mark section boundaries.",
+    "fp": "Newsletters or multi-part transcripts using thematic breaks.",
+    "source": "https://www.ignorance.ai/p/the-field-guide-to-ai-slop",
+    "examples": {
+      "bad": ["# Overview\n\nText.\n\n---\n\n# Setup\n\nText.\n\n---\n\n# Usage\n\nText.\n\n---"],
+      "good": ["# Overview\n\nText.\n\n# Setup\n\nText."]
+    }
+  },
+  {
+    "id": "text.en.uniformRhythm",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "uniformRhythm",
+      "options": {}
+    },
+    "message": "Sentence lengths stay nearly uniform throughout the text.",
+    "fix": "Mix brief direct statements with fuller explanations where detail is needed.",
+    "fp": "Simplified technical procedures written under strict sentence-length guidelines.",
+    "source": "https://www.ignorance.ai/p/the-field-guide-to-ai-slop",
+    "examples": {
+      "bad": [
+        "One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten. One two three four five six seven eight nine ten."
+      ],
+      "good": ["Short sentence. Another sentence expands across several clauses to explain why the retry loop backs off after three failures."]
+    }
+  },
+  {
+    "id": "text.en.intricate",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["intricate", "intricately", "intricacies"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Declares complexity without naming the interacting parts.",
+    "fix": "List the specific components and how they depend on each other.",
+    "fp": "Anatomy, watchmaking, or textiles describing physical detail.",
+    "source": "https://aclanthology.org/2025.coling-main.426/",
+    "examples": {
+      "bad": ["The intricate intricacies of deployment."],
+      "good": ["Deployment runs migrations before swapping the container symlink."]
+    }
+  },
+  {
+    "id": "text.en.meticulous",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["meticulous", "meticulously"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Self-praise about thoroughness without stating the verification method.",
+    "fix": "State who checked what and against which criterion.",
+    "fp": "Methods sections describing a double-review protocol.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["We meticulously reviewed every item."],
+      "good": ["Two reviewers verified every invoice total against bank statements."]
+    }
+  },
+  {
+    "id": "text.en.underscore",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["underscore", "underscores", "underscored", "underscoring"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Discursive verb announcing importance instead of showing consequences.",
+    "fix": "Explain what changes because of this result.",
+    "fp": "Programming guides referring to the '_' character or snake_case.",
+    "source": "https://aclanthology.org/2025.coling-main.426/",
+    "examples": {
+      "bad": ["This underscores the importance of input validation."],
+      "good": ["Unvalidated input allowed negative quantities into billing."]
+    }
+  },
+  {
+    "id": "text.en.pivotal",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["pivotal", "crucial", "paramount"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Interchangeable emphasis word without concrete consequence.",
+    "fix": "State what fails or succeeds if the condition is missing.",
+    "fp": "Technical requirements that explain the dependency directly.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["This is a pivotal and crucial step."],
+      "good": ["Without the signing key, webhook verification rejects all payloads."]
+    }
+  },
+  {
+    "id": "text.en.interplay",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["interplay", "interconnectedness", "multifaceted"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Abstract noun or adjective substitutes for explaining actual relationships.",
+    "fix": "Name the variables and describe how one affects the other.",
+    "fp": "Empirical studies analyzing multifactorial systems.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["The multifaceted interplay of market forces."],
+      "good": ["Higher shipping fees reduced small-order volume by 14%."]
+    }
+  },
+  {
+    "id": "text.en.tapestry",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["tapestry", "rich tapestry", "woven tapestry"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Ornamental metaphor that fits any subject interchangeably.",
+    "fix": "Name the specific elements and how they differ.",
+    "fp": "Art history, weaving, or deliberate literary metaphor.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": ["A vibrant tapestry of digital experiences."],
+      "good": ["The archive spans 140 interviews across four neighborhoods."]
+    }
+  },
+  {
+    "id": "text.en.landscape",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["ever-evolving", "digital landscape", "evolving landscape", "realm"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Broad backdrop cliché delays the real subject.",
+    "fix": "Start with the specific change, tool, or constraint.",
+    "fp": "Geography, ecology, or physical landscape orientation.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["Navigating the ever-evolving digital landscape."],
+      "good": ["Third-party cookies expire after 24 hours in Safari 18."]
+    }
+  },
+  {
+    "id": "text.en.showcase",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["showcase", "showcases", "showcasing", "boasts", "garner", "garnered", "garnering"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Prestige verb presents features or reception without evidence.",
+    "fix": "State what the product includes or who recognized it.",
+    "fp": "Catalog exhibitions or cited awards.",
+    "source": "https://aclanthology.org/2025.coling-main.426/",
+    "examples": {
+      "bad": ["The app boasts features and showcases excellence."],
+      "good": ["Version 2.1 adds CSV export and batch editing."]
+    }
+  },
+  {
+    "id": "text.en.foster",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["foster", "fosters", "fostering", "bolster", "bolstered", "bolstering"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Vague benefit verb omits the mechanism.",
+    "fix": "Say who acts and what concrete outcome follows.",
+    "fp": "Childcare (foster care) or documented policy mechanisms.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["Fostering collaboration and bolstering innovation."],
+      "good": ["Shared triage queues cut handoff delays between support and billing."]
+    }
+  },
+  {
+    "id": "text.en.leverage",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["leverage", "leverages", "leveraging", "harness", "harnessing"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Filler verb obscures the actual operation.",
+    "fix": "Use 'use', 'call', 'read', or name the concrete action.",
+    "fp": "Financial leverage or physical mechanical harnesses.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["Leverage AI to harness your data."],
+      "good": ["Query the SQLite index to group monthly expenses."]
+    }
+  },
+  {
+    "id": "text.en.empower",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["empower", "empowers", "empowering", "enhance", "enhances", "enhancing"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Generic improvement verb leaves object and effect vague.",
+    "fix": "Name the task enabled and who performs it.",
+    "fp": "Image enhancement with measurable contrast or legal authority.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["Empowering teams to enhance outcomes."],
+      "good": ["Analysts can export filtered tables without engineering help."]
+    }
+  },
+  {
+    "id": "text.en.seamless",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["seamless", "seamlessly", "streamline", "streamlined", "streamlining"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Promises zero friction without naming the steps removed.",
+    "fix": "State which manual step was eliminated and what limits remain.",
+    "fp": "Garment construction or measured pipeline reductions.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["A seamless workflow that streamlines onboarding."],
+      "good": ["Imports contacts directly from a Google Workspace CSV."]
+    }
+  },
+  {
+    "id": "text.en.hypeVerbs",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["unlock", "unlocks", "elevate", "elevates", "supercharge", "unleash", "skyrocket"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Promotional hype verb hides the concrete capability.",
+    "fix": "Describe the verifiable user action or metric.",
+    "fp": "Literal unlocking of accounts, doors, or game levels.",
+    "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
+    "examples": {
+      "bad": ["Supercharge and unlock your workflow."],
+      "good": ["Schedule recurring invoice reminders in three fields."]
+    }
+  },
+  {
+    "id": "text.en.groundbreaking",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["groundbreaking", "transformative", "revolutionize", "revolutionizes", "revolutionizing", "unparalleled", "game-changer", "game-changing"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Claims novelty without a baseline comparison.",
+    "fix": "Specify what changed relative to the previous version or alternative.",
+    "fp": "Historical breakthroughs with cited prior art.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["A groundbreaking, transformative solution."],
+      "good": ["Incremental indexing cuts re-scan time from 14 s to 900 ms."]
+    }
+  },
+  {
+    "id": "text.en.commendable",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["commendable", "invaluable", "renowned", "noteworthy"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Generic praise replaces evaluation or concrete contribution.",
+    "fix": "Describe the specific contribution or cite who issued the assessment.",
+    "fp": "Signed reviews or historical biographies citing honors.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["A commendable and invaluable contribution."],
+      "good": ["The patch fixed three memory leaks in the parser."]
+    }
+  },
+  {
+    "id": "text.en.burgeoning",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["burgeoning", "enduring", "swiftly"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Emphatic qualifier without time, size, or rate.",
+    "fix": "Give the measured duration, count, or growth rate.",
+    "fp": "Narrative prose or ornithology (the swift bird).",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["Swiftly capturing a burgeoning market."],
+      "good": ["Signups rose from 400 to 1,100 between January and March."]
+    }
+  },
+  {
+    "id": "text.en.connectiveFiller",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:^|[.!?]\\s+|\\n\\s*)(?:Furthermore|Moreover|Notably|Consequently|Additionally|Importantly),",
+      "flags": "g"
+    },
+    "message": "Formal transition filler simulates logical progression.",
+    "fix": "Cut the introductory adverb and let the sentence carry its own logic.",
+    "fp": "Formal essays where each transition marks a genuine logical step.",
+    "source": "https://graphite.io/research/ai-tells",
+    "examples": {
+      "bad": ["Furthermore, the cache reduces disk reads."],
+      "good": ["The cache reduces disk reads by 40%."]
+    }
+  },
+  {
+    "id": "text.en.worthNoting",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["it's worth noting", "it is worth noting", "it's important to note", "it is important to note", "it's important to remember", "it is important to remember"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Announces importance instead of stating the fact directly.",
+    "fix": "Delete the preamble and write the operational constraint.",
+    "fp": "Explicit safety warnings where emphasis changes user action.",
+    "source": "https://a16zfrontier.substack.com/p/the-habits-of-ai-writing-and-what",
+    "examples": {
+      "bad": ["It's worth noting that the token expires in one hour."],
+      "good": ["The token expires after one hour."]
+    }
+  },
+  {
+    "id": "text.en.puffery",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "serves as a testament",
+        "stands as a testament",
+        "a testament to",
+        "plays a crucial role",
+        "plays a pivotal role",
+        "plays a vital role",
+        "serves as a beacon",
+        "indelible mark",
+        "commitment to excellence",
+        "rich history",
+        "rich heritage",
+        "deeply rooted",
+        "in the heart of"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Inflated prestige cliché substitutes for verifiable detail.",
+    "fix": "State the concrete fact, date, location, or causal effect.",
+    "fp": "Ceremonial speeches or travel copy with specific historical context.",
+    "source": "https://github.com/petergyang/no-ai-slop",
+    "examples": {
+      "bad": ["This stands as a testament to our commitment to excellence."],
+      "good": ["Support tickets dropped 22% after the new onboarding guide shipped."]
+    }
+  },
+  {
+    "id": "text.en.diveIn",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "deep dive",
+        "let's dive in",
+        "let's dive into",
+        "let's dive deeper",
+        "embark on a journey",
+        "navigate the complexities",
+        "explore the world of",
+        "let's unpack",
+        "without further ado"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Tour-guide run-up delays the actual subject.",
+    "fix": "Drop the invitation and start with the first concrete point.",
+    "fp": "Scuba diving guides or conversational podcasts.",
+    "source": "https://www.ignorance.ai/p/the-field-guide-to-ai-slop",
+    "examples": {
+      "bad": ["Let's dive into how retries work."],
+      "good": ["Retries use exponential backoff starting at 200 ms."]
+    }
+  },
+  {
+    "id": "text.en.buzzwords",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "cutting-edge",
+        "state-of-the-art",
+        "next-generation",
+        "best-in-class",
+        "enterprise-grade",
+        "world-class",
+        "future-proof",
+        "future-ready",
+        "next-level"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Unbacked quality buzzword without benchmark or scope.",
+    "fix": "State measurable capabilities, limits, or compliance standards.",
+    "fp": "Academic papers citing established state-of-the-art benchmarks.",
+    "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
+    "examples": {
+      "bad": ["A cutting-edge, enterprise-grade architecture."],
+      "good": ["Handles 1,200 requests/s with automatic TLS certificate renewal."]
+    }
+  },
+  {
+    "id": "text.en.superlatives",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["single most", "arguably the most", "every single", "is genuinely"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Generic intensifier or superlative without comparison criteria.",
+    "fix": "Remove the intensifier or specify the comparison.",
+    "fp": "Opinion pieces defending an explicit ranking.",
+    "source": "https://graphite.io/research/ai-tells-opus-5-5-update",
+    "examples": {
+      "bad": ["The single most important shift in software."],
+      "good": ["Automated type checks caught 18 null-dereference bugs before release."]
+    }
+  },
+  {
+    "id": "text.en.alignsWith",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["align with", "aligns with", "aligned with", "aligning with"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Vague approval verb without stating the requirement.",
+    "fix": "Name the exact requirement or constraint that is satisfied.",
+    "fp": "Physical layout alignment or explicit compliance mappings.",
+    "source": "https://aclanthology.org/2025.coling-main.426/",
+    "examples": {
+      "bad": ["This aligns with our broader vision."],
+      "good": ["This schema satisfies RFC 8259 JSON parsing rules."]
+    }
+  },
+  {
+    "id": "text.en.participleTail",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": ",\\s+(?:highlighting|underscoring|emphasizing|ensuring|reflecting|symbolizing|contributing to|cultivating|fostering|encompassing|enhancing|showcasing|solidifying|cementing)\\b",
+      "flags": "i"
+    },
+    "message": "Sentence ends with a vague participial analysis tail.",
+    "fix": "Cut the tail or split it into a sentence with a verifiable claim.",
+    "fp": "Simultaneous physical actions or demonstrated causal consequences.",
+    "source": "https://github.com/petergyang/no-ai-slop",
+    "examples": {
+      "bad": ["They shipped v2, showcasing their commitment to quality."],
+      "good": ["They shipped v2 with 42 regression tests for the billing parser."]
+    }
+  },
+  {
+    "id": "text.en.vagueAttribution",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:experts|observers|critics|analysts|industry reports|some (?:critics|experts|observers|people))\\s+(?:argue|say|have (?:cited|noted|said)|suggest|believe|note)\\b|\\b(?:many (?:believe|argue)|studies (?:show|suggest)|it is widely (?:believed|recognized|acknowledged))\\b",
+      "flags": "i"
+    },
+    "message": "Vague attribution replaces a real source.",
+    "fix": "Cite the specific person, study, or date, or remove the claim.",
+    "fp": "Introductory summaries immediately followed by inline citations.",
+    "source": "https://github.com/petergyang/no-ai-slop",
+    "examples": {
+      "bad": ["Studies show that teams prefer simple tools."],
+      "good": ["In our Q2 survey (n=84), 61 respondents asked for fewer tabs."]
+    }
+  },
+  {
+    "id": "text.en.stockOpener",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bin today['’]s (?:(?:fast-paced|digital|ever-changing|rapidly evolving|modern|competitive)[,\\s]+){1,2}(?:world|landscape|age|era|environment)\\b|\\bin an (?:era|age) (?:of|where)\\b|\\bin the (?:ever-)?(?:evolving|changing) (?:world|landscape|realm) of\\b",
+      "flags": "i"
+    },
+    "message": "Interchangeable throat-clearing opener.",
+    "fix": "Begin directly with the specific problem or fact.",
+    "fp": "Historical essays defining a specific time period.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["In today's fast-paced digital world, speed matters."],
+      "good": ["Page loads over 2 seconds increase cart abandonment."]
+    }
+  },
+  {
+    "id": "text.en.formulaicCloser",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "^[ \\t]*(?:#+[ \\t]*)?(?:In conclusion|In summary|To sum up|Overall,|Ultimately,|Despite these challenges|Future (?:Outlook|Prospects)|Challenges and (?:Legacy|Future))\\b",
+      "flags": "im"
+    },
+    "message": "Formulaic summary closer restates earlier points.",
+    "fix": "End on the final concrete consequence, decision, or limit.",
+    "fp": "Formal academic papers with a structured Conclusion heading.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["In conclusion, caching helps performance."],
+      "good": ["Deploy the Redis eviction policy before Friday's batch run."]
+    }
+  },
+  {
+    "id": "text.en.dramaticCloser",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "let that sink in",
+        "read that again",
+        "and that changes everything",
+        "that's the whole point",
+        "that's the real win"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Dramatic one-line closer tries to manufacture weight.",
+    "fix": "Cut the tagline or state the measurable consequence.",
+    "fp": "Personal essays or spoken scripts with deliberate cadence.",
+    "source": "https://github.com/petergyang/no-ai-slop",
+    "examples": {
+      "bad": ["Latency dropped by half. Let that sink in."],
+      "good": ["Median response time fell from 420 ms to 210 ms."]
+    }
+  },
+  {
+    "id": "text.en.deepSaying",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "here's the thing",
+        "here is the thing",
+        "the real question is",
+        "at its core",
+        "what really matters is",
+        "the heart of the matter",
+        "the uncomfortable truth is",
+        "the hard truth is",
+        "what nobody tells you"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Announces an insight before stating a plain claim.",
+    "fix": "Delete the lead-in and state the claim directly.",
+    "fp": "Spoken transcripts or informal interviews.",
+    "source": "https://github.com/petergyang/no-ai-slop",
+    "examples": {
+      "bad": ["Here's the thing: retries need jitter."],
+      "good": ["Retries without jitter synchronize load spikes."]
+    }
+  },
+  {
+    "id": "text.en.metaWriting",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:this (?:section|article|guide|post|document) (?:is organized|will (?:explore|cover|walk|look at|examine))|in this (?:article|post|guide|section),? (?:we|I)['’]?(?:ll| will)|the table below (?:compares|shows|summarizes))\\b",
+      "flags": "i"
+    },
+    "message": "Meta-commentary narrates the document instead of the subject.",
+    "fix": "Present the information directly; readers can see the layout.",
+    "fp": "Long reference manuals defining explicit scope boundaries.",
+    "source": "https://developers.google.com/style/highlights",
+    "examples": {
+      "bad": ["In this article, we will explore how locks work."],
+      "good": ["Advisory locks block conflicting schema migrations."]
+    }
+  },
+  {
+    "id": "text.en.stackedQualifier",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "could potentially",
+        "can potentially",
+        "may potentially",
+        "might possibly",
+        "could possibly",
+        "might arguably"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Stacked hedging qualifiers dilute the claim.",
+    "fix": "Keep one precise qualifier tied to the actual condition.",
+    "fp": "Scientific uncertainty calibrated to incomplete data.",
+    "source": "https://graphite.io/research/ai-tells",
+    "examples": {
+      "bad": ["This change could potentially reduce memory usage."],
+      "good": ["This change reduces peak heap usage when batches exceed 1,000 rows."]
+    }
+  },
+  {
+    "id": "text.en.stockEmailOpener",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "I hope this email finds you well",
+        "I hope this message finds you well",
+        "I hope you're doing well",
+        "I hope you are doing well",
+        "just checking in",
+        "gentle reminder"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Stock email phrasing delays the request.",
+    "fix": "Open with a brief greeting and state the request and deadline.",
+    "fp": "Formal external outreach or culturally expected deferential mail.",
+    "source": "https://styleguide.mailchimp.com/voice-and-tone/",
+    "examples": {
+      "bad": ["I hope this email finds you well. Just checking in on the invoice."],
+      "good": ["Hi Ana, could you confirm whether invoice #412 clears this Friday?"]
+    }
+  },
+  {
+    "id": "text.en.chatCloser",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "let me know if you need anything else",
+        "feel free to reach out",
+        "don't hesitate to reach out",
+        "would you like me to"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Conversational assistant closing pasted into a standalone document.",
+    "fix": "Remove chat sign-offs or link a real support channel.",
+    "fp": "Genuine customer support replies with an open help channel.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": ["Let me know if you need anything else!"],
+      "good": ["Report parser bugs in the issue tracker."]
+    }
+  },
+  {
+    "id": "text.en.placeholderName",
+    "domain": "text",
+    "langs": ["*"],
+    "scope": ["prose", "message", "uitext", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["John Doe", "Jane Doe", "Acme Corp", "Acme Inc", "Lorem ipsum"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Stock placeholder name or dummy text left in content.",
+    "fix": "Replace with a real verified name or clearly label as a demo.",
+    "fp": "Documentation explicitly illustrating example data.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["Prepared for Acme Corp by Jane Doe."],
+      "good": ["Prepared for Northwind Freight by Clara Mendez."]
+    }
+  },
+  {
+    "id": "text.en.notOnly",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bnot (?:only|merely|simply)\\b[^.!?\\n]{1,100}\\bbut also\\b",
+      "flags": "i"
+    },
+    "message": "Formulaic 'not only ... but also' pairing inflates routine traits.",
+    "fix": "List the concrete attributes directly without dramatic pairing.",
+    "fp": "Two genuinely contrasting properties that clarify scope.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": ["The CLI is not only fast, but also reliable."],
+      "good": ["The CLI parses 10,000 lines in 40 ms and exits non-zero on invalid UTF-8."]
+    }
+  },
+  {
+    "id": "text.en.lessMore",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bless (?:like )?(?:a|an)\\b[^.!?\\n]{1,50}\\bmore (?:like )?(?:a|an)\\b",
+      "flags": "i"
+    },
+    "message": "Aphoristic 'less a X, more a Y' comparison replaces concrete explanation.",
+    "fix": "Describe what the system does and when to use it.",
+    "fp": "Deliberate editorial analogies with clear domain explanation.",
+    "source": "https://graphite.io/research/ai-tells",
+    "examples": {
+      "bad": ["Think of it less like a linter, more like a compass."],
+      "good": ["It flags unused exports during CI and prints file and line numbers."]
+    }
+  },
+  {
+    "id": "text.en.rhetoricalQ",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:^|[.!?\\n]\\s*)(?:The (?:problem|result|solution|catch|secret|answer|best part|truth)\\?|Wait,|Sound familiar\\?)",
+      "flags": "i"
+    },
+    "message": "Staged micro-question creates simulated dialogue.",
+    "fix": "State the causal relation or outcome in a single declarative sentence.",
+    "fp": "Real FAQ sections or interview transcripts.",
+    "source": "https://www.ignorance.ai/p/the-field-guide-to-ai-slop",
+    "examples": {
+      "bad": ["The result? Faster builds across every branch."],
+      "good": ["Incremental caching cut CI build time from 6 minutes to 90 seconds."]
+    }
+  },
+  {
+    "id": "text.en.hedgingDisclaimer",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:while specific details are (?:limited|scarce)|not widely (?:available|documented|disclosed)|based on (?:the )?available information|in the (?:provided|available) (?:sources|search results)|maintains a low profile)\\b",
+      "flags": "i"
+    },
+    "message": "Didactic disclaimer narrates missing context instead of stating scope.",
+    "fix": "Cite the exact sources checked and omit unverified claims.",
+    "fp": "Investigative reports documenting archival gaps with dates.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["While specific details are limited, the service appears reliable."],
+      "good": ["Public status logs cover January through June; earlier uptime is unrecorded."]
+    }
+  },
+  {
+    "id": "text.en.strawMan",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:don['’]t get me wrong|I['’]m not saying|this is not to say|to be clear,|one might be tempted to|some (?:might|may|would) (?:say|argue)|a tempting approach would be)\\b",
+      "flags": "i"
+    },
+    "message": "Preemptive rebuttal argues against an unstated objection.",
+    "fix": "Drop the defensive hedge and state your position directly.",
+    "fp": "Debates directly addressing a cited counterargument.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["Don't get me wrong, tests are useful, but coverage targets mislead."],
+      "good": ["Line coverage alone misses unchecked error branches."]
+    }
+  },
+  {
+    "id": "text.en.comprehensive",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["comprehensive", "nuanced", "robust", "scalable", "intuitive", "powerful", "effortless", "effortlessly"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Unqualified capability adjective substitutes for measurable criteria.",
+    "fix": "Replace with tested limits, throughput, or supported workflows.",
+    "fp": "Technical specifications paired with benchmarks or error budgets.",
+    "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
+    "examples": {
+      "bad": ["A comprehensive, robust, and intuitive platform."],
+      "good": ["Supports OAuth2 PKCE, rate limits of 500 req/s, and keyboard navigation."]
+    }
+  },
+  {
+    "id": "text.en.resonate",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["resonate", "resonates", "resonating", "paradigm", "underpinnings", "profound", "facilitate", "facilitates", "facilitating", "exemplifies", "nestled", "vibrant"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Elevated abstract vocabulary common in unedited LLM prose.",
+    "fix": "Use plain verbs and concrete nouns specific to the subject.",
+    "fp": "Acoustics (resonate), philosophy (paradigm), or travel writing.",
+    "source": "https://arxiv.org/html/2406.07016v5",
+    "examples": {
+      "bad": ["Nestled in a vibrant ecosystem, this paradigm facilitates growth."],
+      "good": ["Located in the billing service, this queue batches webhook retries."]
+    }
+  },
+  {
+    "id": "text.en.theaterDismissal",
+    "domain": "text",
+    "langs": ["en"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:is|just|pure|mere|it['’]s|becomes) (?:\\w+ )?theater\\b",
+      "flags": "i"
+    },
+    "message": "Dismisses a practice as 'theater' instead of naming the failure.",
+    "fix": "State concretely what the practice fails to verify or prevent.",
+    "fp": "Performing arts or literal security-theater critique with evidence.",
+    "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
+    "examples": {
+      "bad": ["This review checklist is pure compliance theater."],
+      "good": ["The checklist signs off PRs without running integration tests."]
     }
   }
 ]
