@@ -60,7 +60,7 @@ file. If it fails or times out, continue without it and say so in one line.
 
 Do not average the judges away. Report:
 
-1. **Verdicts** — one line per judge: `blind-judge: generic`, `codex: mixed`…
+1. **Verdicts** — one line per judge with both scores: `blind-judge: specific, appeal 5`, `codex: mixed, appeal 8`… Specific with low appeal is a failure to fix, not a win.
 2. **Agreed tells** — tells two or more judges (or a judge and the detector)
    found. These are the real problems.
 3. **Disputed** — tells only one judge saw; say which and whether you agree,

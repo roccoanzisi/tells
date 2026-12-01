@@ -50,6 +50,11 @@ text and waive it with a reason (`tells-ignore <id> -- <why>`).
 
 ## Interfaces (pages, screens, components)
 
+- **Specific and more attractive, both.** The referent adds character; it
+  must not cost what makes a page pleasant: warmth that fits the subject, a
+  clear hierarchy, rhythm between sections, generous images, one obvious
+  action. A distinct page that is less inviting than the template is not an
+  improvement.
 - **Start from the referent and the content, not from a layout.** The
   category has its own anatomy (a menu, a timetable, a lineup, a ledger);
   build that, not hero + three feature cards + testimonials + CTA band.
@@ -102,9 +107,11 @@ of testing that did not happen.
 
 1. **Swap test**: could this sentence, section, screen or function be pasted
    into a competitor's project unchanged? If yes, it is not done.
-2. **Mirror test**: what would a different project in the same category get
+2. **Appeal test** (interfaces): would the audience find it more inviting
+   than the obvious template version? If not, it is not done.
+3. **Mirror test**: what would a different project in the same category get
    from the same request? Change at least one decision so this one would not.
-3. Run `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" scan <changed files>` and handle
+4. Run `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" scan <changed files>` and handle
    every finding.
-4. For finished user-facing work (a page, a launch post, a README), offer
+5. For finished user-facing work (a page, a launch post, a README), offer
    `/tells:judge`: blind reviewers who have not seen the brief.

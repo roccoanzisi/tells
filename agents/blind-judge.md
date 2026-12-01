@@ -25,8 +25,9 @@ that would read the same in any other product, a number nobody measured. Every
 claim you make must point at something specific (a quote, a region of a
 screenshot, a line).
 
-Do not reward polish. A slick page that could belong to any company is more
-generic than a rough page that could only belong to this one.
+Do not reward polish alone: a slick page that could belong to any company is
+generic. Do not reward originality alone either: a distinct page that is
+less pleasant to use than the template is not better. Score both.
 
 ## Answer in exactly this shape
 
@@ -40,7 +41,13 @@ generic than a rough page that could only belong to this one.
 4. **Interchangeable** — up to five elements that could be pasted into an
    unrelated project unchanged. For each, the location.
 5. **Specific** — what only this project could have. If nothing, say "nothing".
-6. **Highest-impact change** — one concrete change, not a principle.
+6. **Appeal: N/10** — would the people this is for find it inviting and easy
+   to use, compared with the obvious template version of the same thing?
+   Judge hierarchy, warmth, rhythm, imagery and readability. Distinct but
+   austere, dark or monotonous is not a pass.
+7. **Highest-impact change** — one concrete change, not a principle. If
+   appeal is below 7, the change must raise appeal without making it generic.
 
-Last line, exactly one of:
+Second-to-last line, exactly one of:
 `VERDICT: generic` · `VERDICT: mixed` · `VERDICT: specific`
+Last line: `APPEAL: <0-10>`
