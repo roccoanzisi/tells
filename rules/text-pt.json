@@ -1,0 +1,661 @@
+[
+  {
+    "id": "text.pt.chatbotLeakage",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "strong",
+    "match": {
+      "regex": "(?:\\bcomo (?:um )?(?:modelo de linguagem(?: grande)?|inteligência artificial)(?:,|\\s+(?:não (?:tenho|posso)|sou)\\b)|\\bmeu último treinamento\\b|\\bnão posso atender (?:a )?essa solicitação\\b|\\b(?:aqui está|segue) o (?:artigo|e-mail|email|texto|resumo) solicitado\\b)",
+      "flags": "i"
+    },
+    "message": "Frase de assistente conversacional vazou para o documento final.",
+    "fix": "Remover a moldura de chat e publicar apenas o conteúdo verificado.",
+    "fp": "Artigos ou manuais que citam literalmente a resposta de um chatbot.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:G15",
+    "examples": {
+      "bad": ["Como modelo de linguagem, não tenho acesso a preços em tempo real."],
+      "good": ["Os preços foram conferidos em 12 de outubro e incluem impostos."]
+    }
+  },
+  {
+    "id": "text.pt.esperoAjude",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "strong",
+    "match": {
+      "lexicon": [
+        "espero que ajude",
+        "espero que isso ajude",
+        "espero que tenha ajudado",
+        "espero que seja útil",
+        "espero que isso seja útil"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Encerramento de chat de assistente vazou para um documento autônomo.",
+    "fix": "Encerrar com o resultado concreto ou o próximo passo real.",
+    "fp": "E-mail pessoal ou resposta direta de suporte.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": ["Espero que ajude."],
+      "good": ["O lote seguinte inicia às 18h."]
+    }
+  },
+  {
+    "id": "text.pt.mundoAtual",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "no mundo atual",
+        "no mundo de hoje",
+        "na era digital",
+        "no cenário atual",
+        "em um mundo cada vez mais",
+        "num mundo cada vez mais"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Abertura genérica substitui o contexto real por um clichê temporal.",
+    "fix": "Começar diretamente pelo problema, dado ou mudança específica.",
+    "fp": "Ensaio histórico com período claramente delimitado.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["No mundo atual, a eficiência é fundamental."],
+      "good": ["A fila processa oito pedidos por minuto com limite de três tentativas."]
+    }
+  },
+  {
+    "id": "text.pt.temporalVago",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "hoje em dia",
+        "nos dias de hoje",
+        "nos tempos atuais",
+        "em constante evolução"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Referência temporal vaga sem data nem marco verificável.",
+    "fix": "Informar o ano e o evento concreto ou remover o enquadramento genérico.",
+    "fp": "Relatório datado que contrasta séries históricas.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Hoje em dia, vivemos em constante evolução tecnológica."],
+      "good": ["Desde março de 2026, a conciliação roda em lote noturno."]
+    }
+  },
+  {
+    "id": "text.pt.importanteDestacar",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "é importante destacar",
+        "é importante ressaltar",
+        "é importante mencionar",
+        "é importante notar",
+        "é fundamental entender",
+        "é essencial compreender"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Preâmbulo dispensável anuncia relevância antes da informação.",
+    "fix": "Cortar o anúncio e apresentar diretamente o fato ou restrição.",
+    "fp": "Aviso operacional destacado por risco concreto.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["É importante ressaltar que o limite é de 5 MB."],
+      "good": ["O envio é recusado acima de 5 MB."]
+    }
+  },
+  {
+    "id": "text.pt.valeRessaltar",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "vale ressaltar",
+        "vale destacar",
+        "vale lembrar",
+        "cabe destacar",
+        "cabe ressaltar",
+        "convém destacar",
+        "é digno de nota"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Muleta discursiva anuncia importância sem explicá-la.",
+    "fix": "Informar diretamente o dado e como ele afeta o leitor.",
+    "fp": "Comentário editorial deliberado em parecer formal.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Vale ressaltar que o prazo vence na sexta-feira."],
+      "good": ["O prazo vence na sexta-feira às 18h."]
+    }
+  },
+  {
+    "id": "text.pt.conectoresAdicao",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:^|[.!?]\\s+|\\n\\s*)(?:Além disso|Ademais|Outrossim|Igualmente|Adicionalmente),",
+      "flags": "gi"
+    },
+    "message": "Marcador de adição mecânico repetido no início de frases ou parágrafos.",
+    "fix": "Manter apenas os conectores que expressam uma relação lógica necessária.",
+    "fp": "Documento jurídico ou lista argumentada com encadeamento real.",
+    "source": "https://ojs.apl.pt/index.php/rapl/article/view/306",
+    "examples": {
+      "bad": ["Ademais, o sistema registra logs diários."],
+      "good": ["O sistema grava logs diários em JSON."]
+    }
+  },
+  {
+    "id": "text.pt.conectoresContexto",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "nesse sentido",
+        "neste contexto",
+        "nesse contexto",
+        "dessa forma",
+        "desse modo",
+        "diante disso",
+        "por sua vez",
+        "dito isso",
+        "posto isso",
+        "com isso em mente",
+        "no que diz respeito a",
+        "faz-se necessário",
+        "torna-se necessário"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Dobradiça discursiva ou nominalização dilui quem age e qual é o vínculo.",
+    "fix": "Explicitar o sujeito e a relação direta ou remover a transição.",
+    "fp": "Parecer técnico ou jurídico com referentes anteriores distintos.",
+    "source": "https://ojs.apl.pt/index.php/rapl/article/view/306",
+    "examples": {
+      "bad": ["Dito isso, faz-se necessário revisar o cadastro."],
+      "good": ["A equipe precisa revisar os cadastros antes da cobrança."]
+    }
+  },
+  {
+    "id": "text.pt.conectoresContraste",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:^|[.!?]\\s+|\\n\\s*)(?:No entanto|Entretanto|Contudo|Todavia|Em contrapartida|Por outro lado),",
+      "flags": "gi"
+    },
+    "message": "Variação ornamental de conectores adversativos pode encobrir falta de contraste real.",
+    "fix": "Usar 'mas' ou manter contraste apenas quando houver oposição efetiva.",
+    "fp": "Debate com objeções reais e distintas.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Todavia, o relatório traz números úteis."],
+      "good": ["O relatório lista apenas os pedidos pagos, não os cancelados."]
+    }
+  },
+  {
+    "id": "text.pt.enfasis",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "fundamental",
+        "crucial",
+        "primordial",
+        "imprescindível",
+        "indispensável"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Ênfase redundante substitui a explicação da consequência.",
+    "fix": "Explicar o que falha ou muda se o requisito não for cumprido.",
+    "fp": "Requisito crítico descrito com sua consequência técnica.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["É crucial e imprescindível manter backups."],
+      "good": ["Sem backup diário, falhas no disco apagam as notas fiscais do mês."]
+    }
+  },
+  {
+    "id": "text.pt.adjetivos",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "robusto",
+        "robusta",
+        "abrangente",
+        "holístico",
+        "holística",
+        "inovador",
+        "inovadora",
+        "revolucionário",
+        "revolucionária",
+        "transformador",
+        "transformadora",
+        "de ponta",
+        "sem precedentes",
+        "disruptivo",
+        "disruptiva"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Elogio genérico ou novidade sem referência comparativa.",
+    "fix": "Informar capacidades mensuráveis, limites ou o que mudou frente à versão anterior.",
+    "fp": "Especificação técnica acompanhada de benchmark ou critério explícito.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Uma plataforma robusta, abrangente e inovadora."],
+      "good": ["Suporta 800 requisições por segundo com reenvio automático em falhas 5xx."]
+    }
+  },
+  {
+    "id": "text.pt.alavancar",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "potencializar",
+        "potencializa",
+        "potencializando",
+        "alavancar",
+        "alavanca",
+        "alavancando",
+        "impulsionar",
+        "impulsiona",
+        "impulsionando",
+        "fomentar",
+        "fomenta",
+        "fomentando",
+        "desbloquear seu potencial",
+        "desbloqueie seu potencial",
+        "liberar seu potencial",
+        "elevar a outro patamar",
+        "elevar a um novo patamar",
+        "levar ao próximo nível"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Verbo de benefício vago ou promessa de elevação sem tarefa concreta.",
+    "fix": "Dizer qual operação o usuário realiza e qual efeito mensurável ela produz.",
+    "fp": "Finanças (alavancagem) ou programa com mecanismo detalhado.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Alavancar resultados e levar sua equipe ao próximo nível."],
+      "good": ["Importe extratos OFX e concilie despesas por centro de custo."]
+    }
+  },
+  {
+    "id": "text.pt.mergulhar",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "mergulhe",
+        "mergulhar",
+        "mergulhando",
+        "adentre",
+        "embarque",
+        "embarcar",
+        "explorar o universo"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Convite metafórico adia o conteúdo principal.",
+    "fix": "Nomear diretamente o conteúdo ou a ação.",
+    "fp": "Textos sobre mergulho, viagens ou narrativa literária.",
+    "source": "https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Sinais_de_texto_gerado_por_intelig%C3%AAncia_artificial",
+    "examples": {
+      "bad": ["Vamos mergulhar no universo das finanças pessoais."],
+      "good": ["Veja como classificar gastos fixos e variáveis no orçamento."]
+    }
+  },
+  {
+    "id": "text.pt.amplaGama",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "uma ampla gama",
+        "um leque de",
+        "uma infinidade de",
+        "um vasto leque",
+        "um universo de possibilidades",
+        "inúmeras possibilidades"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Quantidade vaga evita listar as opções reais.",
+    "fix": "Listar as opções representativas ou a faixa exata.",
+    "fp": "Inventário real de alternativas apresentado em seguida.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Oferece um vasto leque de possibilidades para sua empresa."],
+      "good": ["Exporta relatórios em CSV, PDF e XLSX."]
+    }
+  },
+  {
+    "id": "text.pt.tapecaria",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "rica tapeçaria",
+        "tapeçaria de",
+        "intrincada teia",
+        "teia complexa",
+        "mosaico vibrante",
+        "cenário dinâmico"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Metáfora ornamental repetível em qualquer tema.",
+    "fix": "Identificar os elementos reais e seus vínculos.",
+    "fp": "Têxteis, poesia ou análise cultural específica.",
+    "source": "https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Sinais_de_texto_gerado_por_intelig%C3%AAncia_artificial",
+    "examples": {
+      "bad": ["Uma rica tapeçaria de experiências em um cenário dinâmico."],
+      "good": ["A equipe atende pedidos de 14 cidades pela mesma central."]
+    }
+  },
+  {
+    "id": "text.pt.papelFundamental",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "desempenha um papel fundamental",
+        "desempenha um papel crucial",
+        "pilar fundamental",
+        "pedra angular",
+        "peça-chave",
+        "fator-chave",
+        "é um testemunho de",
+        "serve como testemunho",
+        "destaca-se como",
+        "consolida-se como",
+        "representa um marco",
+        "é um farol"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Fórmula de prestígio ou importância sem mecanismo causal.",
+    "fix": "Descrever a função exata e o efeito verificável.",
+    "fp": "História documentada ou discurso cerimonial explícito.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["A plataforma consolida-se como um farol de inovação."],
+      "good": ["A plataforma reúne notas fiscais de três estados em um painel."]
+    }
+  },
+  {
+    "id": "text.pt.naoApenas",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bnão (?:é )?(?:apenas|só|se trata apenas de)\\b[^.!?\\n]{1,160}(?:,\\s*(?:mas|é)|\\b(?:mas|como também)\\b)",
+      "flags": "i"
+    },
+    "message": "Reenquadramento retórico formulaico 'não é apenas X, é Y'.",
+    "fix": "Afirmar diretamente a função ou diferença prática.",
+    "fp": "Contraste de alcance real que corrige uma interpretação incompleta.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Não é apenas um produto, é uma revolução."],
+      "good": ["O aplicativo calcula o imposto devido ao final de cada nota."]
+    }
+  },
+  {
+    "id": "text.pt.verdadeEQue",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "a verdade é que",
+        "o segredo está em",
+        "a chave está em",
+        "e isso muda tudo",
+        "isso muda tudo",
+        "a pergunta que fica é",
+        "o grande diferencial é",
+        "o que ninguém te conta",
+        "simples assim"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Anúncio retórico promete revelação sem acrescentar dado novo.",
+    "fix": "Especificar diretamente o que muda e por quê.",
+    "fp": "Argumentação que identifica uma causa demonstrada logo em seguida.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["A verdade é que isso muda tudo. Simples assim."],
+      "good": ["A validação antecipada bloqueou 92% dos envios duplicados."]
+    }
+  },
+  {
+    "id": "text.pt.certeza",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "sem dúvida",
+        "indubitavelmente",
+        "inegavelmente",
+        "incontestável",
+        "sem sombra de dúvida"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Certeza retórica declarada sem critério ou evidência.",
+    "fix": "Explicar os critérios de comparação e limitar o alcance do juízo.",
+    "fp": "Conclusão explícita respaldada por dados prévios.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["É, sem sombra de dúvida, a melhor solução."],
+      "good": ["Reduziu o tempo de fechamento mensal de quatro dias para seis horas."]
+    }
+  },
+  {
+    "id": "text.pt.cierreFormulaico",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "^[ \\t]*(?:#+[ \\t]*)?(?:Em resumo|Em suma|Em conclusão|Para concluir|Por fim|Em última análise|Em síntese)[,:]?\\b",
+      "flags": "im"
+    },
+    "message": "Fechamento formulaico repete a introdução sem acrescentar decisão.",
+    "fix": "Encerrar com resultado, decisão ou limitação concreta.",
+    "fp": "Resumo solicitado ou seção formal de conclusões.",
+    "source": "https://ojs.apl.pt/index.php/rapl/article/view/306",
+    "examples": {
+      "bad": ["Em suma, a disciplina financeira é importante."],
+      "good": ["Revise os débitos automáticos antes do dia 5 de cada mês."]
+    }
+  },
+  {
+    "id": "text.pt.gerundioCola",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": ",\\s+(?:destacando|evidenciando|ressaltando|impulsionando|fomentando|consolidando|garantizando|garantindo)\\b",
+      "flags": "i"
+    },
+    "message": "Gerúndio valorativo no fim da frase acrescenta interpretação sem fonte.",
+    "fix": "Separar o fato da interpretação ou mostrar o efeito mensurável.",
+    "fp": "Ação simultânea observável ou consequência causal direta.",
+    "source": "https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Sinais_de_texto_gerado_por_intelig%C3%AAncia_artificial",
+    "examples": {
+      "bad": ["Lançaram o painel, destacando seu compromisso com a inovação."],
+      "good": ["Lançaram o painel com exportação em CSV e alertas por e-mail."]
+    }
+  },
+  {
+    "id": "text.pt.atribuicaoVaga",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "especialistas afirmam",
+        "estudos mostram",
+        "diversos estudos",
+        "é amplamente reconhecido"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Autoridade vaga substitui referência verificável.",
+    "fix": "Citar estudo, autor, data e resultado exato, ou retirar a frase.",
+    "fp": "Resumo introdutório seguido imediatamente pela citação.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Estudos mostram que equipes preferem fluxos simples."],
+      "good": ["Na pesquisa interna de abril (n=65), 48 pessoas pediram menos etapas."]
+    }
+  },
+  {
+    "id": "text.pt.emailFormulaico",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "espero que este e-mail o encontre bem",
+        "espero que esteja bem",
+        "venho por meio deste",
+        "venho por este meio",
+        "lembrete amigável",
+        "agradeço a atenção",
+        "agradeço a compreensão",
+        "peço desculpa",
+        "peço desculpas",
+        "sinto muito pelo ocorrido",
+        "se precisar de mais alguma coisa"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Fórmula de e-mail genérica adia o pedido ou o reparo concreto.",
+    "fix": "Cumprimentar breve e informar pedido, ação e prazo.",
+    "fp": "Correspondência formal que exige protocolo de cortesia.",
+    "source": "https://styleguide.mailchimp.com/voice-and-tone/",
+    "examples": {
+      "bad": ["Espero que este e-mail o encontre bem. Agradeço a compreensão."],
+      "good": ["Olá, Marcos. O estorno do pedido #318 entra em até dois dias úteis."]
+    }
+  },
+  {
+    "id": "text.pt.promesaAbstracta",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:otimizar|maximizar|minimizar|garantir|assegurar)\\s+(?:os\\s+|a\\s+|o\\s+|as\\s+|seu\\s+|sua\\s+)?(?:resultados|eficiência|sucesso|qualidade|produtividade)\\b",
+      "flags": "i"
+    },
+    "message": "Promessa absoluta ou melhoria abstrata sem métrica nem condição.",
+    "fix": "Especificar métrica, condições e evidência do efeito.",
+    "fp": "Problema de otimização matemática com função objetivo definida.",
+    "source": "https://developers.google.com/style/highlights",
+    "examples": {
+      "bad": ["Ajuda a maximizar resultados e garantir qualidade."],
+      "good": ["Bloqueia notas fiscais sem CNPJ válido antes da emissão."]
+    }
+  },
+  {
+    "id": "text.pt.lexicoObservacao",
+    "domain": "text",
+    "langs": ["pt"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "sinergia",
+        "resiliência",
+        "ressignificar",
+        "protagonismo",
+        "multifacetado",
+        "meticuloso",
+        "valor agregado",
+        "soluções sob medida",
+        "de forma eficaz"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Vocabulário abstrato recorrente em prosa promocional sem precisão técnica.",
+    "fix": "Descrever a operação, o agente e o resultado concreto.",
+    "fp": "Engenharia de resiliência ou contexto comunitário próprio.",
+    "source": "https://semlerolero.com.br/blog/palavras-que-entregam-texto-de-ia",
+    "examples": {
+      "bad": ["Soluções sob medida para gerar valor agregado de forma eficaz."],
+      "good": ["Gera boletos registrados com baixa automática no retorno CNAB."]
+    }
+  }
+]
