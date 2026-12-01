@@ -1,6 +1,6 @@
-node_modules/
-evals/results/
-.tells-cache/
-*.log
 corpus/human
+evals/results/
+*.log
+node_modules/
 __pycache__/
+.tells-cache/

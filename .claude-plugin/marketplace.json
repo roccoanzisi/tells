@@ -1,0 +1,14 @@
+{
+  "name": "tells",
+  "owner": { "name": "roccoanzisi", "url": "https://github.com/roccoanzisi" },
+  "description": "Marketplace for the tells plugin.",
+  "plugins": [
+    {
+      "name": "tells",
+      "source": "./",
+      "description": "Stops AI work from looking AI-made: brief before, detector during, blind judges after.",
+      "category": "development",
+      "tags": ["ai-slop", "writing", "design", "code-review"]
+    }
+  ]
+}

@@ -1,1 +1,39 @@
-{"name":"tells","version":"0.0.1","description":"tmp"}
+{
+  "name": "tells",
+  "displayName": "tells",
+  "version": "0.1.0",
+  "description": "Stops AI work from looking AI-made. Anchors each project in real facts before writing, catches tells in prose, UI, code, tests and commit messages as they are written, stops unverified 'tests pass' claims, and runs blind reviewers (Claude subagents, plus Codex/agy/Gemini if installed).",
+  "author": { "name": "roccoanzisi", "url": "https://github.com/roccoanzisi" },
+  "homepage": "https://github.com/roccoanzisi/tells",
+  "repository": "https://github.com/roccoanzisi/tells",
+  "license": "MIT",
+  "keywords": ["ai-slop", "ai-tells", "writing", "design", "code-review", "reward-hacking", "linter", "i18n"],
+  "userConfig": {
+    "mode": {
+      "type": "string",
+      "title": "Mode",
+      "description": "coach: findings go back to Claude as feedback. strict: strong findings block the edit until fixed. off: hooks stay quiet (skills still work).",
+      "default": "coach",
+      "options": ["coach", "strict", "off"]
+    },
+    "langs": {
+      "type": "string",
+      "title": "Languages",
+      "description": "Comma-separated languages for prose rules (en, es, pt). The first one is the fallback for short texts.",
+      "default": "en,es,pt"
+    },
+    "stop_check": {
+      "type": "boolean",
+      "title": "Check final replies",
+      "description": "Ask Claude to fix a reply that claims tests or builds passed when nothing was run this turn, or that opens with flattery.",
+      "default": true
+    },
+    "brief_reminder": {
+      "type": "boolean",
+      "title": "Brief reminder",
+      "description": "When you ask for something new and the project has no .tells/brief.md, remind Claude to pin down the real facts first.",
+      "default": true
+    }
+  },
+  "experimental": { "evals": "./evals" }
+}

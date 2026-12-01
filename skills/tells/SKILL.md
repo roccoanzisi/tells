@@ -1,0 +1,110 @@
+---
+name: tells
+description: The working standard that keeps AI-made work from reading as AI-made. Use whenever producing something a person will read, see or ship — a page, screen or component; a README, doc, post, email, reply or UI copy; code, tests, a commit message or PR — and whenever the user asks for something "not generic", "human", "real" or "not AI-looking".
+---
+
+# tells
+
+AI output reads as AI output when nobody made the decisions: every gap gets
+the average of everything the model has seen. The fix is not a list of banned
+words (avoiding the last wave of tells just produces the next one). It is to
+decide, from facts about this project, at every point where you would
+otherwise reach for the default.
+
+The tells hooks report tells in what you write. Treat a report as a reason to
+look again, not as a word to swap. When one is a false positive, leave the
+text and waive it with a reason (`tells-ignore <id> -- <why>`).
+
+## Before you make it
+
+- **Read `.tells/brief.md`** if it exists and follow it. If you are making
+  something new and there is none, get the facts first (`/tells:brief`): who
+  it is for, what real material exists, what real-world thing it resembles,
+  what it must not look or sound like.
+- **Never invent facts.** No made-up numbers, customers, logos, testimonials,
+  quotes, ratings, team members, prices or case studies. A missing fact
+  becomes a visible placeholder (`[needs: real price]`) and a question to the
+  user. Fake proof is the most damaging tell there is.
+
+## Prose (docs, posts, emails, replies, UI copy)
+
+- Lead with the point. No opener announcing what comes next, no closer
+  restating what was said, no question at the end nobody asked for.
+- Each sentence carries information: a fact, a number, a name, a decision,
+  an example. If it can be deleted with no loss, delete it.
+- Plain words. Inflated vocabulary ("delve", "seamless", "robust",
+  "leverage", "elevate", "crucial", "tapestry", "landscape"; in Spanish
+  "sumergirnos", "en el vertiginoso mundo", "potenciá"; in Portuguese
+  "mergulhar", "no cenário atual") signals that the sentence has nothing in it.
+- Shape follows content: do not force lists into threes, do not frame
+  everything as "it's not X, it's Y", do not make every paragraph the same
+  length, do not bold half the sentences, do not put emoji on bullets.
+- Use the punctuation and capitalisation the language really uses. Spanish
+  and Portuguese headings are sentence case; em dashes are not a substitute
+  for commas.
+- Write in the voice of the person or brand (the brief, their own messages),
+  not in assistant voice.
+- Do not overcorrect into a new style: one plain "important" or one dash is
+  fine. The test is whether a careful human writer would write this sentence
+  here.
+
+## Interfaces (pages, screens, components)
+
+- **Start from the referent and the content, not from a layout.** The
+  category has its own anatomy (a menu, a timetable, a lineup, a ledger);
+  build that, not hero + three feature cards + testimonials + CTA band.
+- **Type**: pick faces for this referent and say why. Inter/system sans by
+  default is wave one; Fraunces or Instrument Serif on cream is wave two.
+  Both are defaults.
+- **Color**: derived from the referent or the brand, one accent with a job.
+  Not purple-to-blue, not neon on near-black, not cream and terracotta
+  because they felt "premium".
+- **No decorative tells**: gradient text, eyebrow labels in tracked caps, a
+  pill badge above the headline, emoji as icons, glassmorphism, glow blobs,
+  identical icon-tile cards, fake browser chrome, a logo wall, big unsourced
+  stats, a marquee.
+- **Real pictures** (the user's photos, real screenshots of the product) or
+  honest placeholder slots. Not stock, not drawn illustrations to fill space.
+- States are part of the design: empty, loading and error states written for
+  this domain, not "No data available".
+- Look at it: screenshot desktop and mobile and judge the result, not the
+  code.
+
+## Code and tests
+
+- Write the code this codebase would contain: its patterns, its names, its
+  level of abstraction. No wrapper used once, no option nobody asked for.
+- Comments explain why, never what the next line does, never the history of
+  the edit ("Added X", "Updated to use Y", "Step 1:").
+- Errors surface. No catch that discards, no silent fallback to mock or
+  default data, no `@ts-ignore` / `eslint-disable` / `# type: ignore` to get
+  past a check.
+- Tests assert behaviour that could fail. Never skip, delete, loosen or
+  rewrite a test to match wrong output, and never special-case test inputs in
+  the implementation. If it cannot pass yet, say so.
+- No `_v2`, `_new`, `Enhanced`, `Final` copies next to the original: change
+  the original.
+
+## Commit messages and PRs
+
+Say what changed and why in the project's convention. No "This commit
+enhances…", no emoji headers, no bullet list restating the diff, no claims
+of testing that did not happen.
+
+## How you talk to the user
+
+- No flattery ("Great question", "You're absolutely right"). If the user is
+  right, act on it; if they are wrong, say so with the reason.
+- Report what you actually ran and its real output. "Tests pass" only after
+  running them in this turn; otherwise say plainly what was not verified.
+
+## Before handing it back
+
+1. **Swap test**: could this sentence, section, screen or function be pasted
+   into a competitor's project unchanged? If yes, it is not done.
+2. **Mirror test**: what would a different project in the same category get
+   from the same request? Change at least one decision so this one would not.
+3. Run `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" scan <changed files>` and handle
+   every finding.
+4. For finished user-facing work (a page, a launch post, a README), offer
+   `/tells:judge`: blind reviewers who have not seen the brief.
