@@ -80,18 +80,57 @@ test('stop conduct and disabled stop check', t => {
   assert.equal(invoke('stop', { transcript_path: file }), undefined);
 });
 
-test('prompt reminder is once per session and brief is injected on start', t => {
+test('prompt injects the standard per kind of work, full once then short, brief reminder once', t => {
   const { cwd, invoke } = fixture(t);
   assert.equal(invoke('session-start'), undefined);
   assert.equal(invoke('user-prompt', { prompt: 'Explain the queue.' }), undefined);
-  assert.ok(invoke('user-prompt', { prompt: 'Crear una página para el museo.' }).hookSpecificOutput.additionalContext.includes('no brief'));
-  assert.equal(invoke('user-prompt', { prompt: 'Build a landing page.' }), undefined);
+  const first = invoke('user-prompt', { prompt: 'Crear una página para el museo.' }).hookSpecificOutput.additionalContext;
+  assert.ok(first.includes('tells — new interface'));
+  assert.ok(first.includes('No .tells/brief.md'));
+  const second = invoke('user-prompt', { prompt: 'Build a landing page.' }).hookSpecificOutput.additionalContext;
+  assert.ok(second.startsWith('tells: same standard'));
+  assert.ok(!second.includes('No .tells/brief.md'));
+  const prose = invoke('user-prompt', { prompt: 'Escribí un post para el blog de la escuela.' }).hookSpecificOutput.additionalContext;
+  assert.ok(prose.includes('tells — text people will read'));
+  const code = invoke('user-prompt', { prompt: 'Fix the failing test in parser.ts' }).hookSpecificOutput.additionalContext;
+  assert.ok(code.includes('Never skip, loosen or rewrite a test'));
+  // Compaction drops the injected text from context: the next prompt gets it in full again.
+  invoke('session-start', { source: 'compact' });
+  assert.ok(invoke('user-prompt', { prompt: 'Build a landing page.' }).hookSpecificOutput.additionalContext.includes('tells — new interface'));
   fs.mkdirSync(path.join(cwd, '.tells'));
   fs.writeFileSync(path.join(cwd, '.tells/brief.md'), 'For the museum.\n' + 'x'.repeat(2000));
   const output = invoke('session-start').hookSpecificOutput;
   assert.equal(output.hookEventName, 'SessionStart');
-  assert.equal(output.additionalContext.length, 'tells brief for this project:\n'.length + 1800);
-  assert.equal(invoke('user-prompt', { prompt: 'Build a landing page.', session_id: 'other' }), undefined);
+  assert.ok(output.additionalContext.includes('For the museum.'));
+  assert.ok(output.additionalContext.length < 2000);
+  const withBrief = invoke('user-prompt', { prompt: 'Build a landing page.', session_id: 'other' }).hookSpecificOutput.additionalContext;
+  assert.ok(!withBrief.includes('No .tells/brief.md'));
+});
+
+test('stop asks once for a self-review of substantial user-facing files', t => {
+  const { cwd, invoke, configure } = fixture(t);
+  const file = path.join(cwd, 't.jsonl');
+  const page = Array.from({ length: 60 }, (_, i) => `<p>line ${i}</p>`).join('\n');
+  const lines = [
+    { type: 'user', message: { content: 'Make the page.' } },
+    { type: 'assistant', message: { content: [{ type: 'tool_use', id: 'w1', name: 'Write', input: { file_path: path.join(cwd, 'index.html'), content: page } }] } },
+    { type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 'w1', content: 'ok' }] } },
+    { type: 'assistant', message: { content: 'Done: index.html.' } },
+  ];
+  fs.writeFileSync(file, lines.map(l => JSON.stringify(l)).join('\n'));
+  const out = invoke('stop', { transcript_path: file, last_assistant_message: 'Done: index.html.' });
+  assert.equal(out.decision, 'block');
+  assert.ok(out.reason.includes('self-review'));
+  assert.ok(out.reason.includes('index.html'));
+  // Once per file per session.
+  assert.equal(invoke('stop', { transcript_path: file, last_assistant_message: 'Done.' }), undefined);
+  // Small edits and code-only files do not trigger it.
+  const small = [lines[0], { type: 'assistant', message: { content: [{ type: 'tool_use', id: 'e1', name: 'Edit', input: { file_path: path.join(cwd, 'a.md'), old_string: 'a', new_string: 'b' } }] } }];
+  fs.writeFileSync(file, small.map(l => JSON.stringify(l)).join('\n'));
+  assert.equal(invoke('stop', { transcript_path: file, last_assistant_message: 'Done.', session_id: 's2' }), undefined);
+  configure({ selfReview: false });
+  fs.writeFileSync(file, lines.map(l => JSON.stringify(l)).join('\n'));
+  assert.equal(invoke('stop', { transcript_path: file, last_assistant_message: 'Done.', session_id: 's3' }), undefined);
 });
 
 test('all hooks fail open with malformed stdin and internal errors', t => {

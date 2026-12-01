@@ -3,18 +3,34 @@
   "displayName": "tells",
   "version": "0.1.0",
   "description": "Stops AI work from looking AI-made. Anchors each project in real facts before writing, catches tells in prose, UI, code, tests and commit messages as they are written, stops unverified 'tests pass' claims, and runs blind reviewers (Claude subagents, plus Codex/agy/Gemini if installed).",
-  "author": { "name": "roccoanzisi", "url": "https://github.com/roccoanzisi" },
+  "author": {
+    "name": "roccoanzisi",
+    "url": "https://github.com/roccoanzisi"
+  },
   "homepage": "https://github.com/roccoanzisi/tells",
   "repository": "https://github.com/roccoanzisi/tells",
   "license": "MIT",
-  "keywords": ["ai-slop", "ai-tells", "writing", "design", "code-review", "reward-hacking", "linter", "i18n"],
+  "keywords": [
+    "ai-slop",
+    "ai-tells",
+    "writing",
+    "design",
+    "code-review",
+    "reward-hacking",
+    "linter",
+    "i18n"
+  ],
   "userConfig": {
     "mode": {
       "type": "string",
       "title": "Mode",
       "description": "coach: findings go back to Claude as feedback. strict: strong findings block the edit until fixed. off: hooks stay quiet (skills still work).",
       "default": "coach",
-      "options": ["coach", "strict", "off"]
+      "options": [
+        "coach",
+        "strict",
+        "off"
+      ]
     },
     "langs": {
       "type": "string",
@@ -31,9 +47,17 @@
     "brief_reminder": {
       "type": "boolean",
       "title": "Brief reminder",
-      "description": "When you ask for something new and the project has no .tells/brief.md, remind Claude to pin down the real facts first.",
+      "description": "When you ask for something new and the project has no .tells/brief.md, Claude collects the real facts first (and asks for missing ones) instead of filling gaps with defaults.",
+      "default": true
+    },
+    "self_review": {
+      "type": "boolean",
+      "title": "Self-review before handing back",
+      "description": "When a turn creates or rewrites a substantial page, document or UI file, Claude scans it and replaces its three most generic decisions once before replying. Costs one extra step; it is where most of the improvement comes from.",
       "default": true
     }
   },
-  "experimental": { "evals": "./evals" }
+  "experimental": {
+    "evals": "./evals"
+  }
 }
