@@ -2,9 +2,11 @@
   {
     "id": "ui.class.purpleBlue",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "class",
-    "severity": "strong",
+    "severity": "weak",
     "match": {
       "regex": "(?=[^\\n]*\\bbg-(?:gradient|linear)-to-[rblt]{1,2}\\b)(?=[^\\n]*\\bfrom-(?:purple|violet|indigo)-[\\w/]+)(?=[^\\n]*\\bto-(?:blue|indigo|cyan)-[\\w/]+)[^\\n]+",
       "flags": ""
@@ -14,18 +16,26 @@
     "fp": "Brand palettes built explicitly around violet and blue.",
     "source": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
     "examples": {
-      "bad": ["bg-gradient-to-r from-purple-500 to-blue-500"],
-      "good": ["bg-stone-900 text-stone-50"]
+      "bad": [
+        "bg-gradient-to-r from-purple-500 to-blue-500"
+      ],
+      "good": [
+        "bg-stone-900 text-stone-50"
+      ]
     }
   },
   {
     "id": "ui.class.rounded",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "class",
-    "severity": "weak",
+    "severity": "info",
     "match": {
-      "lexicon": ["rounded-2xl"],
+      "lexicon": [
+        "rounded-2xl"
+      ],
       "wholeWord": true,
       "caseInsensitive": true
     },
@@ -34,16 +44,22 @@
     "fp": "Design systems whose component tokens standardize on 16px radii.",
     "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
     "examples": {
-      "bad": ["rounded-2xl p-6"],
-      "good": ["border-b p-4"]
+      "bad": [
+        "rounded-2xl p-6"
+      ],
+      "good": [
+        "border-b p-4"
+      ]
     }
   },
   {
     "id": "ui.css.purpleBlue",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "css",
-    "severity": "strong",
+    "severity": "weak",
     "match": {
       "regex": "(?:linear|radial|conic)-gradient\\([^;{}]*(?:purple|violet|indigo|#(?:a855f7|9333ea|8b5cf6|7c3aed|6366f1|4f46e5)|(?:270|271|280)(?:deg)?)[^;{}]*(?:blue|indigo|#(?:3b82f6|2563eb)|(?:217|220|240)(?:deg)?)[^;{}]*\\)",
       "flags": "i"
@@ -53,16 +69,22 @@
     "fp": "Brand assets with an explicit violet-blue identity.",
     "source": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
     "examples": {
-      "bad": ["background: linear-gradient(90deg, #8b5cf6, #3b82f6);"],
-      "good": ["background: #faf7f2;"]
+      "bad": [
+        "background: linear-gradient(90deg, #8b5cf6, #3b82f6);"
+      ],
+      "good": [
+        "background: #faf7f2;"
+      ]
     }
   },
   {
     "id": "ui.css.inter",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "css",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "font-family\\s*:\\s*[\"']?(?:Inter|Geist|Space Grotesk)\\b",
       "flags": "i"
@@ -72,16 +94,22 @@
     "fp": "Products that deliberately adopt Inter or Geist as their UI font.",
     "source": "https://claude.com/resources/articles/improving-frontend-design-through-skills",
     "examples": {
-      "bad": ["font-family: Inter, sans-serif;"],
-      "good": ["font-family: 'Source Serif 4', Georgia, serif;"]
+      "bad": [
+        "font-family: Inter, sans-serif;"
+      ],
+      "good": [
+        "font-family: 'Source Serif 4', Georgia, serif;"
+      ]
     }
   },
   {
     "id": "ui.html.emojiIcon",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "<(?:h[1-6]|(?:div|article)[^>]*class(?:Name)?=[\"'][^\"']*card[^\"']*[\"'])[^>]*>\\s*(?:<[^>]+>\\s*)?\\p{Extended_Pictographic}",
       "flags": "u"
@@ -91,15 +119,24 @@
     "fp": "Social or playful consumer apps built around emoji communication.",
     "source": "https://raw.githubusercontent.com/yetone/kill-ai-slop/main/skill/references/detection.md",
     "examples": {
-      "bad": ["<h2>🚀 Launch</h2>"],
-      "good": ["<h2>Queue latency</h2>"]
+      "bad": [
+        "<h2>🚀 Launch</h2>"
+      ],
+      "good": [
+        "<h2>Queue latency</h2>"
+      ]
     }
   },
   {
     "id": "ui.gradientText",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["class", "css"],
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
     "severity": "weak",
     "match": {
       "custom": "gradientText",
@@ -110,16 +147,25 @@
     "fp": "Brand wordmarks or chromatic campaign posters.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent"],
-      "good": ["text-zinc-900 font-semibold"]
+      "bad": [
+        "bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent"
+      ],
+      "good": [
+        "text-zinc-900 font-semibold"
+      ]
     }
   },
   {
     "id": "ui.html.eyebrowLabel",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["html", "css"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "css"
+    ],
+    "severity": "info",
     "match": {
       "custom": "eyebrowLabel",
       "options": {}
@@ -129,16 +175,22 @@
     "fp": "Table headers, editorial section indexes, or nav group labels.",
     "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
     "examples": {
-      "bad": ["<span class=\"text-xs uppercase tracking-widest text-amber-700\">Features</span><h1>Billing</h1>"],
-      "good": ["<h1>Billing exports and tax rules</h1>"]
+      "bad": [
+        "<span class=\"text-xs uppercase tracking-widest text-amber-700\">Features</span><h1>Billing</h1>"
+      ],
+      "good": [
+        "<h1>Billing exports and tax rules</h1>"
+      ]
     }
   },
   {
     "id": "ui.html.badgeAboveHeadline",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "custom": "badgeAboveHeadline",
       "options": {}
@@ -148,16 +200,22 @@
     "fp": "Linked release announcement banners with a real changelog link.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["<span class=\"rounded-full px-3 py-1 text-xs bg-amber-100 border\">New v2.0</span><h1>Manage invoices</h1>"],
-      "good": ["<h1>Manage invoices</h1><p>Version 2.0 adds batch CSV export.</p>"]
+      "bad": [
+        "<span class=\"rounded-full px-3 py-1 text-xs bg-amber-100 border\">New v2.0</span><h1>Manage invoices</h1>"
+      ],
+      "good": [
+        "<h1>Manage invoices</h1><p>Version 2.0 adds batch CSV export.</p>"
+      ]
     }
   },
   {
     "id": "ui.html.identicalCards",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "custom": "identicalCards",
       "options": {}
@@ -167,16 +225,22 @@
     "fp": "Catalog grids rendered from real uniform product entries.",
     "source": "https://raw.githubusercontent.com/Laith0003/ux-skill/HEAD/data/anti-patterns.json",
     "examples": {
-      "bad": ["<div class=\"rounded-xl border p-6\">A</div><div class=\"rounded-xl border p-6\">B</div><div class=\"rounded-xl border p-6\">C</div>"],
-      "good": ["<ul class=\"divide-y\"><li>A</li><li>B</li><li>C</li></ul>"]
+      "bad": [
+        "<div class=\"rounded-xl border p-6\">A</div><div class=\"rounded-xl border p-6\">B</div><div class=\"rounded-xl border p-6\">C</div>"
+      ],
+      "good": [
+        "<ul class=\"divide-y\"><li>A</li><li>B</li><li>C</li></ul>"
+      ]
     }
   },
   {
     "id": "ui.html.iconTileCards",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "custom": "iconTileCards",
       "options": {}
@@ -189,15 +253,22 @@
       "bad": [
         "<div class=\"w-10 h-10 rounded-lg bg-blue-50 flex justify-center\">1</div><h3>Fast</h3><div class=\"w-10 h-10 rounded-lg bg-blue-50 flex justify-center\">2</div><h3>Safe</h3><div class=\"w-10 h-10 rounded-lg bg-blue-50 flex justify-center\">3</div><h3>Simple</h3>"
       ],
-      "good": ["<section><h3>Batch CSV import</h3><p>Parses 10,000 rows locally.</p></section>"]
+      "good": [
+        "<section><h3>Batch CSV import</h3><p>Parses 10,000 rows locally.</p></section>"
+      ]
     }
   },
   {
     "id": "ui.class.glowBlob",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["class", "css"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?=[^\\n]*\\bblur-(?:2xl|3xl|\\[\\d{2,3}px\\]))(?=[^\\n]*\\brounded-full\\b)[^\\n]+|filter\\s*:\\s*blur\\(\\s*(?:[4-9]\\d|\\d{3,})px",
       "flags": "i"
@@ -207,16 +278,25 @@
     "fp": "Creative installations or photography overlays.",
     "source": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
     "examples": {
-      "bad": ["absolute -top-24 w-96 h-96 rounded-full blur-3xl bg-purple-500/20"],
-      "good": ["bg-stone-100 border-b border-stone-200"]
+      "bad": [
+        "absolute -top-24 w-96 h-96 rounded-full blur-3xl bg-purple-500/20"
+      ],
+      "good": [
+        "bg-stone-100 border-b border-stone-200"
+      ]
     }
   },
   {
     "id": "ui.class.glassmorphism",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["class", "css"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:\\bbackdrop-blur(?:-\\w+)?\\b[^\\n]*\\bbg-[\\w-]+/\\d+\\b|\\bbackdrop-filter\\s*:\\s*blur\\()",
       "flags": "i"
@@ -226,14 +306,20 @@
     "fp": "Sticky navigation bars floating over full-bleed photography.",
     "source": "https://raw.githubusercontent.com/yetone/kill-ai-slop/main/skill/references/detection.md",
     "examples": {
-      "bad": ["backdrop-blur-md bg-white/10 border border-white/20"],
-      "good": ["bg-white border border-stone-200"]
+      "bad": [
+        "backdrop-blur-md bg-white/10 border border-white/20"
+      ],
+      "good": [
+        "bg-white border border-stone-200"
+      ]
     }
   },
   {
     "id": "ui.class.statusDot",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "class",
     "severity": "weak",
     "match": {
@@ -245,16 +331,25 @@
     "fp": "Real WebSocket or health-check status indicators.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["w-2 h-2 rounded-full bg-emerald-500 animate-pulse"],
-      "good": ["text-xs text-stone-600"]
+      "bad": [
+        "w-2 h-2 rounded-full bg-emerald-500 animate-pulse"
+      ],
+      "good": [
+        "text-xs text-stone-600"
+      ]
     }
   },
   {
     "id": "ui.class.sideTabAccent",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["class", "css"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:(?=[^\\n]*\\bborder-l-(?:4|8|\\[[3-8]px\\])\\b)(?=[^\\n]*\\brounded-)[^\\n]+|border-left\\s*:\\s*[3-8]px\\s+solid\\b)",
       "flags": "i"
@@ -264,16 +359,22 @@
     "fp": "Callout alerts or blockquotes with semantic status colors.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["rounded-lg border-l-4 border-indigo-500 p-4"],
-      "good": ["border border-stone-300 p-4"]
+      "bad": [
+        "rounded-lg border-l-4 border-indigo-500 p-4"
+      ],
+      "good": [
+        "border border-stone-300 p-4"
+      ]
     }
   },
   {
     "id": "ui.class.ghostCard",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "class",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "(?=[^\\n]*\\bborder\\b)(?=[^\\n]*\\bshadow-(?:xl|2xl)\\b)(?=[^\\n]*\\brounded-)[^\\n]+",
       "flags": ""
@@ -283,15 +384,24 @@
     "fp": "Floating popovers or menus requiring contrast over dark surfaces.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["rounded-xl border border-gray-200 shadow-2xl p-6"],
-      "good": ["rounded-md border border-stone-200 p-6"]
+      "bad": [
+        "rounded-xl border border-gray-200 shadow-2xl p-6"
+      ],
+      "good": [
+        "rounded-md border border-stone-200 p-6"
+      ]
     }
   },
   {
     "id": "ui.class.transitionAll",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["class", "css"],
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
     "severity": "weak",
     "match": {
       "regex": "(?:\\btransition-all\\b|transition\\s*:\\s*all\\b)",
@@ -302,16 +412,22 @@
     "fp": "Simple interactive prototypes with no layout shifts.",
     "source": "https://raw.githubusercontent.com/nyrthoughts/anti-slop-design/main/scripts/lint-tells.sh",
     "examples": {
-      "bad": ["transition-all duration-300 hover:bg-stone-100"],
-      "good": ["transition-colors duration-150 hover:bg-stone-100"]
+      "bad": [
+        "transition-all duration-300 hover:bg-stone-100"
+      ],
+      "good": [
+        "transition-colors duration-150 hover:bg-stone-100"
+      ]
     }
   },
   {
     "id": "ui.class.hoverScale",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "class",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "\\bhover:(?:scale-10[2-9]|scale-110|-translate-y-[1-4])\\b",
       "flags": ""
@@ -321,16 +437,22 @@
     "fp": "Interactive gallery thumbnails or selectable item cards.",
     "source": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
     "examples": {
-      "bad": ["p-6 rounded-xl hover:scale-105 hover:-translate-y-1"],
-      "good": ["p-6 border border-stone-200"]
+      "bad": [
+        "p-6 rounded-xl hover:scale-105 hover:-translate-y-1"
+      ],
+      "good": [
+        "p-6 border border-stone-200"
+      ]
     }
   },
   {
     "id": "ui.class.centeredFullscreenHero",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "class",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "(?=[^\\n]*\\bmin-h-screen\\b)(?=[^\\n]*\\btext-center\\b)(?=[^\\n]*\\bjustify-center\\b)[^\\n]+",
       "flags": ""
@@ -340,16 +462,25 @@
     "fp": "Single-purpose event announcements or centered login screens.",
     "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
     "examples": {
-      "bad": ["min-h-screen flex flex-col items-center justify-center text-center px-6"],
-      "good": ["py-16 max-w-5xl mx-auto px-6"]
+      "bad": [
+        "min-h-screen flex flex-col items-center justify-center text-center px-6"
+      ],
+      "good": [
+        "py-16 max-w-5xl mx-auto px-6"
+      ]
     }
   },
   {
     "id": "ui.css.neonGlow",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["class", "css"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:(?:shadow|drop-shadow)-\\[0_0_\\d+px|box-shadow\\s*:\\s*0\\s+0\\s+(?:1[5-9]|[2-9]\\d|\\d{3,})px[^;\\n]*(?:#|rgba?\\(|hsla?\\())",
       "flags": "i"
@@ -359,16 +490,22 @@
     "fp": "Game UIs or hardware status indicators.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["box-shadow: 0 0 24px rgba(139, 92, 246, 0.5);"],
-      "good": ["border: 1px solid #d6d3d1;"]
+      "bad": [
+        "box-shadow: 0 0 24px rgba(139, 92, 246, 0.5);"
+      ],
+      "good": [
+        "border: 1px solid #d6d3d1;"
+      ]
     }
   },
   {
     "id": "ui.css.bounceEasing",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "css",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "cubic-bezier\\(\\s*[-\\d.]+\\s*,\\s*(?:-[\\d.]+|1\\.[1-9]\\d*|[2-9][\\d.]*)\\s*,\\s*[-\\d.]+\\s*,\\s*(?:-[\\d.]+|1\\.[1-9]\\d*|[2-9][\\d.]*)\\s*\\)",
       "flags": "i"
@@ -378,15 +515,24 @@
     "fp": "Playful games or physics-driven interactive canvases.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1.2);"],
-      "good": ["transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);"]
+      "bad": [
+        "transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1.2);"
+      ],
+      "good": [
+        "transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);"
+      ]
     }
   },
   {
     "id": "ui.css.magicZIndex",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["class", "css"],
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
     "severity": "weak",
     "match": {
       "regex": "(?:z-index\\s*:\\s*9{3,}|\\bz-\\[9{3,}\\])",
@@ -397,16 +543,25 @@
     "fp": "Third-party portal overrides.",
     "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
     "examples": {
-      "bad": ["z-index: 9999;"],
-      "good": ["z-index: var(--z-modal);"]
+      "bad": [
+        "z-index: 9999;"
+      ],
+      "good": [
+        "z-index: var(--z-modal);"
+      ]
     }
   },
   {
     "id": "ui.css.decorativeTexture",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["css", "html"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "css",
+      "html"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:repeating-(?:linear|radial)-gradient|<feTurbulence\\b)",
       "flags": "i"
@@ -416,16 +571,26 @@
     "fp": "Print-inspired editorial publications or analog photography portfolios.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["background-image: repeating-linear-gradient(45deg, #0001 0 1px, transparent 1px 8px);"],
-      "good": ["background-color: #ffffff;"]
+      "bad": [
+        "background-image: repeating-linear-gradient(45deg, #0001 0 1px, transparent 1px 8px);"
+      ],
+      "good": [
+        "background-color: #ffffff;"
+      ]
     }
   },
   {
     "id": "ui.css.wave2Serif",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["css", "html", "class"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "css",
+      "html",
+      "class"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:\\b(?:Fraunces|Instrument Serif|DM Serif Display|Playfair Display|Newsreader|Cormorant Garamond)\\b|(?=[^\\n]*\\bfont-serif\\b)(?=[^\\n]*\\bitalic\\b)(?=[^\\n]*\\btext-(?:5xl|6xl|7xl|8xl|9xl)\\b)[^\\n]+)",
       "flags": ""
@@ -435,16 +600,25 @@
     "fp": "Editorial publications, literary journals, or hospitality brands.",
     "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
     "examples": {
-      "bad": ["font-family: 'Instrument Serif', Georgia, serif;"],
-      "good": ["font-family: 'IBM Plex Sans', system-ui, sans-serif;"]
+      "bad": [
+        "font-family: 'Instrument Serif', Georgia, serif;"
+      ],
+      "good": [
+        "font-family: 'IBM Plex Sans', system-ui, sans-serif;"
+      ]
     }
   },
   {
     "id": "ui.wave2.warmCream",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["css", "html"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "css",
+      "html"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:#(?:f4f1ea|faf8f5|fdfbf7|f5f0e6)\\b[^\\n]{0,200}#(?:d97757|c86446)|#(?:d97757|c86446)\\b[^\\n]{0,200}#(?:f4f1ea|faf8f5|fdfbf7|f5f0e6))",
       "flags": "i"
@@ -454,14 +628,20 @@
     "fp": "Ceramics, bakery, or hospitality brands built around clay and paper tones.",
     "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
     "examples": {
-      "bad": ["background: #f4f1ea; color: #d97757;"],
-      "good": ["background: #ffffff; color: #1f2937;"]
+      "bad": [
+        "background: #f4f1ea; color: #d97757;"
+      ],
+      "good": [
+        "background: #ffffff; color: #1f2937;"
+      ]
     }
   },
   {
     "id": "ui.html.fakeBrowserChrome",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
     "severity": "weak",
     "match": {
@@ -473,16 +653,22 @@
     "fp": "Developer tools documenting desktop window controls.",
     "source": "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md",
     "examples": {
-      "bad": ["<span class=\"w-3 h-3 rounded-full bg-red-500\"></span><span class=\"w-3 h-3 rounded-full bg-yellow-500\"></span><span class=\"w-3 h-3 rounded-full bg-green-500\"></span>"],
-      "good": ["<img src=\"/screenshots/ledger.png\" alt=\"Monthly ledger view\" />"]
+      "bad": [
+        "<span class=\"w-3 h-3 rounded-full bg-red-500\"></span><span class=\"w-3 h-3 rounded-full bg-yellow-500\"></span><span class=\"w-3 h-3 rounded-full bg-green-500\"></span>"
+      ],
+      "good": [
+        "<img src=\"/screenshots/ledger.png\" alt=\"Monthly ledger view\" />"
+      ]
     }
   },
   {
     "id": "ui.html.decorativeNumbering",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": ">\\s*01\\.?\\s*<[\\s\\S]{0,600}?>\\s*02\\.?\\s*<",
       "flags": ""
@@ -492,16 +678,22 @@
     "fp": "Real numbered chapters, timelines, or sequential installation steps.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["<span>01</span><h3>Connect</h3><span>02</span><h3>Sync</h3>"],
-      "good": ["<ol><li>Connect your bank feed</li><li>Verify column mapping</li></ol>"]
+      "bad": [
+        "<span>01</span><h3>Connect</h3><span>02</span><h3>Sync</h3>"
+      ],
+      "good": [
+        "<ol><li>Connect your bank feed</li><li>Verify column mapping</li></ol>"
+      ]
     }
   },
   {
     "id": "ui.html.coloredHeadlineWord",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "<h1\\b[^>]*>[^<]*<span\\b[^>]*class(?:Name)?=[\"'{\\u0060][^\"'\\u0060]*\\b(?:text-(?:purple|violet|indigo|blue|emerald|amber|rose)-\\d{3}|text-primary|bg-clip-text)",
       "flags": ""
@@ -511,14 +703,20 @@
     "fp": "Brand wordmarks where two-tone color is part of the logo.",
     "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
     "examples": {
-      "bad": ["<h1>Ship faster with <span class=\"text-indigo-500\">confidence</span></h1>"],
-      "good": ["<h1>Ship payroll batches on schedule</h1>"]
+      "bad": [
+        "<h1>Ship faster with <span class=\"text-indigo-500\">confidence</span></h1>"
+      ],
+      "good": [
+        "<h1>Ship payroll batches on schedule</h1>"
+      ]
     }
   },
   {
     "id": "ui.html.genericAlt",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
     "severity": "weak",
     "match": {
@@ -530,14 +728,20 @@
     "fp": "Placeholders during early wireframing before assets are supplied.",
     "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
     "examples": {
-      "bad": ["<img src=\"hero.png\" alt=\"screenshot\" />"],
-      "good": ["<img src=\"hero.png\" alt=\"Invoice approval queue showing 3 pending items\" />"]
+      "bad": [
+        "<img src=\"hero.png\" alt=\"screenshot\" />"
+      ],
+      "good": [
+        "<img src=\"hero.png\" alt=\"Invoice approval queue showing 3 pending items\" />"
+      ]
     }
   },
   {
     "id": "ui.html.placeholderImg",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
     "severity": "weak",
     "match": {
@@ -549,16 +753,26 @@
     "fp": "Wireframe demos explicitly marked as unfinished prototypes.",
     "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
     "examples": {
-      "bad": ["<img src=\"https://placehold.co/600x400\" alt=\"Preview\" />"],
-      "good": ["<img src=\"/images/workshop-bench.jpg\" alt=\"Woodshop assembly bench\" />"]
+      "bad": [
+        "<img src=\"https://placehold.co/600x400\" alt=\"Preview\" />"
+      ],
+      "good": [
+        "<img src=\"/images/workshop-bench.jpg\" alt=\"Woodshop assembly bench\" />"
+      ]
     }
   },
   {
     "id": "ui.html.marquee",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["html", "class", "css"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "class",
+      "css"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:\\banimate-marquee\\b|@keyframes\\s+marquee\\b|<marquee\\b)",
       "flags": "i"
@@ -568,16 +782,22 @@
     "fp": "Live financial tickers with explicit pause/stop accessibility controls.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["<div class=\"flex animate-marquee gap-8\">Logos</div>"],
-      "good": ["<ul class=\"flex flex-wrap gap-6\"><li>Logo</li></ul>"]
+      "bad": [
+        "<div class=\"flex animate-marquee gap-8\">Logos</div>"
+      ],
+      "good": [
+        "<ul class=\"flex flex-wrap gap-6\"><li>Logo</li></ul>"
+      ]
     }
   },
   {
     "id": "ui.html.avatarStack",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "-space-x-[2-4][^>]*>[\\s\\S]{0,400}?rounded-full[\\s\\S]{0,400}?rounded-full[\\s\\S]{0,400}?rounded-full",
       "flags": ""
@@ -587,16 +807,22 @@
     "fp": "Document collaborators or active workspace members.",
     "source": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
     "examples": {
-      "bad": ["<div class=\"flex -space-x-3\"><img class=\"rounded-full\" /><img class=\"rounded-full\" /><img class=\"rounded-full\" /></div>"],
-      "good": ["<p>Reviewed by three external auditors in May 2026.</p>"]
+      "bad": [
+        "<div class=\"flex -space-x-3\"><img class=\"rounded-full\" /><img class=\"rounded-full\" /><img class=\"rounded-full\" /></div>"
+      ],
+      "good": [
+        "<p>Reviewed by three external auditors in May 2026.</p>"
+      ]
     }
   },
   {
     "id": "ui.html.bentoGrid",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "\\bgrid\\b[^>]{0,120}>[\\s\\S]{0,400}?\\b(?:col|row)-span-[2-4]\\b[\\s\\S]{0,400}?\\b(?:col|row)-span-[2-4]\\b",
       "flags": ""
@@ -606,16 +832,25 @@
     "fp": "Operational dashboards or media galleries with varying widget density.",
     "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
     "examples": {
-      "bad": ["<div class=\"grid grid-cols-3 gap-4\"><div class=\"col-span-2\">A</div><div class=\"row-span-2\">B</div></div>"],
-      "good": ["<div class=\"space-y-6\"><article>A</article><article>B</article></div>"]
+      "bad": [
+        "<div class=\"grid grid-cols-3 gap-4\"><div class=\"col-span-2\">A</div><div class=\"row-span-2\">B</div></div>"
+      ],
+      "good": [
+        "<div class=\"space-y-6\"><article>A</article><article>B</article></div>"
+      ]
     }
   },
   {
     "id": "ui.css.decorativeGrid",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["css", "class"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "css",
+      "class"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:background-size\\s*:\\s*\\d+px\\s+\\d+px[^}]*linear-gradient|linear-gradient[^}]*background-size\\s*:\\s*\\d+px\\s+\\d+px|\\bbg-grid(?:-\\w+)?\\b|bg-\\[linear-gradient\\(to_right)",
       "flags": "i"
@@ -625,16 +860,22 @@
     "fp": "CAD editors, graphing tools, or map viewports.",
     "source": "https://raw.githubusercontent.com/pbakaus/impeccable/main/crates/live/assets/antipatterns.json",
     "examples": {
-      "bad": ["bg-[linear-gradient(to_right,#80808012_1px,transparent_1px)]"],
-      "good": ["bg-stone-50"]
+      "bad": [
+        "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px)]"
+      ],
+      "good": [
+        "bg-stone-50"
+      ]
     }
   },
   {
     "id": "ui.class.indigoAccent",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "class",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "\\b(?:bg|text|ring|border)-(?:indigo|violet|purple)-(?:500|600)\\b",
       "flags": ""
@@ -644,16 +885,25 @@
     "fp": "Products whose brand identity intentionally uses indigo or violet.",
     "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
     "examples": {
-      "bad": ["bg-indigo-600 text-white hover:bg-indigo-500"],
-      "good": ["bg-emerald-800 text-white hover:bg-emerald-900"]
+      "bad": [
+        "bg-indigo-600 text-white hover:bg-indigo-500"
+      ],
+      "good": [
+        "bg-emerald-800 text-white hover:bg-emerald-900"
+      ]
     }
   },
   {
     "id": "ui.html.googleFont",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["html", "code"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "code"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:fonts\\.googleapis\\.com/css2\\?[^\"'\\s>]*family=(?:Inter|Geist|Space\\+Grotesk|Playfair\\+Display|Instrument\\+Serif|Fraunces|DM\\+Serif)|from\\s+[\"']next/font/google[\"'][^;\\n]*(?:Inter|Geist|Space_Grotesk|Playfair_Display|Instrument_Serif|Fraunces))",
       "flags": ""
@@ -663,16 +913,22 @@
     "fp": "Applications that intentionally standardize on these fonts.",
     "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
     "examples": {
-      "bad": ["<link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap\" rel=\"stylesheet\" />"],
-      "good": ["<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap\" rel=\"stylesheet\" />"]
+      "bad": [
+        "<link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap\" rel=\"stylesheet\" />"
+      ],
+      "good": [
+        "<link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap\" rel=\"stylesheet\" />"
+      ]
     }
   },
   {
     "id": "ui.html.pricingPopular",
     "domain": "ui",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "html",
-    "severity": "weak",
+    "severity": "info",
     "match": {
       "regex": "(?:\\bFree\\b|\\bStarter\\b|\\bBasic\\b)[\\s\\S]{0,2000}\\b(?:Most Popular|Más popular|Mais popular)\\b[\\s\\S]{0,2000}\\bEnterprise\\b",
       "flags": "i"
@@ -682,16 +938,25 @@
     "fp": "Real SaaS products operating a three-tier Pro/Enterprise model.",
     "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
     "examples": {
-      "bad": ["<section><div>Free</div><div><span>Most Popular</span>Pro</div><div>Enterprise</div></section>"],
-      "good": ["<section><div>Pay as you go: $0.02 per invoice</div></section>"]
+      "bad": [
+        "<section><div>Free</div><div><span>Most Popular</span>Pro</div><div>Enterprise</div></section>"
+      ],
+      "good": [
+        "<section><div>Pay as you go: $0.02 per invoice</div></section>"
+      ]
     }
   },
   {
     "id": "ui.code.lucideSparkles",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["code", "html"],
-    "severity": "weak",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html"
+    ],
+    "severity": "info",
     "match": {
       "regex": "\\{[^}\\n]*\\b(?:Sparkles|Zap|Rocket|Brain)\\b[^}\\n]*\\}\\s*from\\s*[\"']lucide-react[\"']|<Sparkles\\b",
       "flags": ""
@@ -701,16 +966,25 @@
     "fp": "Rocketry, electrical telemetry, or literal spark indicators.",
     "source": "https://raw.githubusercontent.com/funboy322/avoid-ai-design/HEAD/references/ai-tells-catalog.md",
     "examples": {
-      "bad": ["import { Sparkles, Rocket, Zap } from 'lucide-react';"],
-      "good": ["import { Download, FileSpreadsheet } from 'lucide-react';"]
+      "bad": [
+        "import { Sparkles, Rocket, Zap } from 'lucide-react';"
+      ],
+      "good": [
+        "import { Download, FileSpreadsheet } from 'lucide-react';"
+      ]
     }
   },
   {
     "id": "ui.wave2.creamSerifTerracotta",
     "domain": "ui",
-    "langs": ["*"],
-    "scope": ["html", "css"],
-    "severity": "strong",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "css"
+    ],
+    "severity": "info",
     "match": {
       "regex": "(?:Fraunces|Instrument[+ ]Serif|Playfair[+ ]Display|Newsreader|DM[+ ]Serif|Cormorant)[\\s\\S]{0,6000}(?:#(?:f4f1ea|faf8f5|fdfbf7|f5f0e6|f9f6f0)|\\bbg-(?:amber|stone|orange)-50\\b)[\\s\\S]{0,6000}(?:#(?:d97757|c86446|c2410c|e07a5f)\\b|\\b(?:text|bg)-(?:orange|amber)-[67]00\\b)|#(?:f4f1ea|faf8f5|fdfbf7|f5f0e6|f9f6f0)[\\s\\S]{0,6000}(?:Fraunces|Instrument[+ ]Serif|Playfair[+ ]Display|Newsreader|DM[+ ]Serif|Cormorant)[\\s\\S]{0,6000}(?:#(?:d97757|c86446|c2410c|e07a5f)\\b|\\b(?:text|bg)-(?:orange|amber)-[67]00\\b)|#(?:d97757|c86446|e07a5f)\\b[\\s\\S]{0,6000}(?:Fraunces|Instrument[+ ]Serif|Playfair[+ ]Display|Newsreader|DM[+ ]Serif|Cormorant)",
       "flags": "i"
@@ -720,8 +994,12 @@
     "fp": "Artisanal ceramics, print editorial, or bakery brands explicitly grounded in these materials.",
     "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
     "examples": {
-      "bad": ["<style>body{background:#f4f1ea;font-family:'Instrument Serif',serif;color:#d97757}</style>"],
-      "good": ["<style>body{background:#ffffff;font-family:'IBM Plex Sans',sans-serif;color:#111827}</style>"]
+      "bad": [
+        "<style>body{background:#f4f1ea;font-family:'Instrument Serif',serif;color:#d97757}</style>"
+      ],
+      "good": [
+        "<style>body{background:#ffffff;font-family:'IBM Plex Sans',sans-serif;color:#111827}</style>"
+      ]
     }
   }
 ]

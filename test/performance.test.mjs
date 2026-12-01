@@ -14,6 +14,6 @@ test('2000-line TSX fixture scans all seed rules in under 400 ms', t => {
   const elapsed = performance.now() - start;
   t.diagnostic(`2000-line TSX scan: ${elapsed.toFixed(2)} ms`);
   assert.ok(result.words > 1000);
-  assert.equal(result.clusters.find(c => c.domain === 'ui').count, 1996);
+  assert.ok(result.findings.filter(f => f.domain === 'ui').length > 1000, 'info-level UI hits are still reported with all: true');
   assert.ok(elapsed < 400, `${elapsed.toFixed(2)} ms exceeds CI limit`);
 });

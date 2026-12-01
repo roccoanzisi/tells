@@ -50,32 +50,33 @@ text and waive it with a reason (`tells-ignore <id> -- <why>`).
 
 ## Interfaces (pages, screens, components)
 
-- **Specific and more attractive, both.** The referent adds character; it
-  must not cost what makes a page pleasant: warmth that fits the subject, a
-  clear hierarchy, rhythm between sections, one obvious action. A distinct page that is less inviting than the template is not an
-  improvement.
-- **Start from the referent and the content, not from a layout.** The
-  category has its own anatomy (a menu, a timetable, a lineup, a ledger);
-  build that, not hero + three feature cards + testimonials + CTA band.
-- **Type**: pick faces for this referent and say why. Inter/system sans by
-  default is wave one; Fraunces or Instrument Serif on cream is wave two.
-  Both are defaults.
-- **Color**: derived from the referent or the brand, one accent with a job.
-  Not purple-to-blue, not neon on near-black, not cream and terracotta
-  because they felt "premium".
-- **No decorative tells**: gradient text, eyebrow labels in tracked caps, a
-  pill badge above the headline, emoji as icons, glassmorphism, glow blobs,
-  identical icon-tile cards, fake browser chrome, a logo wall, big unsourced
-  stats, a marquee.
-- **Real pictures** (the user's photos, real screenshots of the product);
-  ask for them. Without them the page must look complete anyway, with at
-  most one clearly marked slot for the photo that matters most. Several big
-  empty boxes look unfinished. Not stock, not drawn illustrations or gradient
-  tiles pretending to be photos.
-- States are part of the design: empty, loading and error states written for
-  this domain, not "No data available".
-- Look at it: screenshot desktop and mobile and judge the result, not the
-  code.
+The goal is honest, specific content built with craft that makes the page
+more attractive than the obvious version. Never trade appeal for
+originality: for a visitor, an austere or odd page is not better than a
+warm template.
+
+- **Honest content (strict).** Nothing invented: no quotes, testimonials,
+  stories, ratings, counts or team members; no fixed "Open now"; no image
+  pretending to be a photo of the real thing. These are what visitors and
+  clients actually read as fake.
+- **Specific where it counts.** The words, details and one signature touch
+  come from this business: the owner's own phrasing, real products, prices,
+  place, history. Apply the swap test to the copy.
+- **Attractive craft.** A palette drawn from the subject, clear hierarchy,
+  rhythm between sections, generous spacing, readable contrast, one obvious
+  action. Conventional devices are fine when they serve appeal (soft cards,
+  rounded corners, warm gradients, badges, custom SVG icons, a simple
+  illustration of the real product). Prefer custom SVG to emoji. Skip only
+  the most worn clichés: purple-to-blue gradients on non-AI products and
+  gradient-filled headline text.
+- **Photos.** Ask for real ones; nothing sells food, places or products like
+  them. Without them the page must still look finished: color, type,
+  illustration and real content carry it, with at most one small note where
+  a photo will go.
+- **States** are part of the design: empty, loading and error states worded
+  for this domain, not "No data available".
+- **Look at it.** Render it with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot`
+  and judge the screenshots, not the code.
 
 ## Code and tests
 
@@ -109,8 +110,9 @@ of testing that did not happen.
 
 1. **Swap test**: could this sentence, section, screen or function be pasted
    into a competitor's project unchanged? If yes, it is not done.
-2. **Appeal test** (interfaces): would the audience find it more inviting
-   than the obvious template version? If not, it is not done.
+2. **Appeal test** (interfaces): would its customers find it more inviting
+   than the obvious template version of this business? If not, it is not
+   done.
 3. **Mirror test**: what would a different project in the same category get
    from the same request? Change at least one decision so this one would not.
 4. Run `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" scan <changed files>` and handle
