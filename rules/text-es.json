@@ -1,98 +1,692 @@
 [
   {
-    "id": "text.es.vertiginoso",
+    "id": "text.es.chatbotLeakage",
     "domain": "text",
-    "langs": [
-      "es"
-    ],
-    "scope": [
-      "prose",
-      "message",
-      "comment",
-      "string"
-    ],
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "strong",
+    "match": {
+      "regex": "(?:\\bcomo (?:un )?(?:modelo de lenguaje(?: grande)?|inteligencia artificial)(?:,|\\s+(?:no (?:tengo|puedo)|soy)\\b)|\\bmi última actualización de entrenamiento\\b|\\bno puedo cumplir (?:con )?esa solicitud\\b|\\b(?:aquí tienes|acá tenés) el (?:artículo|correo|texto|resumen|mensaje) solicitado\\b)",
+      "flags": "i"
+    },
+    "message": "Frase de asistente conversacional filtrada en el documento final.",
+    "fix": "Eliminar la envoltura de chat y publicar solo el contenido verificado.",
+    "fp": "Artículos o manuales que citan literalmente la respuesta de un chatbot.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:G15",
+    "examples": {
+      "bad": ["Como modelo de lenguaje, no tengo acceso a precios en tiempo real."],
+      "good": ["Los precios se verificaron el 12 de octubre e incluyen IVA."]
+    }
+  },
+  {
+    "id": "text.es.esperoUtil",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
     "severity": "strong",
     "match": {
       "lexicon": [
-        "en el vertiginoso mundo"
+        "espero que te sea útil",
+        "espero que esto te sea útil",
+        "espero que esto te ayude",
+        "espero que te resulte útil"
       ],
       "wholeWord": true,
       "caseInsensitive": true
     },
-    "message": "An opening substitutes a broad cliché for context.",
-    "fix": "Start with the specific situation.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "message": "Cierre de asistente conversacional filtrado en un documento autónomo.",
+    "fix": "Cerrar con el resultado concreto o el siguiente paso real.",
+    "fp": "Correo personal o respuesta directa de soporte.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
     "examples": {
-      "bad": [
-        "En el vertiginoso mundo de la tecnología."
+      "bad": ["Espero que te sea útil."],
+      "good": ["El proceso de facturación cierra el viernes a las 18:00."]
+    }
+  },
+  {
+    "id": "text.es.vertiginoso",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "en el vertiginoso mundo",
+        "en el mundo actual",
+        "en el mundo de hoy",
+        "en la era digital",
+        "en un mundo cada vez más",
+        "en el panorama actual"
       ],
-      "good": [
-        "El equipo procesa ocho pedidos por hora."
-      ]
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Apertura intercambiable que sustituye el contexto real por un cliché temporal.",
+    "fix": "Empezar directamente por el problema, dato o situación situada.",
+    "fp": "Ensayo histórico que analiza un período definido.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["En el vertiginoso mundo de la tecnología actual, adaptarse es clave."],
+      "good": ["El equipo procesa ocho pedidos por hora desde la nueva cola."]
     }
   },
   {
     "id": "text.es.sumergirnos",
     "domain": "text",
-    "langs": [
-      "es"
-    ],
-    "scope": [
-      "prose",
-      "message",
-      "comment",
-      "string"
-    ],
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
     "severity": "weak",
     "match": {
       "lexicon": [
-        "sumergirnos"
+        "sumergirnos",
+        "sumérgete",
+        "sumergite",
+        "sumergirse",
+        "adéntrate",
+        "adentrate",
+        "adentrarse",
+        "embarcarse en",
+        "embárcate en",
+        "embarcate en"
       ],
       "wholeWord": true,
       "caseInsensitive": true
     },
-    "message": "A generic invitation delays the subject.",
-    "fix": "Name the action and its object.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "message": "Invitación ornamental que demora el asunto principal.",
+    "fix": "Nombrar la acción concreta y su objeto.",
+    "fp": "Textos sobre buceo, turismo o ficción literaria.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
     "examples": {
-      "bad": [
-        "Vamos a sumergirnos en el tema."
-      ],
-      "good": [
-        "Comparemos los dos registros."
-      ]
+      "bad": ["Vamos a sumergirnos en el tema."],
+      "good": ["Comparemos los dos registros de auditoría."]
     }
   },
   {
     "id": "text.es.noSolo",
     "domain": "text",
-    "langs": [
-      "es"
-    ],
-    "scope": [
-      "prose",
-      "message",
-      "comment",
-      "string"
-    ],
-    "severity": "strong",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
     "match": {
-      "regex": "\\bno es solo\\b[^.!?\\n]{1,160},\\s*es\\b",
+      "regex": "\\bno (?:es )?(?:solo|solamente|se trata solo de|se trata únicamente de)\\b[^.!?\\n]{1,160}(?:,\\s*(?:es|sino)|\\bsino\\b)",
       "flags": "i"
     },
-    "message": "Formulaic no-es-solo contrast.",
-    "fix": "State the concrete result.",
-    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
-    "source": "tells",
+    "message": "Contraste retórico formulaico 'no es solo X, es Y'.",
+    "fix": "Afirmar directamente la función o el resultado concreto.",
+    "fp": "Corrección real de un alcance incompleto o malentendido.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
     "examples": {
-      "bad": [
-        "No es solo un sitio, es una experiencia."
+      "bad": ["No es solo un sitio, es una experiencia."],
+      "good": ["El sitio muestra los horarios del museo y permite reservar turno."]
+    }
+  },
+  {
+    "id": "text.es.esImportante",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "es importante destacar",
+        "es importante señalar",
+        "es importante mencionar",
+        "es importante recordar",
+        "es fundamental comprender",
+        "resulta esencial comprender"
       ],
-      "good": [
-        "El sitio muestra los horarios del museo."
-      ]
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Preámbulo prescindible que anuncia relevancia antes de dar el dato.",
+    "fix": "Suprimir el anuncio y escribir directamente la afirmación o restricción.",
+    "fp": "Advertencia operativa destacada por un riesgo concreto.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
+    "examples": {
+      "bad": ["Es importante señalar que el archivo pesa 2 MB."],
+      "good": ["El archivo pesa 2 MB y supera el límite del formulario."]
+    }
+  },
+  {
+    "id": "text.es.cabeDestacar",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "cabe destacar que",
+        "cabe señalar que",
+        "cabe resaltar que",
+        "vale la pena mencionar",
+        "conviene destacar",
+        "es menester señalar"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Muletilla de solemnidad que alarga la oración sin aportar información.",
+    "fix": "Empezar directamente por el hecho y su consecuencia.",
+    "fp": "Prosa jurídica o académica con convención formal establecida.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
+    "examples": {
+      "bad": ["Cabe destacar que existe un límite diario de consultas."],
+      "good": ["La API rechaza solicitudes al superar 500 consultas diarias."]
+    }
+  },
+  {
+    "id": "text.es.conectores",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:^|[.!?]\\s+|\\n\\s*)(?:En este sentido|En este contexto|Bajo esta perspectiva|Dicho esto|Con esto en mente|En ese orden de ideas|Asimismo),",
+      "flags": "gi"
+    },
+    "message": "Bisagra discursiva repetida simula progresión lógica entre párrafos.",
+    "fix": "Conservar solo el conector necesario para la relación lógica real.",
+    "fp": "Argumentación formal que cambia efectivamente de perspectiva.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
+    "examples": {
+      "bad": ["En este sentido, la calidad del registro mejora."],
+      "good": ["Validar el formato al ingresar evita errores en la conciliación."]
+    }
+  },
+  {
+    "id": "text.es.enfasis",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": ["fundamental", "crucial", "primordial", "imprescindible"],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Adjetivo de intensidad intercambiable sin consecuencia demostrada.",
+    "fix": "Explicar qué falla o qué se habilita si la condición falta.",
+    "fp": "Criterios de prioridad definidos con impacto explícito.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
+    "examples": {
+      "bad": ["Es un aspecto crucial y fundamental para el éxito."],
+      "good": ["Sin el índice compuesto, la consulta tarda más de cuatro segundos."]
+    }
+  },
+  {
+    "id": "text.es.adjetivos",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "robusto",
+        "robusta",
+        "holístico",
+        "holística",
+        "innovador",
+        "innovadora",
+        "revolucionario",
+        "revolucionaria",
+        "transformador",
+        "transformadora",
+        "disruptivo",
+        "disruptiva",
+        "de vanguardia",
+        "de última generación"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Elogio técnico o novedad proclamada sin criterio de comparación.",
+    "fix": "Indicar tolerancia a fallos, métricas o qué cambia frente a la versión previa.",
+    "fp": "Especificaciones técnicas acompañadas de mediciones reales.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["Una solución robusta, innovadora y holística."],
+      "good": ["Tolera caídas de red con reintentos exponenciales y cola persistente."]
+    }
+  },
+  {
+    "id": "text.es.fomentar",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "fomentar",
+        "fomenta",
+        "fomentando",
+        "impulsar",
+        "impulsa",
+        "impulsando",
+        "empoderar",
+        "empodera",
+        "empoderando",
+        "desbloquear el potencial",
+        "liberar el potencial",
+        "llevar al siguiente nivel"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Verbo de beneficio amplio sin actor ni mecanismo concreto.",
+    "fix": "Decir quién ejecuta la acción y qué resultado observable produce.",
+    "fp": "Programas públicos o comerciales que detallan incentivos y metas.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["Impulsar la innovación y empoderar a los equipos."],
+      "good": ["Cada área aprueba gastos menores sin pasar por compras centrales."]
+    }
+  },
+  {
+    "id": "text.es.explorar",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "exploraremos",
+        "profundizaremos",
+        "desentrañar",
+        "desentrañando",
+        "a continuación abordaremos"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Metadiscurso que anuncia el contenido en lugar de exponerlo.",
+    "fix": "Presentar directamente la pregunta, el método o el hallazgo.",
+    "fp": "Introducción breve de un informe extenso con varias secciones.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["A continuación abordaremos las complejidades del sistema."],
+      "good": ["El sistema divide el cálculo en tres colas independientes."]
+    }
+  },
+  {
+    "id": "text.es.abanico",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "un abanico de",
+        "una amplia gama de",
+        "un sinfín de",
+        "un amplio espectro de",
+        "una miríada de",
+        "innumerables posibilidades"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Expresión cuantitativa vaga que evita enumerar opciones reales.",
+    "fix": "Dar ejemplos representativos concretos o el rango exacto.",
+    "fp": "Taxonomía seguida de un inventario explícito de casos.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["Ofrece una amplia gama de posibilidades para tu equipo."],
+      "good": ["Exporta reportes en CSV, PDF y JSON."]
+    }
+  },
+  {
+    "id": "text.es.tapiz",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "rico tapiz",
+        "vibrante tapiz",
+        "entramado complejo",
+        "intrincado entramado",
+        "tejido de posibilidades",
+        "mosaico de experiencias",
+        "ecosistema digital",
+        "en constante evolución"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Metáfora ornamental o escenario genérico sin datos específicos.",
+    "fix": "Nombrar los actores, componentes o cambios concretos.",
+    "fp": "Crítica artística o textos literarios con ese motivo.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["Un rico tapiz en un ecosistema digital en constante evolución."],
+      "good": ["Tres proveedores de pago cubren tarjetas locales, transferencias y efectivo."]
+    }
+  },
+  {
+    "id": "text.es.pilar",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "pilar fundamental",
+        "piedra angular",
+        "eje vertebrador",
+        "pieza clave",
+        "papel crucial",
+        "rol fundamental",
+        "se erige como",
+        "se posiciona como",
+        "se consolida como",
+        "constituye un testimonio",
+        "es un testimonio de",
+        "marca un hito"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Fórmula de prestigio o importancia proverbial sin relación causal.",
+    "fix": "Describir qué depende de qué o aportar un reconocimiento atribuible.",
+    "fp": "Análisis histórico con fuentes comparativas documentadas.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["La comunicación es un pilar fundamental del proyecto."],
+      "good": ["Cada cambio de turno se registra en la planilla compartida."]
+    }
+  },
+  {
+    "id": "text.es.folleto",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "se destaca por",
+        "destaca por su",
+        "ofrece una experiencia",
+        "brinda una experiencia"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Verbo de folleto sustituye hechos concretos por calificación genérica.",
+    "fix": "Describir funciones, medidas o criterios verificables.",
+    "fp": "Reseñas o listados descriptivos con atributos medibles.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["La herramienta destaca por su calidad y brinda una experiencia fluida."],
+      "good": ["Abre archivos de 100 MB sin bloquear la interfaz."]
+    }
+  },
+  {
+    "id": "text.es.certeza",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "sin lugar a dudas",
+        "sin duda alguna",
+        "indudablemente",
+        "innegablemente",
+        "incuestionablemente"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Certeza enfática proclamada sin comparación ni respaldo.",
+    "fix": "Aportar razones, métricas y alcance del juicio.",
+    "fp": "Opinión explícita o conclusión respaldada por evidencia previa.",
+    "source": "https://maldita.es/malditatecnologia/20250917/detectar-textos-generados-inteligencia-artificial/",
+    "examples": {
+      "bad": ["Sin lugar a dudas, es la mejor alternativa del mercado."],
+      "good": ["Consume 40% menos memoria que la versión anterior en pruebas de carga."]
+    }
+  },
+  {
+    "id": "text.es.cierreFormulaico",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "^[ \\t]*(?:#+[ \\t]*)?(?:En conclusión|En resumen|Para concluir|En síntesis|En última instancia|En definitiva|A modo de cierre)[,:]?\\b",
+      "flags": "im"
+    },
+    "message": "Cierre formulaico repite la tesis sin aportar una decisión o límite nuevo.",
+    "fix": "Cerrar con el resultado concreto, la decisión o el próximo paso.",
+    "fp": "Informes extensos con apartado formal de conclusiones.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
+    "examples": {
+      "bad": ["En conclusión, la calidad del dato importa."],
+      "good": ["Activá la validación de esquema antes de la migración del martes."]
+    }
+  },
+  {
+    "id": "text.es.revelacion",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "la clave está en",
+        "el secreto radica en",
+        "aquí está la cuestión",
+        "esto lo cambia todo",
+        "y eso importa",
+        "la verdad es que",
+        "lo que nadie te cuenta",
+        "así de simple"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Anuncio dramático de una idea que puede decirse directamente.",
+    "fix": "Eliminar el anuncio y expresar la condición o consecuencia.",
+    "fp": "Transcripciones orales o giros coloquiales deliberados.",
+    "source": "https://github.com/petergyang/no-ai-slop",
+    "examples": {
+      "bad": ["La clave está en automatizar las pruebas. Así de simple."],
+      "good": ["Correr la suite en cada PR detecta regresiones antes del merge."]
+    }
+  },
+  {
+    "id": "text.es.gerundioCola",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": ",\\s+(?:destacando|subrayando|demostrando|reflejando|impulsando|fomentando|consolidando|garantizando)\\b",
+      "flags": "i"
+    },
+    "message": "Cola de gerundio valorativo añade interpretación sin respaldo.",
+    "fix": "Separar hecho observable de interpretación, o explicar el efecto real.",
+    "fp": "Acción simultánea verificable o consecuencia causal directa.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["Lanzaron la versión 2, demostrando su compromiso con la excelencia."],
+      "good": ["Lanzaron la versión 2 con soporte para exportación contable."]
+    }
+  },
+  {
+    "id": "text.es.atribucionVaga",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "expertos coinciden",
+        "diversos estudios",
+        "muchos coinciden",
+        "estudios demuestran",
+        "es ampliamente reconocido"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Atribución vaga reemplaza una fuente verificable.",
+    "fix": "Citar estudio, autor, fecha y hallazgo exacto, o quitar la afirmación.",
+    "fp": "Resumen introductorio que remite a referencias en el mismo párrafo.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
+    "examples": {
+      "bad": ["Diversos estudios demuestran que los usuarios prefieren simplicidad."],
+      "good": ["En la encuesta de marzo (n=120), 74 clientes pidieron menos pasos en el alta."]
+    }
+  },
+  {
+    "id": "text.es.correoFormulaico",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "espero que te encuentres bien",
+        "espero que estés muy bien",
+        "espero que este correo te encuentre bien",
+        "me dirijo a usted con el fin de",
+        "amable recordatorio",
+        "quedo a tu entera disposición",
+        "no dudes en preguntar",
+        "no dudes en contactarme",
+        "con mucho gusto"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Fórmula epistolar genérica demora el pedido concreto.",
+    "fix": "Saludar breve y pasar al pedido, responsable y fecha.",
+    "fp": "Correspondencia institucional formal que exige ese protocolo.",
+    "source": "https://styleguide.mailchimp.com/voice-and-tone/",
+    "examples": {
+      "bad": ["Espero que te encuentres bien. Quedo a tu entera disposición."],
+      "good": ["Hola, Ana. ¿Podés confirmar el presupuesto antes del jueves a las 15?"]
+    }
+  },
+  {
+    "id": "text.es.temporalVago",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "hoy en día",
+        "en la actualidad",
+        "en estos tiempos"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Deíctico temporal vago que no fija fecha ni período.",
+    "fix": "Indicar el año o suprimir el marco temporal genérico.",
+    "fp": "Reportes fechados que contrastan explícitamente pasado y presente.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
+    "examples": {
+      "bad": ["Hoy en día, las empresas buscan automatizar tareas."],
+      "good": ["Desde enero de 2026, el área automatizó la conciliación bancaria."]
+    }
+  },
+  {
+    "id": "text.es.promesaAbstracta",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:optimizar|maximizar|minimizar|garantizar|asegurar)\\s+(?:el\\s+|la\\s+|los\\s+|las\\s+|su\\s+|tu\\s+)?(?:resultados|eficiencia|éxito|calidad|productividad|rendimiento)\\b",
+      "flags": "i"
+    },
+    "message": "Promesa de resultado absoluto o mejora abstracta sin métrica.",
+    "fix": "Especificar la variable medida, las condiciones y la evidencia.",
+    "fp": "Problemas matemáticos de optimización con función objetivo definida.",
+    "source": "https://developers.google.com/style/highlights",
+    "examples": {
+      "bad": ["Permite maximizar resultados y garantizar calidad."],
+      "good": ["Reduce los rechazos de factura por CUIT inválido al validar antes del envío."]
+    }
+  },
+  {
+    "id": "text.es.atenuacion",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "en cierta medida",
+        "hasta cierto punto",
+        "en términos generales",
+        "cabe la posibilidad de que",
+        "de manera efectiva",
+        "de forma eficiente"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Locución atenuante o adverbial genérica que evita precisar alcance o método.",
+    "fix": "Separar lo comprobado de lo hipotético o explicar el método concreto.",
+    "fp": "Cautela científica o estadística debidamente acotada.",
+    "source": "https://tesify.com.co/por-que-tu-texto-suena-a-ia-muletillas-frases-vacias-2026/",
+    "examples": {
+      "bad": ["Esto resuelve el problema de manera efectiva hasta cierto punto."],
+      "good": ["Cubre facturas locales, pero no retenciones provinciales."]
+    }
+  },
+  {
+    "id": "text.es.preguntaRetorica",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message"],
+    "severity": "weak",
+    "match": {
+      "regex": "¿(?:El (?:resultado|problema|secreto)|La (?:solución|clave|respuesta)|Lo mejor)\\?",
+      "flags": "i"
+    },
+    "message": "Pregunta retórica breve seguida de respuesta inmediata simula diálogo.",
+    "fix": "Expresar la relación causal directamente en una oración.",
+    "fp": "Secciones de preguntas frecuentes reales.",
+    "source": "https://www.ignorance.ai/p/the-field-guide-to-ai-slop",
+    "examples": {
+      "bad": ["¿El resultado? Menos demoras en la entrega."],
+      "good": ["La entrega bajó de 48 a 18 horas al agrupar envíos por zona."]
+    }
+  },
+  {
+    "id": "text.es.lexicoAbstracto",
+    "domain": "text",
+    "langs": ["es"],
+    "scope": ["prose", "message", "comment", "string"],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "catalizador",
+        "sinergia",
+        "sinergias",
+        "resiliencia",
+        "invaluable",
+        "trascendental",
+        "inigualable",
+        "a lo largo de este artículo",
+        "a medida que avanzamos"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Léxico abstracto o metadiscurso frecuente en prosa sin edición.",
+    "fix": "Sustituir por acciones, actores y medidas específicas del caso.",
+    "fp": "Química (catalizador) o ingeniería de sistemas con métricas de resiliencia.",
+    "source": "https://github.com/willbytee-sudo/humanizer-mit/blob/main/SKILL.md",
+    "examples": {
+      "bad": ["A lo largo de este artículo veremos cómo crear sinergias invaluables."],
+      "good": ["Dos equipos comparten la misma tabla de clientes para evitar cargas duplicadas."]
     }
   }
 ]
