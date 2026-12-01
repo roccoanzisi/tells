@@ -19,7 +19,7 @@ const slopDirs = opt('--slop', fs.readdirSync(path.join(root, 'corpus/slop')).ma
 
 function run(dir) {
   const real = fs.realpathSync(dir);
-  const files = walkFiles([real], { root: real, ignore: false }).filter(f => !/(MANIFEST\.json|SOURCES\.md)$/.test(f));
+  const files = walkFiles([real], { root: real, ignore: false }).filter(f => !/(MANIFEST\.json|LABELS\.json|SOURCES\.md)$/.test(f));
   const out = [];
   for (const file of files) {
     let content;
@@ -67,6 +67,24 @@ for (const dir of slopDirs) {
     missed: results.filter(r => !flagged.includes(r)).map(r => path.relative(dir, r.file)),
     topRules: topRules(results, r => [...r.findings.filter(f => f.severity === 'strong').map(f => f.id), ...r.clusters.flatMap(c => c.ids)]),
   };
+  // With blind labels, "everything a model wrote" stops being the target:
+  // recall is measured on pieces judged slop, and flags on pieces judged fine are errors.
+  const labelsFile = path.join(fs.realpathSync(dir), 'LABELS.json');
+  if (fs.existsSync(labelsFile)) {
+    const labels = JSON.parse(fs.readFileSync(labelsFile, 'utf8'));
+    const real = fs.realpathSync(dir);
+    const byLabel = { slop: [], mixed: [], fine: [] };
+    for (const r of results) {
+      const label = labels[path.relative(real, r.file)]?.label;
+      if (byLabel[label]) byLabel[label].push(r);
+    }
+    const rate = list => ({ files: list.length, flagged: list.filter(r => flagged.includes(r)).length, pct: +(list.filter(r => flagged.includes(r)).length / list.length * 100 || 0).toFixed(1) });
+    report.slop[path.basename(dir)].labeled = {
+      slop: { ...rate(byLabel.slop), missed: byLabel.slop.filter(r => !flagged.includes(r)).map(r => path.relative(real, r.file)) },
+      mixed: rate(byLabel.mixed),
+      fine: { ...rate(byLabel.fine), wronglyFlagged: byLabel.fine.filter(r => flagged.includes(r)).map(r => path.relative(real, r.file)) },
+    };
+  }
 }
 
 if (args.includes('--json')) {
@@ -79,5 +97,11 @@ if (args.includes('--json')) {
   for (const [name, s] of Object.entries(report.slop)) {
     console.log(`SLOP ${name}: ${s.flagged}/${s.files} flagged (${s.recallPct}%), mean score ${s.meanScore}`);
     console.log(`       missed: ${s.missed.join(', ') || '-'}`);
+    if (s.labeled) {
+      const l = s.labeled;
+      console.log(`       labeled slop: ${l.slop.flagged}/${l.slop.files} caught (${l.slop.pct}%) · mixed: ${l.mixed.flagged}/${l.mixed.files} (${l.mixed.pct}%) · fine wrongly flagged: ${l.fine.flagged}/${l.fine.files} (${l.fine.pct}%)`);
+      console.log(`       slop missed: ${l.slop.missed.join(', ') || '-'}`);
+      if (l.fine.wronglyFlagged.length) console.log(`       fine but flagged: ${l.fine.wronglyFlagged.join(', ')}`);
+    }
   }
 }

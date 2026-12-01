@@ -2,7 +2,9 @@
   {
     "id": "copy.en.hype",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "strong",
     "match": {
@@ -21,14 +23,20 @@
     "fp": "Direct customer quotations or deliberate brand campaigns.",
     "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
     "examples": {
-      "bad": ["Unlock the power of your data"],
-      "good": ["Export the last 30 days"]
+      "bad": [
+        "Unlock the power of your data"
+      ],
+      "good": [
+        "Export the last 30 days"
+      ]
     }
   },
   {
     "id": "copy.es.potencia",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "strong",
     "match": {
@@ -47,14 +55,20 @@
     "fp": "Campañas de marca deliberadas o citas textuales.",
     "source": "https://learn.microsoft.com/en-us/windows/apps/design/style/writing-style",
     "examples": {
-      "bad": ["Potenciá tu negocio"],
-      "good": ["Exportar las ventas del mes"]
+      "bad": [
+        "Potenciá tu negocio"
+      ],
+      "good": [
+        "Exportar las ventas del mes"
+      ]
     }
   },
   {
     "id": "copy.pt.potencialize",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -75,14 +89,20 @@
     "fp": "Campanhas publicitárias deliberadas.",
     "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
     "examples": {
-      "bad": ["Potencialize sua produtividade hoje"],
-      "good": ["Importar notas fiscais em CSV"]
+      "bad": [
+        "Potencialize sua produtividade hoje"
+      ],
+      "good": [
+        "Importar notas fiscais em CSV"
+      ]
     }
   },
   {
     "id": "copy.en.seamless",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -103,14 +123,20 @@
     "fp": "Suites that explicitly enumerate supported modules and exclusions.",
     "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
     "examples": {
-      "bad": ["A seamless all-in-one workflow"],
-      "good": ["Import a CSV file and map columns"]
+      "bad": [
+        "A seamless all-in-one workflow"
+      ],
+      "good": [
+        "Import a CSV file and map columns"
+      ]
     }
   },
   {
     "id": "copy.es.sinFriccion",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -131,14 +157,20 @@
     "fp": "Suites que enumeran módulos concretos y límites explícitos.",
     "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
     "examples": {
-      "bad": ["Una solución integral y sin fricciones"],
-      "good": ["Conciliación de facturas en tres pasos"]
+      "bad": [
+        "Una solución integral y sin fricciones"
+      ],
+      "good": [
+        "Conciliación de facturas en tres pasos"
+      ]
     }
   },
   {
     "id": "copy.pt.semEsforco",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -158,14 +190,20 @@
     "fp": "Produtos que detalham exatamente os módulos incluídos.",
     "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
     "examples": {
-      "bad": ["Uma solução completa e sem esforço"],
-      "good": ["Emita boletos registrados pelo painel"]
+      "bad": [
+        "Uma solução completa e sem esforço"
+      ],
+      "good": [
+        "Emita boletos registrados pelo painel"
+      ]
     }
   },
   {
     "id": "copy.multi.socialProof",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -187,14 +225,20 @@
     "fp": "Verified customer rosters with documented permission.",
     "source": "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/scripts/sloplint.mjs",
     "examples": {
-      "bad": ["Trusted by 10,000+ teams worldwide"],
-      "good": ["Used by 14 municipal clinics in Córdoba (2025 deployment report)"]
+      "bad": [
+        "Trusted by 10,000+ teams worldwide"
+      ],
+      "good": [
+        "Used by 14 municipal clinics in Córdoba (2025 deployment report)"
+      ]
     }
   },
   {
     "id": "copy.multi.genericError",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -214,14 +258,20 @@
     "fp": "Genuine unknown-failure fallback paired with a support code and retry.",
     "source": "https://design-system.service.gov.uk/components/error-message/",
     "examples": {
-      "bad": ["Oops! Something went wrong. Please try again."],
-      "good": ["Could not save invoice #104 because the tax ID field is empty."]
+      "bad": [
+        "Oops! Something went wrong. Please try again."
+      ],
+      "good": [
+        "Could not save invoice #104 because the tax ID field is empty."
+      ]
     }
   },
   {
     "id": "copy.multi.emptyJourney",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -241,14 +291,20 @@
     "fp": "Travel apps or games where journey phrasing is literal.",
     "source": "https://learn.microsoft.com/en-us/windows/apps/design/style/writing-style",
     "examples": {
-      "bad": ["Your journey starts here!"],
-      "good": ["No invoices yet. Create your first invoice or import a CSV."]
+      "bad": [
+        "Your journey starts here!"
+      ],
+      "good": [
+        "No invoices yet. Create your first invoice or import a CSV."
+      ]
     }
   },
   {
     "id": "copy.multi.dashboardGreeting",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -260,14 +316,20 @@
     "fp": "Consumer products where a personal greeting is part of the brand voice.",
     "source": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
     "examples": {
-      "bad": ["Welcome back, Alex! Here is your overview."],
-      "good": ["3 invoices await approval before 17:00."]
+      "bad": [
+        "Welcome back, Alex! Here is your overview."
+      ],
+      "good": [
+        "3 invoices await approval before 17:00."
+      ]
     }
   },
   {
     "id": "copy.multi.whetherYoure",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -287,14 +349,20 @@
     "fp": "Products that genuinely route two distinct user roles to separate flows.",
     "source": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
     "examples": {
-      "bad": ["Whether you're a freelancer or an enterprise team, we've got you covered."],
-      "good": ["Built for three-to-twenty-person accounting firms managing monthly filings."]
+      "bad": [
+        "Whether you're a freelancer or an enterprise team, we've got you covered."
+      ],
+      "good": [
+        "Built for three-to-twenty-person accounting firms managing monthly filings."
+      ]
     }
   },
   {
     "id": "copy.multi.privacyAbsolute",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -313,14 +381,20 @@
     "fp": "Local-only tools with audited zero-network behavior.",
     "source": "https://github.com/miqdadbadjuber/anti-slop/blob/main/antislop.md",
     "examples": {
-      "bad": ["100% private — we never track anything."],
-      "good": ["Files are parsed in the browser; crash reports require explicit opt-in."]
+      "bad": [
+        "100% private — we never track anything."
+      ],
+      "good": [
+        "Files are parsed in the browser; crash reports require explicit opt-in."
+      ]
     }
   },
   {
     "id": "copy.multi.noCreditCard",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -337,14 +411,20 @@
     "fp": "Genuine free tiers with verified cardless onboarding.",
     "source": "https://learn.microsoft.com/en-us/windows/apps/design/style/writing-style",
     "examples": {
-      "bad": ["Start free today — no credit card required."],
-      "good": ["Free plan includes up to 500 invoices per month; paid plans start at $19/mo."]
+      "bad": [
+        "Start free today — no credit card required."
+      ],
+      "good": [
+        "Free plan includes up to 500 invoices per month; paid plans start at $19/mo."
+      ]
     }
   },
   {
     "id": "copy.multi.markdownBleed",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -356,14 +436,20 @@
     "fp": "Markdown editors or documentation showing raw Markdown syntax.",
     "source": "https://github.com/zacharyinserra/ai-tells (MIT)",
     "examples": {
-      "bad": ["**Save changes** to continue"],
-      "good": ["Save changes to continue"]
+      "bad": [
+        "**Save changes** to continue"
+      ],
+      "good": [
+        "Save changes to continue"
+      ]
     }
   },
   {
     "id": "copy.multi.unsourcedStats",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -375,14 +461,20 @@
     "fp": "Published SLA tables or benchmark cards citing methodology.",
     "source": "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/scripts/sloplint.mjs",
     "examples": {
-      "bad": ["10k+ Active Teams 99.9% Uptime 4.9/5 Rating"],
-      "good": ["99.95% API uptime in Q3 2025 per status.example.org"]
+      "bad": [
+        "10k+ Active Teams 99.9% Uptime 4.9/5 Rating"
+      ],
+      "good": [
+        "99.95% API uptime in Q3 2025 per status.example.org"
+      ]
     }
   },
   {
     "id": "copy.multi.fakeTestimonials",
     "domain": "copy",
-    "langs": ["*"],
+    "langs": [
+      "*"
+    ],
     "scope": "uitext",
     "severity": "weak",
     "match": {
@@ -394,8 +486,47 @@
     "fp": "Real customer testimonials anonymized by explicit agreement.",
     "source": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
     "examples": {
-      "bad": ["\"Saved us hours every week.\" — Sarah M., CTO  \"Best tool ever.\" — Carlos R., Founder"],
-      "good": ["\"Reduced payroll reconciliation from 4 hours to 35 minutes.\" — Ana Gómez, CFO at Cooperativa Sur"]
+      "bad": [
+        "\"Saved us hours every week.\" — Sarah M., CTO  \"Best tool ever.\" — Carlos R., Founder"
+      ],
+      "good": [
+        "\"Reduced payroll reconciliation from 4 hours to 35 minutes.\" — Ana Gómez, CFO at Cooperativa Sur"
+      ]
+    }
+  },
+  {
+    "id": "copy.testimonialData",
+    "domain": "copy",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "strong",
+    "match": {
+      "custom": "testimonialData",
+      "options": {}
+    },
+    "message": "Testimonials defined as data (quote + name + role): in generated UI these are invented social proof.",
+    "fix": "Remove them, or use real quotes the user supplied with the person's permission; waive with that reason.",
+    "fp": "Real testimonials the user provided, or fixtures in tests.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "exts": [
+      ".js",
+      ".jsx",
+      ".ts",
+      ".tsx",
+      ".vue",
+      ".svelte",
+      ".astro",
+      ".mjs"
+    ],
+    "examples": {
+      "bad": [
+        "const items = [\n  { quote: 'This platform changed how our whole team works every day.', name: 'Ana Ruiz', role: 'CFO' },\n  { quote: 'We cut our closing time in half within the first month.', name: 'Leo Paz', role: 'CTO' },\n];"
+      ],
+      "good": [
+        "const plans = [{ name: 'Monthly', price: 30 }, { name: 'Annual', price: 300 }];"
+      ]
     }
   }
 ]

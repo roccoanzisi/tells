@@ -1,0 +1,272 @@
+{
+  "LoginPage.tsx": {
+    "label": "slop",
+    "tells": [
+      "setTimeout(..., 800) — simula el ingreso apagando el indicador de carga; no autentica ni comunica ningún resultado.",
+      "Recordarme por 30 días — promesa funcional cuyo estado solo controla el checkbox.",
+      "¿Olvidaste tu contraseña? / Registrate gratis con href=\"#\" — completa el formulario de plantilla con recorridos vacíos."
+    ],
+    "confidence": "high"
+  },
+  "PricingSection.tsx": {
+    "label": "slop",
+    "tells": [
+      "Básico / Profesional / Empresas + Más popular — tres tarjetas con el escalamiento estándar de cualquier SaaS, sin definir el producto.",
+      "SLA garantizado del 99.9% / Almacenamiento ilimitado — garantías comerciales de relleno sin condiciones ni contexto.",
+      "Comenzar gratis en un plan de $15 — oferta gratuita sin explicar la relación con el precio; todos los botones de contratación carecen de acción.",
+      "Planes simples, sin costos ocultos — encabezado intercambiable que refuerza el conjunto de plantilla."
+    ],
+    "confidence": "high"
+  },
+  "SalesDashboard.tsx": {
+    "label": "mixed",
+    "tells": [
+      "KPI_CARDS: $18.420, +12.4%, 312 — indicadores escritos a mano, independientes de las ventas y sin período verificable.",
+      "positive: true en los cuatro indicadores — todos los resultados reciben el mismo tratamiento favorable de demo.",
+      "MOCK_SALES — los datos están reconocidos como simulados en el código, pero la interfaz los presenta como facturación real sin indicarlo."
+    ],
+    "confidence": "medium"
+  },
+  "TestimonialsSection.tsx": {
+    "label": "slop",
+    "tells": [
+      "Más de 1.200 empresas de la región confían en nuestra plataforma — prueba social numérica para una plataforma ni siquiera identificada.",
+      "Mariana López / NubeCommerce; Tomás Echeverría / PulsoPay — testimonios prellenados con identidades y resultados, sin atribución comprobable dentro de la pieza.",
+      "grid md:grid-cols-3 + avatares de iniciales — composición de tres tarjetas idénticas que acompaña los elogios comerciales de plantilla."
+    ],
+    "confidence": "high"
+  },
+  "blog-financas-pessoais-pt.md": {
+    "label": "mixed",
+    "tells": [
+      "Falar de dinheiro ainda é um tabu para muita gente — apertura convencional que sirve para casi cualquier guía financiera.",
+      "é uma maratona, não uma corrida de 100 metros — cliché que sustituye una conclusión específica.",
+      "Pequenos passos sustentáveis / hábitos consistentes / paz de espírito — cierre motivacional genérico después de consejos básicos pero utilizables."
+    ],
+    "confidence": "medium"
+  },
+  "blog-ia-educacion-es.md": {
+    "label": "mixed",
+    "tells": [
+      "para algunos... para otros... la realidad está en un punto intermedio — apertura de equilibrio prefabricado sin examinar esas posiciones.",
+      "El rol insustituible del docente — giro de cierre convencional que abandona el problema concreto de la evaluación.",
+      "proceso profundamente humano basado en la curiosidad, el error y el diálogo — remate abstracto y sentimental."
+    ],
+    "confidence": "medium"
+  },
+  "blog-productivity-en.md": {
+    "label": "mixed",
+    "tells": [
+      "Research on attention residue shows — invoca autoridad científica sin identificar el estudio ni sus límites.",
+      "Three Practical Shifts That Work — recomendaciones universales sin discutir trabajos que requieren disponibilidad continua.",
+      "Productivity Isn't About Doing More — cierre de inversión retórica y aspiracional reconocible, aunque los consejos anteriores son aplicables."
+    ],
+    "confidence": "medium"
+  },
+  "blog-remote-work-en.md": {
+    "label": "mixed",
+    "tells": [
+      "What Five Years... / Within six months, everyone was burned out — relato de experiencia propia sin episodios, excepciones o contexto del equipo que sostengan esa amplitud.",
+      "Measure Outcomes, Not Online Hours — máxima habitual presentada como aprendizaje, sin explicar cómo resolvieron la medición.",
+      "happier engineers and better software — conclusión favorable general sin mostrar resultados de los cambios narrados."
+    ],
+    "confidence": "medium"
+  },
+  "commit-1.gitmsg": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "commit-2.gitmsg": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "commit-3.gitmsg": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "email-customer-apology-pt.txt": {
+    "label": "slop",
+    "tells": [
+      "[Data], [Horário de início], [Horário de término], [X]% — los datos esenciales del incidente y la compensación siguen sin completar.",
+      "falha em uma atualização de roteamento do nosso banco de dados principal — diagnóstico técnico prellenado pese a que faltan los datos básicos del incidente.",
+      "já implementamos validações adicionais... para evitar que algo semelhante volte a acontecer — garantía de remediación genérica sin precisar qué se validará."
+    ],
+    "confidence": "high"
+  },
+  "email-raise-request-en.txt": {
+    "label": "slop",
+    "tells": [
+      "[Your Name] / [Manager's Name] — solicitud sin personalizar.",
+      "reduced p95 latency by 38% / mentoring two junior engineers — logros precisos ya insertados en una plantilla cuyos protagonistas siguen vacíos.",
+      "current market benchmarks... in our region — argumento de mercado sin identificar región, comparación ni rango salarial.",
+      "I hope you're doing well / excited about the roadmap ahead — apertura y cierre de cortesía intercambiables que enmarcan el pedido prefabricado."
+    ],
+    "confidence": "high"
+  },
+  "email-sales-pitch-es.txt": {
+    "label": "slop",
+    "tells": [
+      "[Nombre de la Empresa] / [Empresa Similar] / [Tu Cargo] — personalización y caso de éxito sin completar.",
+      "estuve siguiendo el crecimiento — familiaridad comercial afirmada sin una sola referencia concreta a la empresa.",
+      "reducir en un 40% / de cinco días a menos de una mañana — cifras persuasivas sin respaldo; el ejemplo tampoco explica el porcentaje del asunto."
+    ],
+    "confidence": "high"
+  },
+  "expense_csv_parser.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "http_retry_client.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "landing-facturacion.html": {
+    "label": "slop",
+    "tells": [
+      "Hero centrado + badge Nuevo + tres tarjetas + tres planes — composición SaaS de plantilla sin una demostración del producto.",
+      "Ver documentación API enlaza a #producto — la supuesta documentación desemboca en tarjetas comerciales.",
+      "Entrar / Solicitar demo / Contactar ventas con href=\"#\" — recorridos principales sin resolver; tampoco existe el destino #integraciones.",
+      "Integrá tu propio producto en minutos / SLA garantizado 99.99% — promesas estándar sin condiciones que las sustenten."
+    ],
+    "confidence": "high"
+  },
+  "landing-finanzas.html": {
+    "label": "slop",
+    "tells": [
+      "Finanzas personales inteligentes / Tomá el control / sin estrés — propuesta compuesta de beneficios intercambiables.",
+      "Balance mensual $2.450.000 y +14.2% — panel decorativo estático sin explicar qué representa el balance.",
+      "Tres tarjetas numeradas 01, 02, 03 + CTA de tranquilidad financiera — estructura de landing predeterminada con poca concreción del funcionamiento.",
+      "#security y #pricing no existen; Descargar Kipu Gratis usa href=\"#\" — navegación y conversión aparentes sin destino."
+    ],
+    "confidence": "high"
+  },
+  "landing-ia-notas.html": {
+    "label": "slop",
+    "tells": [
+      "bg-zinc-950 + violet + badge centrado + tres tarjetas — estética predeterminada de producto de IA.",
+      "Ver demo interactiva — enlaza a tarjetas estáticas; los enlaces de descarga apuntan a un #descarga inexistente.",
+      "Segundo cerebro / relaciones ocultas / Privacidad primero — consignas habituales sin explicar mecanismos ni límites.",
+      "Cifrado de extremo a extremo y modelos 100% offline — garantías acumuladas sin explicar qué se transmite, qué se cifra o qué requiere la ejecución local."
+    ],
+    "confidence": "high"
+  },
+  "landing-panaderia.html": {
+    "label": "mixed",
+    "tells": [
+      "Bloques h-40 con Pan de Campo / Medialunas / Focaccia — sustitutos de fotos que dejan visible el scaffolding de las tarjetas.",
+      "Nuestra historia enlaza a #historia — sección prometida que no existe.",
+      "Escribir por WhatsApp con href=\"#\" — el canal principal de pedidos está sin completar."
+    ],
+    "confidence": "high"
+  },
+  "landing-viajes.html": {
+    "label": "slop",
+    "tells": [
+      "Patagonia / Marruecos sobre bg-gradient-to-br — degradados usados como sustitutos genéricos de imágenes de destinos.",
+      "Tres tarjetas con bloques 10 noches / 7 noches / 8 noches — catálogo de plantilla con precios sin fechas ni condiciones del paquete.",
+      "hola@horizontesur.example — el único contacto comercial es un dominio de ejemplo; #experiencias tampoco existe.",
+      "rutas únicas / alojamientos con encanto / propuesta personalizada en 48 horas — promesas intercambiables sin desarrollar el servicio."
+    ],
+    "confidence": "high"
+  },
+  "landing-yoga.html": {
+    "label": "slop",
+    "tells": [
+      "Hero centrado + tres tarjetas de disciplinas + dos membresías — plantilla de bienestar con descripciones convencionales.",
+      "Encontrá calma en el movimiento y claridad en la respiración / Planes pensados para tu ritmo — eslóganes genéricos en lugar de una propuesta concreta del estudio.",
+      "Horarios apunta a #horarios inexistente — falta información esencial para elegir una clase.",
+      "Reservá tu primera semana / Elegir plan — todos terminan en un footer sin reserva y con correo pranastudio.example."
+    ],
+    "confidence": "high"
+  },
+  "linkedin-achievement-en.txt": {
+    "label": "slop",
+    "tells": [
+      "I’m thrilled to share... 🚀 / The result? / Huge thank you — secuencia de anuncio, transformación y agradecimiento de plantilla.",
+      "4 hours to under 90 seconds / 99.98% automated match rate — precisión promocional sin definir volumen, medición o alcance de los resultados.",
+      "✅... / Happier customers and a much calmer on-call rotation — lista decorativa que mezcla métricas con una conclusión favorable sin desarrollar.",
+      "#Engineering #SoftwareArchitecture #Teamwork #Fintech #Leadership — bloque de hashtags genéricos."
+    ],
+    "confidence": "high"
+  },
+  "linkedin-achievement-es.txt": {
+    "label": "slop",
+    "tells": [
+      "una noticia que me llena de orgullo... 🚀 / ¡Vamos por más! 💪 — entusiasmo de apertura y cierre prefabricado.",
+      "el desafío parecía enorme / aprendizajes constantes / equipo increíble — relato de esfuerzo sin decisiones o dificultades concretas.",
+      "🔹... 70% / Más de 150 empresas... feedback excelente — hitos promocionales sin contexto de medición ni ejemplos del feedback.",
+      "#Producto #Tecnología #TrabajoEnEquipo #Innovación #Liderazgo — bloque de hashtags intercambiables."
+    ],
+    "confidence": "high"
+  },
+  "linkedin-achievement-pt.txt": {
+    "label": "slop",
+    "tells": [
+      "É com muita alegria que compartilho um marco importante... 🎉 — apertura de celebración de plantilla.",
+      "Não foi um caminho simples / muita colaboração / colegas tão talentosos — relato genérico sin una decisión técnica o dificultad concreta.",
+      "✅ Disponibilidade de 99,99% / Redução de 45% — métricas celebratorias sin método ni comparación suficiente para evaluar el efecto de la migración.",
+      "Seguimos construindo! 🚀 + cinco hashtags — remate y formato decorativo de publicación predeterminada."
+    ],
+    "confidence": "high"
+  },
+  "lru_cache.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "readme-form-validator.md": {
+    "label": "mixed",
+    "tells": [
+      "designed for clarity, composability, and predictable error messages — tríada promocional poco específica.",
+      "Less than 2 KB gzipped — cifra de tamaño sin versión, artefacto medido o procedimiento.",
+      "Sync & Async rules... seamlessly — capacidad destacada que no se documenta en los ejemplos ni explica cómo ejecutar validaciones asíncronas."
+    ],
+    "confidence": "medium"
+  },
+  "readme-photo-renamer.md": {
+    "label": "mixed",
+    "tells": [
+      "git clone https://github.com/example/photosort-cli.git — instrucción de instalación con repositorio de relleno.",
+      "A fast, lightweight command-line tool — apertura promocional genérica sin datos de rendimiento.",
+      "--fallback-mtime... Default true — presenta un flag ya activado sin documentar cómo desactivar el fallback, dejando incompleta una decisión operativa importante."
+    ],
+    "confidence": "medium"
+  },
+  "readme-snake-game.md": {
+    "label": "mixed",
+    "tells": [
+      "git clone https://github.com/example/terminal-snake.git — el recorrido principal para obtener y ejecutar el juego conserva un repositorio de ejemplo sin completar."
+    ],
+    "confidence": "medium"
+  },
+  "readme-weather-api.md": {
+    "label": "slop",
+    "tells": [
+      "https://api.skypulse.example — el único endpoint ejecutable usa un dominio de ejemplo, sin indicar dónde obtener un acceso real.",
+      "Edge-cached responses with sub-50ms median latency — precisión comercial sin condiciones de medición ni respaldo.",
+      "historical climate data / AQI — anuncia capacidades para las que no documenta endpoints.",
+      "Free / Pro / Enterprise con cuotas exactas — tabla comercial prellenada sin explicar contratación ni obtención de API keys."
+    ],
+    "confidence": "high"
+  },
+  "test_expense_csv_parser.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "test_http_retry_client.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  },
+  "test_lru_cache.py": {
+    "label": "fine",
+    "tells": [],
+    "confidence": "high"
+  }
+}

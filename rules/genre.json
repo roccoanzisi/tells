@@ -586,5 +586,103 @@
         "feat(orders): paginate GET /orders with cursor"
       ]
     }
+  },
+  {
+    "id": "text.genre.placeholderField",
+    "domain": "text",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "prose",
+      "uitext",
+      "message",
+      "string"
+    ],
+    "severity": "strong",
+    "match": {
+      "regex": "(?<![\\w\\]!\\[])(?<![-*+]\\s)\\[(?:your|my|our|tu|su|tus|sus|seu|sua|nombre|name|nome|company|empresa|cliente|client|customer|fecha|date|data|hora|horário|horario|cargo|title|position|role|amount|monto|valor|link|url|email|correo|teléfono|telefone|phone|ciudad|city|cidade|producto|product|produto|insert|insertar|inserir|x|xx|n)(?:\\s[^\\]\\[\\n]{0,40}|\\b)?\\](?![\\[(])",
+      "flags": "iu"
+    },
+    "message": "An unfilled template field: the text was generated as a fill-in-the-blanks template and shipped that way.",
+    "fix": "Fill it with the real value, or ask the user for it. Never ship the bracket.",
+    "fp": "A document that deliberately is a template, or a citation/footnote style in brackets.",
+    "source": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "examples": {
+      "bad": [
+        "Hola [Nombre],",
+        "Best regards,\n[Your Name]",
+        "We reduced costs by [X]% last quarter.",
+        "Saludos, [Tu Cargo] en [Nombre de la Empresa]"
+      ],
+      "good": [
+        "See [the docs](https://example.org/docs).",
+        "- [x] done",
+        "as shown in [1]",
+        "Hola Marta,"
+      ]
+    }
+  },
+  {
+    "id": "text.genre.placeholderUrl",
+    "domain": "text",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "prose",
+      "uitext",
+      "string",
+      "code",
+      "message"
+    ],
+    "severity": "strong",
+    "match": {
+      "regex": "\\bgithub\\.com/(?:example|examples?-?user|your-?(?:user(?:name)?|org|name|handle)|user(?:name)?|yourname|my-?user(?:name)?|<[^>]+>)/",
+      "flags": "i"
+    },
+    "message": "Placeholder repository URL in install instructions: the reader cannot run them.",
+    "fix": "Use the real repository URL, or ask the user for it.",
+    "fp": "A tutorial teaching readers to substitute their own username.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "git clone https://github.com/example/terminal-snake.git",
+        "git clone https://github.com/your-username/app.git"
+      ],
+      "good": [
+        "git clone https://github.com/BurntSushi/ripgrep.git"
+      ]
+    }
+  },
+  {
+    "id": "text.genre.exampleDomain",
+    "domain": "text",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "prose",
+      "uitext",
+      "string",
+      "message"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bhttps?://[\\w.-]+\\.example\\b|\\bhttps?://(?:api\\.)?(?:yourdomain|your-domain|mydomain|domain)\\.(?:com|io)\\b",
+      "flags": "i"
+    },
+    "message": "Reserved or placeholder domain where a real endpoint belongs.",
+    "fix": "Use the real endpoint, or mark clearly that it must be replaced and where to get it.",
+    "fp": "Documentation that uses .example on purpose for illustrative requests.",
+    "source": "https://www.rfc-editor.org/rfc/rfc2606",
+    "examples": {
+      "bad": [
+        "curl https://api.skypulse.example/v1/weather"
+      ],
+      "good": [
+        "curl https://api.open-meteo.com/v1/forecast"
+      ]
+    }
   }
 ]
