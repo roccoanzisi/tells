@@ -96,3 +96,25 @@ file X"; the bakery grader no longer counts uppercase+tracking (menu-board
 item names are not eyebrows); new standard line and rule against fixed
 "Open now" / "Only 3 left" live status (both arms shipped "Abierto ahora"
 as static text).
+
+## Bakery runs 2-4 and the stance change (2026-12-01)
+
+Haiku, 1 run per arm each time; appeal judged blind by codex on screenshots
+(`tells crossjudge`), which matched the owner's eye better than the eval's
+code-reading LLM graders.
+
+| Run | Change before it | Appeal without / with | AI-looking without / with | Owner |
+|---|---|---|---|---|
+| 1 | — | 6 / 6 | 8 / 6 | prefers without (with = dark chalkboard, austere) |
+| 2 | appeal required | 7 / 6 | 7 / 5 | — (with = four striped photo boxes) |
+| 3 | one photo slot max | 7 / 6 | 7 / 5 | prefers without |
+| 4 | honest + specific + attractive; style rules to info | 6 / **7** | 7 / **6** | pending |
+
+Run 4 tells page: warm crust/butter palette, the real price list as the
+hero, custom SVG icons, "La fundó mi viejo, Julio." set large, an honest
+"photos coming" note, nothing invented. The baseline again invented
+flourishes and used an icon tile and emoji where photos belong.
+
+Grader fix: `backdrop-blur` removed from no-ui-defaults (a blurred sticky
+header is legitimate). The eval's LLM graders read HTML source and are
+noisy on long files; for UI, screenshot-based judging is the metric.
