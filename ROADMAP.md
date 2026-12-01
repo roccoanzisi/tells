@@ -21,11 +21,20 @@ A change that does not move the eval numbers (or that adds false positives) is r
 - [x] R4 — Skills/commands: brief, check, judge, rewrite, registry.
 - [x] R5 — Blind judges: Claude subagents; optional Codex/agy/Gemini.
 - [x] R6 — Eval suite (7 cases) + corpora: human pre-2022 (862k words) and Gemini slop (33 pieces).
+- [ ] R2b — Label the slop corpus (slop / mixed / fine) with blind judges; report recall on slop and flag rate on fine separately. Tune rules on that.
+- [ ] R2c — `tells shot`: real-browser screenshots + computed styles (fonts, colors, contrast, radii), desktop and mobile; blind judge sees the screenshots. Needed to beat Hallmark on UI.
+- [ ] R2d — `tells crossjudge`: one opinion from codex / agy / gemini when installed.
 - [ ] R7 — First measured baseline vs plugin. Iterate.
+- [ ] R7b — Head-to-head vs competitors (see docs/COMPETITORS.md): UI cases vs Hallmark, impeccable, taste-skill, frontend-design; text cases vs stop-slop, ai-tells. Shared-ground and tells-only cases reported apart. Owner triggers it (cost).
 - [ ] R8 — README (en + es), examples, publish to GitHub (ask first).
 - [ ] R9 — No-Node path: bundle engine + rules into a mod (`hooks/register.js`,
       runs in-process). Caveats: Team/Enterprise `sec-default` skips user mods,
       no WSL / Desktop-SSH. Command hooks must stand down when the mod is active.
+
+## Goal
+
+Beat every anti-slop plugin on its own ground, measured (docs/COMPETITORS.md).
+Effect over comfort: defaults always on the side that removes more slop.
 
 ## Decisions
 
