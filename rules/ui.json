@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ui.class.purpleBlue",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": "class",
+    "severity": "strong",
+    "match": {
+      "regex": "(?=[^\\n]*\\bbg-gradient-to-r\\b)(?=[^\\n]*\\bfrom-purple-[\\w/]+)(?=[^\\n]*\\bto-blue-[\\w/]+)[^\\n]+",
+      "flags": ""
+    },
+    "message": "A familiar purple-to-blue gradient template.",
+    "fix": "Choose colors from the project material.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "bg-gradient-to-r from-purple-500 to-blue-500"
+      ],
+      "good": [
+        "bg-red-800 text-white"
+      ]
+    }
+  },
+  {
+    "id": "ui.class.rounded",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": "class",
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "rounded-2xl"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Repeated large rounding creates a generic card grid.",
+    "fix": "Choose a radius that suits the content hierarchy.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "rounded-2xl p-6"
+      ],
+      "good": [
+        "border-b p-4"
+      ]
+    }
+  },
+  {
+    "id": "ui.css.purpleBlue",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": "css",
+    "severity": "strong",
+    "match": {
+      "regex": "linear-gradient\\([^;{}]*(?:purple|#(?:a855f7|9333ea|8b5cf6)|(?:270|271|280)(?:deg)?)[^;{}]*(?:blue|#(?:3b82f6|2563eb)|(?:217|220|240)(?:deg)?)[^;{}]*\\)",
+      "flags": "i"
+    },
+    "message": "A familiar purple-to-blue gradient template.",
+    "fix": "Use project-specific colors and hierarchy.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "background: linear-gradient(90deg, purple, blue);"
+      ],
+      "good": [
+        "background: linear-gradient(90deg, red, orange);"
+      ]
+    }
+  },
+  {
+    "id": "ui.css.inter",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": "css",
+    "severity": "weak",
+    "match": {
+      "regex": "font-family\\s*:\\s*[\"']?Inter\\b",
+      "flags": "i"
+    },
+    "message": "Inter repeated across projects may reflect a default.",
+    "fix": "Choose typography for this material and audience.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "font-family: Inter, sans-serif;"
+      ],
+      "good": [
+        "font-family: Georgia, serif;"
+      ]
+    }
+  },
+  {
+    "id": "ui.html.emojiIcon",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "regex": "<(?:h[1-6]|(?:div|article)[^>]*class=[\"'][^\"']*card[^\"']*[\"'])[^>]*>\\s*(?:<[^>]+>\\s*)?\\p{Extended_Pictographic}",
+      "flags": "u"
+    },
+    "message": "An emoji is being used as a generic section icon.",
+    "fix": "Use meaningful labels or artwork from the project.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "<h2>🚀 Launch</h2>"
+      ],
+      "good": [
+        "<h2>Queue latency</h2>"
+      ]
+    }
+  }
+]

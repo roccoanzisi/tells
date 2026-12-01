@@ -1,0 +1,89 @@
+[
+  {
+    "id": "copy.en.hype",
+    "domain": "copy",
+    "langs": [
+      "*"
+    ],
+    "scope": "uitext",
+    "severity": "strong",
+    "match": {
+      "lexicon": [
+        "Unlock the power",
+        "Supercharge",
+        "Elevate your"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Promotional language hides the actual feature.",
+    "fix": "Say what the user can do.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "Unlock the power of your data"
+      ],
+      "good": [
+        "Export the last 30 days"
+      ]
+    }
+  },
+  {
+    "id": "copy.es.potencia",
+    "domain": "copy",
+    "langs": [
+      "*"
+    ],
+    "scope": "uitext",
+    "severity": "strong",
+    "match": {
+      "lexicon": [
+        "Potenciá tu",
+        "Potencia tu"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "A generic promise hides the action.",
+    "fix": "Name the task the user can complete.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "Potenciá tu negocio"
+      ],
+      "good": [
+        "Exportar las ventas del mes"
+      ]
+    }
+  },
+  {
+    "id": "copy.en.seamless",
+    "domain": "copy",
+    "langs": [
+      "*"
+    ],
+    "scope": "uitext",
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "seamless"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Seamless is a promise without evidence.",
+    "fix": "Describe the steps or integration.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "A seamless workflow"
+      ],
+      "good": [
+        "Import a CSV file"
+      ]
+    }
+  }
+]

@@ -23,6 +23,23 @@ A change that does not move the eval numbers (or that adds false positives) is r
 - [ ] R6 — Eval suite + false-positive corpus (human text/code from before 2022).
 - [ ] R7 — First measured baseline vs plugin. Iterate.
 - [ ] R8 — README (en + es), examples, publish to GitHub (ask first).
+- [ ] R9 — No-Node path: bundle engine + rules into a mod (`hooks/register.js`,
+      runs in-process). Caveats: Team/Enterprise `sec-default` skips user mods,
+      no WSL / Desktop-SSH. Command hooks must stand down when the mod is active.
+
+## Decisions
+
+- 2026-12-01 Runtime: Node command hooks (exec via `bin/run.sh`). Node is not
+  bundled with Claude Code (native binary), so without Node the hooks no-op and
+  SessionStart says so once; skills fall back to reading files by hand.
+- Stop hook reads `last_assistant_message` (documented); the transcript is not
+  guaranteed complete at Stop time, so the unverified-claim check only blocks
+  when the transcript is readable and shows no verification command this turn.
+- Prompt/agent hook types cost a model call per event: not used by default.
+- Closest prior art: zacharyinserra/ai-tells (MIT, detector + PostToolUse hook,
+  ~80 rules prose/UI/code). tells differs by: brief + registry (before),
+  conduct and commit hooks, test/reward-hacking rules, blind judges, es/pt,
+  measured with/without via `claude plugin eval`. Credit it in the README.
 
 ## Status
 

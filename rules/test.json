@@ -1,0 +1,52 @@
+[
+  {
+    "id": "test.skipped",
+    "domain": "test",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "strong",
+    "match": {
+      "custom": "skippedTests",
+      "options": {}
+    },
+    "message": "A test is disabled without an actionable reason.",
+    "fix": "Run the assertion or document a tracked skip reason.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "it.skip('loads', () => { expect(load()).toBe(1); });"
+      ],
+      "good": [
+        "it('loads', () => { expect(load()).toBe(1); });"
+      ]
+    }
+  },
+  {
+    "id": "test.trivial",
+    "domain": "test",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "strong",
+    "match": {
+      "custom": "trivialAssert",
+      "options": {}
+    },
+    "message": "The assertion cannot prove the intended behavior.",
+    "fix": "Assert the meaningful output or failure.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "expect(true).toBe(true);"
+      ],
+      "good": [
+        "expect(queue.size).toBe(8);"
+      ]
+    }
+  }
+]

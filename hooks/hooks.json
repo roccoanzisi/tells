@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "SessionStart": [{"hooks":[{"type":"command","command":"\"${CLAUDE_PLUGIN_ROOT}/bin/run.sh\" hook session-start","timeout":5}]}],
+    "UserPromptSubmit": [{"hooks":[{"type":"command","command":"\"${CLAUDE_PLUGIN_ROOT}/bin/run.sh\" hook user-prompt","timeout":5}]}],
+    "PostToolUse": [{"matcher":"Write|Edit|MultiEdit|NotebookEdit","hooks":[{"type":"command","command":"\"${CLAUDE_PLUGIN_ROOT}/bin/run.sh\" hook post-edit","timeout":10}]}],
+    "PreToolUse": [{"matcher":"Bash","hooks":[{"type":"command","command":"\"${CLAUDE_PLUGIN_ROOT}/bin/run.sh\" hook pre-bash","timeout":10}]}],
+    "Stop": [{"hooks":[{"type":"command","command":"\"${CLAUDE_PLUGIN_ROOT}/bin/run.sh\" hook stop","timeout":15}]}]
+  }
+}

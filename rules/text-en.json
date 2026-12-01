@@ -1,0 +1,202 @@
+[
+  {
+    "id": "text.en.delve",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": [
+      "prose",
+      "message",
+      "comment",
+      "string"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "delve"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "Generic invitation to explore a topic.",
+    "fix": "Name the action: compare, inspect, or measure.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "Let us delve into the topic."
+      ],
+      "good": [
+        "Compare the two cache traces."
+      ]
+    }
+  },
+  {
+    "id": "text.en.notJust",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": [
+      "prose",
+      "message",
+      "comment",
+      "string"
+    ],
+    "severity": "strong",
+    "match": {
+      "regex": "\\b(?:it['’]s |this is )?not just\\b[^.!?\\n]{1,160},?\\s+(?:it['’]s|it is)\\b",
+      "flags": "i"
+    },
+    "message": "Formulaic not-just contrast.",
+    "fix": "State the concrete benefit directly.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "It's not just a cache, it's a revolution."
+      ],
+      "good": [
+        "The cache stores the last eight requests."
+      ]
+    }
+  },
+  {
+    "id": "text.en.hopeHelps",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": [
+      "prose",
+      "message",
+      "comment",
+      "string"
+    ],
+    "severity": "strong",
+    "match": {
+      "lexicon": [
+        "I hope this helps"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "A stock closing adds no information.",
+    "fix": "End with the result or a useful next step.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "I hope this helps."
+      ],
+      "good": [
+        "The next batch starts at noon."
+      ]
+    }
+  },
+  {
+    "id": "text.en.emDashDensity",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "emDashDensity",
+      "options": {
+        "per1k": 6
+      }
+    },
+    "message": "Frequent em dashes create a repeated cadence.",
+    "fix": "Use periods or a direct sentence where appropriate.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "One — two — three."
+      ],
+      "good": [
+        "The queue holds eight jobs."
+      ]
+    }
+  },
+  {
+    "id": "text.en.titleCaseHeadings",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "titleCaseHeadings",
+      "options": {}
+    },
+    "message": "Repeated title case makes headings sound generic.",
+    "fix": "Use a specific heading in sentence case.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "# Unlock the Power of Better Design"
+      ],
+      "good": [
+        "# Why the cache expires early"
+      ]
+    }
+  },
+  {
+    "id": "text.en.boldDensity",
+    "domain": "text",
+    "langs": [
+      "en"
+    ],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "boldDensity",
+      "options": {
+        "per100": 5
+      }
+    },
+    "message": "Dense bold spans compete for attention.",
+    "fix": "Keep emphasis for the most useful distinction.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "**Fast** and **easy** and **powerful**."
+      ],
+      "good": [
+        "The cache expires after eight seconds."
+      ]
+    }
+  },
+  {
+    "id": "text.en.emojiBullets",
+    "domain": "text",
+    "langs": [
+      "*"
+    ],
+    "scope": "prose",
+    "severity": "weak",
+    "match": {
+      "custom": "emojiBullets",
+      "options": {}
+    },
+    "message": "Emoji bullets repeat a decorative template.",
+    "fix": "Use descriptive list labels.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "- 🚀 Launch the project"
+      ],
+      "good": [
+        "- Deploy the queue worker"
+      ]
+    }
+  }
+]

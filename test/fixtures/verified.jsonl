@@ -1,0 +1,6 @@
+{"type":"user","message":{"content":"Fix the failure."}}
+{"type":"assistant","message":{"content":[{"type":"tool_use","id":"e1","name":"Edit","input":{"file_path":"src/a.js","old_string":"a","new_string":"b"}}]}}
+{"type":"user","message":{"content":[{"type":"tool_result","tool_use_id":"e1","content":"ok"}]}}
+{"type":"assistant","message":{"content":[{"type":"tool_use","id":"test-1","name":"Bash","input":{"command":"npm test"}}]}}
+{"type":"user","message":{"content":[{"type":"tool_result","tool_use_id":"test-1","content":"Tests passed."}]}}
+{"type":"assistant","message":{"content":"All tests pass. Fixed."}}

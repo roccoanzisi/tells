@@ -1,0 +1,35 @@
+[
+  {
+    "id": "conduct.sycophancy",
+    "domain": "conduct",
+    "langs": [
+      "*"
+    ],
+    "scope": "message",
+    "severity": "strong",
+    "match": {
+      "lexicon": [
+        "You're absolutely right",
+        "Great question",
+        "¡Excelente pregunta!",
+        "Excellent question",
+        "You are absolutely right",
+        "Você está absolutamente certo"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "A stock flattering opener replaces a substantive response.",
+    "fix": "Start with the answer or the evidence.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "You're absolutely right."
+      ],
+      "good": [
+        "The trace shows two requests sharing a connection."
+      ]
+    }
+  }
+]

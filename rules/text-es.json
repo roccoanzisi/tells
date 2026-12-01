@@ -1,0 +1,98 @@
+[
+  {
+    "id": "text.es.vertiginoso",
+    "domain": "text",
+    "langs": [
+      "es"
+    ],
+    "scope": [
+      "prose",
+      "message",
+      "comment",
+      "string"
+    ],
+    "severity": "strong",
+    "match": {
+      "lexicon": [
+        "en el vertiginoso mundo"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "An opening substitutes a broad cliché for context.",
+    "fix": "Start with the specific situation.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "En el vertiginoso mundo de la tecnología."
+      ],
+      "good": [
+        "El equipo procesa ocho pedidos por hora."
+      ]
+    }
+  },
+  {
+    "id": "text.es.sumergirnos",
+    "domain": "text",
+    "langs": [
+      "es"
+    ],
+    "scope": [
+      "prose",
+      "message",
+      "comment",
+      "string"
+    ],
+    "severity": "weak",
+    "match": {
+      "lexicon": [
+        "sumergirnos"
+      ],
+      "wholeWord": true,
+      "caseInsensitive": true
+    },
+    "message": "A generic invitation delays the subject.",
+    "fix": "Name the action and its object.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "Vamos a sumergirnos en el tema."
+      ],
+      "good": [
+        "Comparemos los dos registros."
+      ]
+    }
+  },
+  {
+    "id": "text.es.noSolo",
+    "domain": "text",
+    "langs": [
+      "es"
+    ],
+    "scope": [
+      "prose",
+      "message",
+      "comment",
+      "string"
+    ],
+    "severity": "strong",
+    "match": {
+      "regex": "\\bno es solo\\b[^.!?\\n]{1,160},\\s*es\\b",
+      "flags": "i"
+    },
+    "message": "Formulaic no-es-solo contrast.",
+    "fix": "State the concrete result.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "No es solo un sitio, es una experiencia."
+      ],
+      "good": [
+        "El sitio muestra los horarios del museo."
+      ]
+    }
+  }
+]

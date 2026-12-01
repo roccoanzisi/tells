@@ -1,0 +1,102 @@
+[
+  {
+    "id": "code.catch.empty",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "strong",
+    "match": {
+      "custom": "emptyCatch",
+      "options": {}
+    },
+    "message": "The error is swallowed without recovery.",
+    "fix": "Handle the failure or let it reach the caller.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "try { run(); } catch (e) { console.log(e); }"
+      ],
+      "good": [
+        "try { run(); } catch (e) { throw e; }"
+      ]
+    }
+  },
+  {
+    "id": "code.pragma.ignore",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "comment",
+    "severity": "weak",
+    "match": {
+      "custom": "ignorePragma",
+      "options": {}
+    },
+    "message": "A suppression has no same-line explanation.",
+    "fix": "Document the specific reason for the suppression.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "// @ts-ignore"
+      ],
+      "good": [
+        "// @ts-ignore -- legacy API has incomplete types"
+      ]
+    }
+  },
+  {
+    "id": "code.comment.changed",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "comment",
+    "severity": "strong",
+    "match": {
+      "regex": "^\\s*(?://|/\\*+|\\*)\\s*(?:Added|Updated|Changed)\\b",
+      "flags": "im"
+    },
+    "message": "The comment narrates the edit rather than explaining the code.",
+    "fix": "Explain the reason or remove the narration.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "// Added the cache"
+      ],
+      "good": [
+        "// The cache is shared to cap open connections."
+      ]
+    }
+  },
+  {
+    "id": "code.identifier.suffix",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "weak",
+    "match": {
+      "regex": "\\b[A-Za-z_$][\\w$]*(?:Enhanced|Improved|New|Final|V2)\\b",
+      "flags": ""
+    },
+    "message": "A version or praise suffix hides the responsibility.",
+    "fix": "Name the distinct behavior or responsibility.",
+    "fp": "May be appropriate in a direct quotation or a documented project requirement.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "const cacheEnhanced = createCache();"
+      ],
+      "good": [
+        "const requestCache = createCache();"
+      ]
+    }
+  }
+]

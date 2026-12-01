@@ -1,0 +1,1 @@
+{"name":"tells","type":"module","private":true,"engines":{"node":">=18"},"scripts":{"test":"node --test test/","fp":"node bin/tells.mjs corpus corpus/human"}}
