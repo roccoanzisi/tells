@@ -79,6 +79,12 @@ usability for originality.
   `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" art <subjects...> --style ... --palette ...`
   (codex, agy or an image API key); check every PNG; otherwise simple
   geometric icons.
+- **Type serves the use.** In apps and tools, headings share the text
+  family (hierarchy from size and weight); a second family needs a reason
+  from the brief. A serif on a finance app's headings reads as forced.
+- **Progressive disclosure.** Secondary settings, long lists and
+  configuration stay collapsed until asked for; no block of empty rows on
+  the first screen; on a phone the main screen fits in one or two scrolls.
 - **Quality of use:** empty, loading and error states worded for the
   domain; keyboard and touch; readable contrast; phone width; locale
   formats; nothing that only looks interactive.
