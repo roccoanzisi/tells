@@ -115,3 +115,14 @@ test('render probe flags controls under 24 px on a phone only', async t => {
   assert.equal(small[0].severity, 'strong');
   assert.match(small[0].message, /^3 controls/);
 });
+
+test('render probe flags main content hidden in a sideways scroller on a phone, not code', async t => {
+  if (!requiresBrowser(t, true)) return;
+  const result = await shot({ target: fixture('clipped-grid'), out: temp(t) });
+  const clipped = result.findings.filter(f => f.id === 'ui.render.clippedScroller');
+  assert.equal(clipped.length, 1);
+  assert.equal(clipped[0].viewport.width, 390);
+  assert.equal(clipped[0].severity, 'strong');
+  assert.match(clipped[0].message, /^div\.scroll hides/);
+  assert.ok(!result.findings.some(f => f.id === 'ui.render.horizontalOverflow'));
+});

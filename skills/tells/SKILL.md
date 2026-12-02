@@ -95,7 +95,8 @@ usability for originality.
   domain; an empty app shows the shape its data will fill (the week's
   columns, the summary at zero), never a blank screen with one sentence; keyboard and touch (controls at least 24 px, primary ones about
   44 px on a phone); every call to action names its channel; readable
-  contrast; phone width; locale
+  contrast; phone width (grids and tables fit it, never cut off in a
+  sideways scroller); locale
   formats; nothing that only looks interactive.
 - **Look at it.** Render with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot` and
   judge the screenshots, not the code.

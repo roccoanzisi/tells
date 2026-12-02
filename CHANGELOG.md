@@ -590,3 +590,35 @@ floor that the judge disproved; revisit its wording.
 New fault the notes name: the habits week grid does not fit a phone and
 cuts days off (3 of 5 runs).
 
+### Content cut off in a sideways scroller (2026-12-02)
+
+The habits week grid cut days off on a phone in 2 of 5 runs, inside an
+`overflow-x: auto` wrapper: the page itself does not overflow, so
+`horizontalOverflow` missed it. Those two runs ranked 6.5 of 8 on the
+blind judge; the other three, 1.75.
+
+- `tells shot`: `ui.render.clippedScroller`, a container the user scrolls
+  sideways (`overflow-x: auto | scroll`) that hides 12% or more of its
+  content at phone width; strong at 20% or more. Exempt: code, navigation
+  strips (nav, breadcrumbs, tabs, a row of links or buttons), and dense
+  reference tables of nine or more columns stay weak (a league table may
+  slide; a week should fit). `overflow: hidden` is not counted (ellipsis,
+  sprites). Checked on 15 human sites (Wikipedia, MDN, GOV.UK, BBC, ESPN,
+  GitHub, NYT, Stack Overflow, caniuse, others): no strong finding, one
+  weak (BBC's 11-column league table). Across 360 rival and tells pages
+  from the head-to-head it fires on 5, which ranked 6.5 to 7.5 of 8 on
+  average.
+- Floor: a week grid or table fits the phone with fewer columns or
+  stacked rows, never cut off inside a sideways scroller.
+
+Habits rerun (five runs, US$0.13): cut-off grid 2 of 5 runs before, 0 of
+5 after. The blind judgment stopped at the Codex usage limit after 4 of
+20 rankings (after above before in 3 of 4); to be completed.
+
+Measured and reverted: rewording the `not-template` grader to accept a
+compact summary line and ask for an empty state that shows its shape.
+Rerun on finance it failed all 5 tells runs and all 5 no-plugin runs
+(Haiku reading 12-17k chars of HTML source, which the runner itself flags
+as noisy). A grader that reads source cannot judge what is on the first
+screen; the blind judge, which sees it, is the measure for that.
+
