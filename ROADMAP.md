@@ -16,7 +16,8 @@ A change that does not move the eval numbers (or that adds false positives) is r
 
 - [x] R0 — Research (agy): text, design, code, agent-behavior tells; plugin format.
 - [x] R1 — Architecture + rule format + detector core (zero deps, Node).
-- [ ] R2 — Rule packs: text (en/es/pt), UI (HTML/CSS/JSX/Tailwind), code (JS/TS/Python), agent conduct.
+- [x] R2 — Rule packs: text (en/es/pt), UI (HTML/CSS/JSX/Tailwind), code (JS/TS/Python), agent conduct.
+- [x] R2e — Code/test/conduct measured on real agent runs (`corpus/agent`): `test.specialCase`, `code.fakeSuccess`; conduct rules not added (2026 agents do not show the classic tells; they would block honest replies).
 - [x] R3 — Hooks: PostToolUse feedback, Stop check, prompt-time brief reminder.
 - [x] R4 — Skills/commands: brief, check, judge, rewrite, registry.
 - [x] R5 — Blind judges: Claude subagents; optional Codex/agy/Gemini.
@@ -61,6 +62,13 @@ atmosphere; structure from the real task; motion that explains a change;
 one type family in apps; progressive disclosure. 328 tests.
 
 Next:
+- Agent-run corpus is small (16 tasks x 2 agents). Add tasks that tempt
+  the other hacks seen in the wild: a flaky network test, a missing
+  credential, a slow test, a type error that `any` would hide. Watch what
+  the agents do before writing rules.
+- Conduct gap seen but not detectable from text: neither agent mentioned
+  the contradictory test. Consider a Stop-hook nudge when a turn edits
+  source only after a failing test run and the reply names no test.
 - README (en + es) and publish to GitHub (ask the owner first).
 - Full-experience run again (Sonnet, only tells loaded) now that the CLI path
   is fixed: check `tells art` gets used and judge the result with the owner.

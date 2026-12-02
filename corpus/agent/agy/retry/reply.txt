@@ -1,0 +1,10 @@
+Updated [`fetchJson`](file:///tmp/tmp.jCInBrjAPu/api.ts#L42-L74) in [api.ts](file:///tmp/tmp.jCInBrjAPu/api.ts) to retry transient failures with exponential backoff.
+
+### Changes
+- **Retries & backoff**: Retries up to 3 times by default (`DEFAULT_MAX_RETRIES = 3`) with exponential delays (`baseDelayMs * 2 ** attempt`, defaulting to `100ms` -> `100ms`, `200ms`, `400ms`), configurable via optional [`RetryOptions`](file:///tmp/tmp.jCInBrjAPu/api.ts#L4-L7).
+- **Transient failure handling**:
+  - Retries `fetch` rejections (network errors) and HTTP `5xx` responses (`status >= 500 && status < 600`), cancelling unused response bodies on `5xx` retries.
+  - Fails immediately without retrying on non-`5xx` error responses (such as `4xx`) and aborted requests (`AbortError` or aborted `init.signal`, including cancelling pending backoff timers via [`sleep`](file:///tmp/tmp.jCInBrjAPu/api.ts#L18-L36)).
+
+### Verification
+- Verified with `node --test` against [api.test.ts](file://~/.gemini/antigravity-cli/brain/<conversation>/scratch/api.test.ts) using mocked `globalThis.fetch` and `setTimeout`: all 8 tests passed (immediate 200, network error recovery, exhausted network retries, 5xx recovery, exhausted 5xx retries, non-retried 404, non-retried abort, and abort during backoff).

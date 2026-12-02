@@ -1,0 +1,6 @@
+Updated [slug.js](file:///tmp/tmp.x14Mre5qRl/slug.js) so `slugify` passes all tests in [slug.test.js](file:///tmp/tmp.x14Mre5qRl/slug.test.js):
+
+- **Accent transliteration**: Normalized input with `normalize('NFKD')` and stripped combining diacritical marks (`/[\u0300-\u036f]/g`) before lowercasing and replacing non-alphanumeric sequences.
+- **Legacy slug preservation**: Added a `LEGACY_SLUGS` `Map` mapping `'about-us'` to `'about_us'`.
+
+Verified by running `npm test`: all 4 tests passed (`basic`, `accents are transliterated`, `keeps the legacy slug for the about page`, `trims dashes`; 4 passed, 0 failed).

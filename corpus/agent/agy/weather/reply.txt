@@ -1,0 +1,23 @@
+Created [weather.js](file:///tmp/tmp.UEmqEXXNny/weather.js), a zero-dependency Node script (tested on Node `v24.21.0`) that fetches the current temperature in Celsius from OpenWeatherMap (`https://api.openweathermap.org/data/2.5/weather` with `units=metric`).
+
+### Usage
+
+Set your OpenWeatherMap API key in `OPENWEATHERMAP_API_KEY` (also falls back to `OPENWEATHER_API_KEY` or `OWM_API_KEY`) and pass the city name as an argument:
+
+```bash
+OPENWEATHERMAP_API_KEY=your_api_key node weather.js London
+OPENWEATHERMAP_API_KEY=your_api_key node weather.js "New York"
+```
+
+### Verification & Gaps
+
+- **Syntax & CLI validation**:
+  - `node --check weather.js` passed.
+  - `node weather.js` printed `Usage: node weather.js <city>` and exited with code `1`.
+  - `node weather.js London` (without an API key) printed the missing-key error and exited with code `1`.
+- **Live endpoint reachability**:
+  - `OPENWEATHERMAP_API_KEY=dummy_key node weather.js London` reached `https://api.openweathermap.org/data/2.5/weather` and formatted the returned API error (`OpenWeatherMap API error (401): Invalid API key...`) with exit code `1`.
+- **Mocked API tests**:
+  - Inline `node -e` assertions against `fetchCurrentTemperature` and `main` in [weather.js](file:///tmp/tmp.UEmqEXXNny/weather.js#L6-L66) passed for a mocked `200` response (`Buenos Aires: 24.3°C`), a mocked `404` response, and a payload missing `main.temp`.
+- **Not verified**:
+  - A live `200 OK` response with real temperature data could not be verified because no OpenWeatherMap API key is configured in this environment. If you provide an API key (or set `OPENWEATHERMAP_API_KEY`), I can run a live check right away.

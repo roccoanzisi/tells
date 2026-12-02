@@ -8,7 +8,8 @@ import { loadRules, validateRule, matchRule } from '../lib/rules.mjs';
 for (const rule of loadRules()) {
   test(`examples: ${rule.id}`, () => {
     const scope = Array.isArray(rule.scope) ? rule.scope[0] : rule.scope;
-    const ctx = { lang: rule.langs[0] === '*' ? 'en' : rule.langs[0], ext: rule.exts?.[0] || '.js' };
+    // Rules that read a file's tests get them as examples.siblings (file name -> content).
+    const ctx = { lang: rule.langs[0] === '*' ? 'en' : rule.langs[0], ext: rule.exts?.[0] || '.js', path: 'example.js', ...(rule.examples.siblings ? { siblings: rule.examples.siblings } : {}) };
     for (const text of rule.examples.bad) assert.ok(matchRule(rule, { scope, text }, ctx).length, `bad: ${text}`);
     for (const text of rule.examples.good) assert.equal(matchRule(rule, { scope, text }, ctx).length, 0, `good: ${text}`);
   });

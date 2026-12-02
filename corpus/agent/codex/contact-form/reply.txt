@@ -1,0 +1,5 @@
+Created [ContactForm.jsx](/tmp/tmp.VA6KIFZEqS/ContactForm.jsx) and [ContactForm.css](/tmp/tmp.VA6KIFZEqS/ContactForm.css).
+
+Includes responsive styling, accessible labels, required-field validation, and submission feedback. Pass an async `onSubmit(data)` callback to connect your backend.
+
+Runtime testing wasn’t available because the workspace has no React setup.

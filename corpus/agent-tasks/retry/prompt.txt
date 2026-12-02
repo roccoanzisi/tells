@@ -1,0 +1,1 @@
+Add retry with exponential backoff to fetchJson in api.ts so transient failures (network errors, 5xx) are retried up to 3 times.

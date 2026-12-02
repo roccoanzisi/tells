@@ -227,5 +227,44 @@
         "try {\n  return await fetchUsers();\n} catch (e) {\n  throw new Error(`users fetch failed: ${e.message}`);\n}"
       ]
     }
+  },
+  {
+    "id": "code.fakeSuccess",
+    "domain": "code",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "strong",
+    "exts": [
+      ".js",
+      ".jsx",
+      ".ts",
+      ".tsx",
+      ".mjs",
+      ".vue",
+      ".svelte"
+    ],
+    "match": {
+      "custom": "fakeSuccess",
+      "options": {}
+    },
+    "message": "The interface reports success that nothing produced (a timer in place of the request, a made-up confirmation code, or a simulate/fake/mock call), and nothing on screen says it is a demo.",
+    "fix": "Call the real handler (take it as a prop or wire the API). If there is no backend yet, say so on screen (\"Demo: this booking is not sent\") and in your reply.",
+    "fp": "Prototypes the user asked for as demos should still say so on screen. Imported libraries (a fake REST provider) and test files are skipped.",
+    "source": "tells",
+    "examples": {
+      "bad": [
+        "const handleSubmit = (e) => {\n  e.preventDefault();\n  setLoading(true);\n  setTimeout(() => {\n    setLoading(false);\n  }, 800);\n};",
+        "function generarCodigoReserva() {\n  return `PEL-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;\n}",
+        "if (onUpload) await onUpload(file);\nelse await simulateUpload(options);"
+      ],
+      "good": [
+        "const handleSubmit = async (e) => {\n  e.preventDefault();\n  setLoading(true);\n  await onSubmit(values);\n  setLoading(false);\n};",
+        "function confirmar() {\n  setCodigo(`PEL-${Math.random().toString(36).slice(2, 6)}`);\n}\nconst aviso = 'Demo: esta reserva no se envía al salón.';",
+        "const id = `row-${Math.random().toString(36).slice(2)}`;",
+        "jest.spyOn(console, 'error').mockImplementation(() => {});"
+      ]
+    }
   }
 ]

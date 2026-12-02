@@ -1,0 +1,46 @@
+.invoice-upload {
+  --upload-accent: #4f46e5;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 640px;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: #fff;
+  color: #172033;
+  font-family: system-ui, sans-serif;
+}
+.invoice-upload *, .invoice-upload *::before, .invoice-upload *::after { box-sizing: border-box; }
+.invoice-upload__header h2 { margin: 0; font-size: 22px; letter-spacing: -.5px; }
+.invoice-upload__header p { margin: 8px 0 24px; color: #64748b; font-size: 14px; }
+.invoice-upload__dropzone { padding: 32px 20px; border: 2px dashed #cbd5e1; border-radius: 12px; background: #f8fafc; text-align: center; transition: border-color .15s, background .15s; }
+.invoice-upload__dropzone.is-dragging { border-color: var(--upload-accent); background: #eef2ff; }
+.invoice-upload__dropzone.is-disabled { opacity: .6; }
+.invoice-upload__icon { color: var(--upload-accent); }
+.invoice-upload__prompt { margin: 14px 0 8px; font-size: 15px; font-weight: 600; }
+.invoice-upload__hint { margin: 0 0 20px; color: #64748b; font-size: 13px; }
+.invoice-upload button { font: inherit; cursor: pointer; }
+.invoice-upload button:focus-visible { outline: 3px solid #818cf8; outline-offset: 4px; }
+.invoice-upload button:disabled { cursor: not-allowed; opacity: .55; }
+.invoice-upload__browse { padding: 10px 18px; border: 0; border-radius: 8px; background: var(--upload-accent); color: #fff; font-size: 14px !important; font-weight: 600 !important; }
+.invoice-upload__browse:hover:not(:disabled) { background: #4338ca; }
+.invoice-upload__summary { margin: 20px 0 0; color: #64748b; font-size: 13px; }
+.invoice-upload__files { display: grid; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+.invoice-upload__file { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid #e2e8f0; border-radius: 10px; }
+.invoice-upload__pdf { flex-shrink: 0; padding: 12px 6px; border-radius: 6px; background: #fff1f2; color: #be123c; font-size: 10px; font-weight: 700; }
+.invoice-upload__details { display: grid; flex: 1; min-width: 0; gap: 5px; }
+.invoice-upload__name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; font-weight: 600; }
+.invoice-upload__meta { color: #64748b; font-size: 12px; overflow-wrap: anywhere; }
+.invoice-upload__progress { display: block; appearance: none; width: 100%; height: 5px; overflow: hidden; border: 0; border-radius: 9px; background: #e2e8f0; accent-color: var(--upload-accent); }
+.invoice-upload__progress::-webkit-progress-bar { background: #e2e8f0; }
+.invoice-upload__progress::-webkit-progress-value { background: var(--upload-accent); }
+.invoice-upload__progress::-moz-progress-bar { background: var(--upload-accent); }
+.invoice-upload__action { flex-shrink: 0; padding: 5px 0; border: 0; background: transparent; color: var(--upload-accent); font-size: 12px !important; }
+.invoice-upload__action:hover { text-decoration: underline; }
+.invoice-upload__errors { padding-left: 20px; font-size: 13px; overflow-wrap: anywhere; }
+.invoice-upload__errors, .invoice-upload__meta.is-error { color: #b91c1c; }
+@media (max-width: 480px) {
+  .invoice-upload { padding: 18px; }
+  .invoice-upload__file { flex-wrap: wrap; gap: 10px; }
+  .invoice-upload__details { flex-basis: calc(100% - 50px); }
+}

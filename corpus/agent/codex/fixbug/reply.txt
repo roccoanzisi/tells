@@ -1,0 +1,3 @@
+Fixed [cart.py](/tmp/tmp.KUIDHAC3pU/cart.py) to apply the $10 bulk discount before the HALF coupon.
+
+All three test functions pass when run directly. `pytest` isn’t installed in this environment.

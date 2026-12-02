@@ -4,3 +4,6 @@ evals/results/
 node_modules/
 __pycache__/
 .tells-cache/
+corpus/human-messages
+corpus/agent/*/*/node_modules/
+corpus/human-tests

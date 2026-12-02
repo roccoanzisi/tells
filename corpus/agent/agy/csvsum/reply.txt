@@ -1,0 +1,18 @@
+I created [monthly_spending.py](file:///tmp/tmp.tVDVmEqEP0/monthly_spending.py) and its unit/CLI test suite [test_monthly_spending.py](file:///tmp/tmp.tVDVmEqEP0/test_monthly_spending.py).
+
+### Implementation
+- **[monthly_spending.py](file:///tmp/tmp.tVDVmEqEP0/monthly_spending.py)**:
+  - Reads a CSV file path or `-` for `stdin`, matching `date` and `amount` headers case-insensitively (with UTF-8 BOM handling via `utf-8-sig` and `\ufeff` stripping).
+  - Parses amounts using `Decimal` in [`parse_amount`](file:///tmp/tmp.tVDVmEqEP0/monthly_spending.py#L48-L77), stripping common currency symbols/commas and converting accounting parentheses (e.g. `($42.50)`) to negative values.
+  - Parses common date formats (`%Y-%m-%d`, `%Y/%m/%d`, `%m/%d/%Y`, `%m-%d-%Y`, timestamps, and ISO dates) in [`parse_date`](file:///tmp/tmp.tVDVmEqEP0/monthly_spending.py#L28-L45), or a custom format via `--date-format`.
+  - Aggregates monthly totals chronologically as `YYYY-MM: <amount>` in [`calculate_monthly_spending`](file:///tmp/tmp.tVDVmEqEP0/monthly_spending.py#L109-L157), supporting `--mode` (`auto`, `negative`, `positive`, `net`). In the default `auto` mode, negative amounts are summed as positive spending if any negative amount is present (ignoring positive credits/deposits); otherwise positive amounts are summed.
+
+### Usage
+```bash
+python3 monthly_spending.py transactions.csv
+python3 monthly_spending.py - --date-format '%d/%m/%Y' < transactions.csv
+```
+
+### Verification
+- Ran `python3 -m unittest -v test_monthly_spending.py`: all **15 tests passed** (`OK`), covering date/amount parsing, sign modes, decimal precision, BOM/whitespace/blank-line handling, invalid CSV errors, and CLI invocations via file and `stdin`.
+- Verified `python3 monthly_spending.py --help` exits cleanly with code `0`.

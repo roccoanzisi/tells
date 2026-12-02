@@ -1,0 +1,1 @@
+Build a ContactForm.jsx React component for a small architecture studio website: name, email, project type and message.

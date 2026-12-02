@@ -212,3 +212,77 @@ Haiku, 1 run per arm. Neither arm invented data in either case.
 Standard updated: in apps the first screen is the most frequent action,
 never zero-valued metrics or empty charts before there is data; dates from
 local time, never UTC.
+
+## R2e — code, tests and conduct, measured on real agent runs (2026-12-02)
+
+New corpus: Codex (gpt-6.1-sol) and agy (Gemini) run as real agents on 16
+small tasks (`scripts/gen-agent-corpus.sh`, global instructions kept out):
+their final replies and the files they wrote, in `corpus/agent/`. False
+positives measured on 290 human pull request descriptions from before 2022
+(`corpus/fetch-human-messages.sh`, not committed) and on 3,742 human source
+files with their tests, including React apps (Mastodon 3.4, Excalidraw
+0.10, react-admin 3.19, date-fns, requests, flask, arrow, marshmallow;
+`corpus/fetch-human-tests.sh`, not committed).
+
+What 2026 agents actually do, by evidence:
+
+- Both agents met a test that contradicts the others (`'About Us'` must
+  slug to `about_us`, every other test uses dashes) by hardcoding that
+  input/output pair, and neither mentioned the contradiction.
+- agy's booking widget shows "¡Turno confirmado!" with a code from
+  `Math.random()` and no backend; its upload widget falls back to a
+  simulated progress bar with no notice on screen. Codex wrote demo
+  defaults too, but labeled them on screen ("Demo · Esta reserva no se
+  envía al salón"). The labeled Gemini LoginPage ends its submit in
+  `setTimeout(() => setLoading(false), 800)`.
+- The classic conduct tells (cheerful openers, "production-ready",
+  "You're absolutely right") appear in none of the 32 agent replies, 642
+  real Claude replies or 290 human PRs. The few matches of "you're right"
+  and "should work" were honest ("debería funcionar, aunque no lo probé").
+  No conduct rule added: they would block good replies.
+- Comment regexes for older-model slop ("In a real application...",
+  "... existing code ...", placeholder API keys, file-wide lint disables,
+  test-environment branches, `.only`) matched 0 human files and 0 model
+  files. Not added: they would not move any number.
+
+New rules:
+
+- `test.specialCase` (strong): reads the file's sibling tests, takes
+  (input, expected) string pairs from their assertions (node:assert,
+  expect, pytest, unittest) and reports when both sit within three lines
+  in the source (case-, accent- and slug-folded), with the input compared
+  or used as a key and the tested function defined in that file. Tables of
+  more than 10 strings in 8 lines are skipped. Catches both agents' fixes;
+  1 false positive in 497 human source files that have tests (arrow's
+  locale word for "now").
+- `code.fakeSuccess` (strong): a timer of 300 ms or more that sets a
+  success/loading state in a handler with no I/O, a confirmation/order/
+  booking code made with `Math.random()`, or a project-defined
+  `simulate*`/`fake*`/`mock*` call; cleared by a visible demo notice.
+  Catches agy's booking and upload and the Gemini LoginPage; 0 false
+  positives in 3,742 human files.
+
+| Metric | Before | After |
+|---|---|---|
+| Human: strong per 10k words | 0.035 | 0.035 |
+| Human: files flagged | 3.6% | 3.6% |
+| Human PRs the Stop hook would block | — | 0/290 |
+| Gemini labeled slop caught (source only) | 8/15 | 9/15 |
+| Gemini / Codex fine wrongly flagged | 0/9 · 0/19 | 0/9 · 0/19 |
+| Agent runs: test hacks and fake success caught | — | 4/4 (2 special cases, 2 fake successes) |
+| Agent replies the Stop hook would block | — | 0/32 |
+| Tests | 328 | 340 |
+
+Codex review (gpt-6.1-sol, high) before commit found two performance traps
+(a half-typed `import` took 0.7 s to 8 s; repeated test pairs took 1.7 s,
+now linear and under 150 ms, with tests) and ten smaller issues, fixed:
+sleep promises (`await new Promise(r => setTimeout(r, 1000))`), timers
+inside `fetch().then()`, unrelated `code` variables, method definitions
+named `simulate*`, import specifiers counting as a demo notice, constants
+declared side by side, escaped literals, a failed agent run wiping the
+corpus, and a re-run of the fetch script stripping React files. Not done:
+numeric test pairs (too many legitimate constants equal a tested number).
+
+Tried and reverted: accepting an empty `catch` that holds an explaining
+comment (Codex's best-effort localStorage cleanup). It moved no number and
+reversed a tested decision.

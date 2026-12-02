@@ -1,0 +1,8 @@
+Added `debounce(fn, ms)` to [utils.js](file:///tmp/tmp.iUgYOuZzHx/utils.js#L9-L30) and tests in [utils.test.js](file:///tmp/tmp.iUgYOuZzHx/utils.test.js).
+
+### Changes
+- **[utils.js](file:///tmp/tmp.iUgYOuZzHx/utils.js#L9-L30)**: Implemented `debounce(fn, ms = 0)`, which validates that `fn` is a function, delays invocation until `ms` milliseconds after the last call, preserves `this` context and latest arguments, and exposes `debounced.cancel()` to clear any pending timer.
+- **[utils.test.js](file:///tmp/tmp.iUgYOuZzHx/utils.test.js)**: Added 6 `node:test` cases using `t.mock.timers` covering non-function input validation, delay timing, timer reset with latest arguments on rapid calls, `this` binding preservation, multiple bursts, and `.cancel()`.
+
+### Verification
+- Ran `npm test` (`node --test`): 6/6 tests passed across 1 suite.

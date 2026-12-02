@@ -39,6 +39,8 @@ async function withRender(result) {
   return result;
 }
 
+const isMessage = file => /(?:^|[\\/])reply\.txt$|\.message\.txt$/.test(file);
+
 function run(dir) {
   const real = fs.realpathSync(dir);
   const files = walkFiles([real], { root: real, ignore: false }).filter(f => !/(MANIFEST\.json|LABELS\.json|SOURCES\.md)$/.test(f));
@@ -46,8 +48,16 @@ function run(dir) {
   for (const file of files) {
     let content;
     try { content = fs.readFileSync(file, 'utf8'); } catch { continue; }
-    const result = scan({ path: file, content, config: loadConfig(file) });
+    // Agent replies and human PR descriptions are read as messages, like the Stop hook reads a reply.
+    const message = isMessage(file);
+    const config = loadConfig(file);
+    const result = scan({ path: file, content, config, ...(message ? { scope: 'message' } : {}) });
     if (!result.words) continue;
+    if (message) {
+      result.message = true;
+      const conduct = scan({ path: file, content, scope: 'message', config: { ...config, domains: ['conduct'] } });
+      result.stopBlock = conduct.findings.filter(f => f.severity === 'strong').map(f => f.id);
+    }
     out.push(result);
   }
   return out;
@@ -60,6 +70,8 @@ function topRules(results, pick) {
 }
 
 const human = fs.existsSync(humanDir) ? run(humanDir) : [];
+const messagesDir = opt('--messages', [path.join(root, 'corpus/human-messages')])[0];
+const humanMessages = fs.existsSync(messagesDir) ? run(messagesDir) : [];
 const humanWords = human.reduce((n, r) => n + r.words, 0);
 const humanStrong = human.reduce((n, r) => n + r.findings.filter(f => f.severity === 'strong').length, 0);
 const humanClusters = human.reduce((n, r) => n + r.clusters.length, 0);
@@ -72,6 +84,9 @@ const report = {
     strongPer10k: +(humanStrong / humanWords * 1e4 || 0).toFixed(3),
     clustersPer10k: +(humanClusters / humanWords * 1e4 || 0).toFixed(3),
     filesFlaggedPct: +(humanFlagged / human.length * 100 || 0).toFixed(1),
+    messages: humanMessages.length,
+    messagesBlockedPct: +(humanMessages.filter(r => r.stopBlock?.length).length / humanMessages.length * 100 || 0).toFixed(1),
+    topBlock: topRules(humanMessages, r => r.stopBlock || []),
     topStrong: topRules(human, r => r.findings.filter(f => f.severity === 'strong').map(f => f.id)),
     topClusters: topRules(human, r => r.clusters.flatMap(c => c.ids)),
   },
@@ -86,6 +101,9 @@ for (const dir of slopDirs) {
     flagged: flagged.length,
     recallPct: +(flagged.length / results.length * 100 || 0).toFixed(1),
     meanScore: +(results.reduce((n, r) => n + r.score, 0) / results.length || 0).toFixed(1),
+    messages: results.filter(r => r.message).length,
+    messagesBlocked: results.filter(r => r.stopBlock?.length).length,
+    topBlock: topRules(results, r => r.stopBlock || []),
     missed: results.filter(r => !flagged.includes(r)).map(r => path.relative(dir, r.file)),
     topRules: topRules(results, r => [...r.findings.filter(f => f.severity === 'strong').map(f => f.id), ...r.clusters.flatMap(c => c.ids)]),
   };
@@ -116,10 +134,12 @@ if (args.includes('--json')) {
   const h = report.human;
   console.log(`HUMAN  ${h.files} files, ${h.words} words: ${h.strongPer10k} strong/10k, ${h.clustersPer10k} clusters/10k, ${h.filesFlaggedPct}% files flagged`);
   console.log(`       top strong: ${h.topStrong.map(([id, n]) => `${id}(${n})`).join(' ') || '-'}`);
+  if (h.messages) console.log(`       messages: ${h.messages}, Stop hook would block ${h.messagesBlockedPct}%: ${h.topBlock.map(([id, n]) => `${id}(${n})`).join(' ') || '-'}`);
   console.log(`       top clusters: ${h.topClusters.map(([id, n]) => `${id}(${n})`).join(' ') || '-'}`);
   for (const [name, s] of Object.entries(report.slop)) {
     console.log(`SLOP ${name}: ${s.flagged}/${s.files} flagged (${s.recallPct}%), mean score ${s.meanScore}`);
     console.log(`       missed: ${s.missed.join(', ') || '-'}`);
+    if (s.messages) console.log(`       replies: ${s.messages}, Stop hook would block ${s.messagesBlocked}: ${s.topBlock.map(([id, n]) => `${id}(${n})`).join(' ') || '-'}`);
     if (s.labeled) {
       const l = s.labeled;
       console.log(`       labeled slop: ${l.slop.flagged}/${l.slop.files} caught (${l.slop.pct}%) · mixed: ${l.mixed.flagged}/${l.mixed.files} (${l.mixed.pct}%) · fine wrongly flagged: ${l.fine.flagged}/${l.fine.files} (${l.fine.pct}%)`);

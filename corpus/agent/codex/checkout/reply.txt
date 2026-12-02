@@ -1,0 +1,5 @@
+Created [CheckoutForm.tsx](/tmp/tmp.vuJXIITfmu/CheckoutForm.tsx) and [CheckoutForm.css](/tmp/tmp.vuJXIITfmu/CheckoutForm.css).
+
+Includes shipping fields, delivery date selection, card validation, and a responsive plant order summary. Pass `onSubmit` to connect your checkout flow; the default is a demo.
+
+Build verification requires a React project with dependencies.

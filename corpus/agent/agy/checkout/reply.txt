@@ -1,0 +1,10 @@
+Created [CheckoutForm.tsx](file:///tmp/tmp.hIOXZWnLIK/CheckoutForm.tsx) for an online plant shop checkout flow.
+
+### Included Sections & Features
+- **Shipping Address (`ShippingAddress`)**: Full name, email, phone, country, street address, optional apartment/unit, city, state/region, postal code, and optional plant care & drop-off instructions (e.g., shaded porch or gate code).
+- **Delivery Date & Window (`DeliverySchedule`)**: Local-date-safe date picker constrained by `minDeliveryDaysFromNow` (default `1`) and `maxDeliveryDaysFromNow` (default `21`), quick-pick chips for the next 3 available dates, optional `excludeSundays` (default `true`) and `disabledDates` support, plus morning/afternoon/evening delivery window selection.
+- **Card Payment (`CardPayment`)**: Cardholder name, auto-formatted card number with card brand detection (`visa`, `mastercard`, `amex`, `discover`) and Luhn validation, `MM/YY` expiration formatting and future-date validation, 3- or 4-digit CVC/CID validation, and an optional separate billing postal code.
+- **Validation & Submission**: Per-field blur validation, submit-time validation that focuses the first invalid field, accessible `aria-invalid` / `aria-describedby` / `role="alert"` attributes, async `onSubmit` handling with loading/error/success states, and optional `orderTotal` & `currency` display on the submit button.
+
+### Note
+- No `package.json`, `tsconfig.json`, or `tsc` binary is present in the workspace, so type-checking and runtime tests were not run.

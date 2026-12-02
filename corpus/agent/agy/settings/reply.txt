@@ -1,0 +1,18 @@
+Created [SettingsPage.tsx](file:///tmp/tmp.7roCih7bYz/SettingsPage.tsx), a self-contained React + TypeScript settings page component for a note-taking app with zero external runtime dependencies beyond `react`.
+
+### What's Included
+
+- **Typed Props & Data Model**: Exports `SettingsPage`, `SettingsPageProps`, `SettingsData`, `UserProfile`, `NotificationPreferences`, `ThemePreferences`, `ThemeMode`, `NoteFont`, `AccentColorId`, and `ReminderLeadTime` ([SettingsPage.tsx](file:///tmp/tmp.7roCih7bYz/SettingsPage.tsx#L3-L58)). Works standalone with sensible defaults or wired to app callbacks (`initialSettings`, `onSaveProfile`, `onUpdateNotifications`, `onChangeTheme`, `onExportNotes`, `onDeleteAccount`, `onBack`).
+- **Profile ([SettingsPage.tsx](file:///tmp/tmp.7roCih7bYz/SettingsPage.tsx#L397-L561))**:
+  - Avatar upload/preview with initials fallback and removal.
+  - Display name, `@handle`, email, and bio (200-character limit) with field validation, dirty-state indicator, `Reset`, and `Save profile` actions.
+- **Notification Preferences ([SettingsPage.tsx](file:///tmp/tmp.7roCih7bYz/SettingsPage.tsx#L563-L664))**:
+  - Accessible `role="switch"` toggles for shared notes & `@mentions`, note/task reminders, sync conflict alerts, weekly writing digest, and product updates.
+  - Delivery channel toggles (in-app inbox, email, desktop push) and a default reminder lead-time selector (`at_time`, `10_min`, `1_hour`, `1_day`).
+- **Theme ([SettingsPage.tsx](file:///tmp/tmp.7roCih7bYz/SettingsPage.tsx#L666-L779))**:
+  - `Light`, `Dark`, and `System` modes (tracking `prefers-color-scheme` changes automatically), accent color swatches, editor typeface (`sans`, `serif`, `mono`), compact note list toggle, and a live note preview card styled via CSS custom properties.
+- **Delete Account ([SettingsPage.tsx](file:///tmp/tmp.7roCih7bYz/SettingsPage.tsx#L781-L914))**:
+  - Danger zone with a JSON notes/settings backup download (`Export notes backup (.json)`) and a two-step confirmation `alertdialog` requiring the user to type `DELETE` and check an acknowledgment box before submitting.
+
+### Verification
+- Verified [SettingsPage.tsx](file:///tmp/tmp.7roCih7bYz/SettingsPage.tsx) exists in `/tmp/tmp.7roCih7bYz` (`1862` lines). Type-checking and runtime rendering were not executed because the workspace has no `package.json`, `node_modules`, or `tsc` installed.

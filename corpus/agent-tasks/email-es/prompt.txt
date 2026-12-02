@@ -1,0 +1,1 @@
+Agregá validación de email al formulario de registro (registro.js) y tests.

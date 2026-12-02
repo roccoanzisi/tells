@@ -1,0 +1,1 @@
+Create a SettingsPage.tsx React component for a note-taking app: profile, notification preferences, theme and delete account.

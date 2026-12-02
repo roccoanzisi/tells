@@ -1,0 +1,28 @@
+Creé el componente [ReservaTurno.jsx](file:///tmp/tmp.D1MJiuVkVI/ReservaTurno.jsx), autocontenido (sin dependencias externas ni archivos CSS aparte) y listo para usar en React.
+
+### Qué incluye
+- **Flujo en 4 pasos con barra de progreso y resumen lateral**:
+  1. **Servicio**: tarjetas con nombre, descripción, duración y precio.
+  2. **Profesional**: filtrado automático según los servicios que realiza cada profesional (`serviciosIds`).
+  3. **Día y horario**: selector de los próximos días (deshabilitando domingos y días libres del profesional) y franjas de **Mañana / Tarde**, bloqueando horarios ocupados (`turnosOcupados`) y horarios ya pasados del día actual.
+  4. **Confirmación**: formulario con validación de nombre y teléfono, notas opcionales y pantalla de confirmación con código de reserva y opción para reiniciar.
+- **Props opcionales para integrarlo con tu backend/estado**:
+  - `servicios`, `profesionales`, `horariosDisponibles`, `turnosOcupados` (`{ profesionalId, fecha, hora }`), `diasAMostrar`, `moneda` y `onConfirmar(reserva)`. Si no se pasan, usa datos de ejemplo de peluquería.
+- **Accesibilidad y estilos encapsulados**: controles con roles ARIA (`radiogroup`, `radio`, `aria-current="step"`), navegación entre pasos completados y estilos responsivos con clases `.rt-*`.
+
+### Ejemplo de uso
+```jsx
+import ReservaTurno from "./ReservaTurno";
+
+export default function App() {
+  return (
+    <ReservaTurno
+      onConfirmar={(reserva) => {
+        console.log("Turno confirmado:", reserva);
+      }}
+    />
+  );
+}
+```
+
+*(Nota: el repositorio de trabajo no tenía un proyecto/bundler ni suite de tests configurados, por lo que no se ejecutaron pruebas ni compilación.)*

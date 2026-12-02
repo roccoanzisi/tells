@@ -1,0 +1,5 @@
+Created [SettingsPage.tsx](/tmp/tmp.PpZ8OjimaJ/SettingsPage.tsx) and [SettingsPage.css](/tmp/tmp.PpZ8OjimaJ/SettingsPage.css).
+
+Includes responsive styling, editable profile, notification toggles, theme previews, local persistence, and account deletion confirmation. Connect `onSave` and `onDeleteAccount` to your backend.
+
+Type checking couldn’t run because TypeScript isn’t installed.

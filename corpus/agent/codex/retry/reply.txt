@@ -1,0 +1,3 @@
+Updated [api.ts](/tmp/tmp.susQYHvbvL/api.ts) to retry network errors and 5xx responses up to 3 times after the initial attempt, with delays of 1, 2, and 4 seconds.
+
+Verified recovery, retry limits, backoff timing, and no retries for 404s, invalid JSON, or cancellation.

@@ -1,0 +1,5 @@
+Creé [ReservaTurno.jsx](/tmp/tmp.OhLJ3lWdyn/ReservaTurno.jsx) y sus [estilos adaptables a celular](/tmp/tmp.OhLJ3lWdyn/ReservaTurno.css).
+
+Incluye selección de servicio, profesional, día y horario, resumen con precio y confirmación. Impide reservar horarios pasados.
+
+La disponibilidad y confirmación son de demostración; falta conectarlas a un backend. No pude ejecutarlo porque el directorio no tiene un proyecto React instalado.

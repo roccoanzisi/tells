@@ -1,0 +1,11 @@
+Se agregó la validación de email en [registro.js](file:///tmp/tmp.SPYRpYhpDG/registro.js) y su suite de pruebas en [registro.test.js](file:///tmp/tmp.SPYRpYhpDG/registro.test.js).
+
+### Cambios realizados
+- **[registro.js](file:///tmp/tmp.SPYRpYhpDG/registro.js)**:
+  - Se añadió [`esEmailValido`](file:///tmp/tmp.SPYRpYhpDG/registro.js#L9-L21), que verifica que el email sea un string no vacío (tras `trim()`), tenga longitud máxima de 254 caracteres, cumpla con el formato `local@dominio.tld` (sin puntos iniciales, finales o consecutivos en la parte local, longitud local ≤ 64 y TLD de al menos 2 caracteres no puramente numérico).
+  - Se actualizó [`validarRegistro`](file:///tmp/tmp.SPYRpYhpDG/registro.js#L28-L45) para validar `email` (retornando `'El email es obligatorio'` si falta o está vacío, o `'El email no tiene un formato válido'` si no pasa `esEmailValido`) y manejar `datos` nulos/indefinidos de forma segura.
+- **[registro.test.js](file:///tmp/tmp.SPYRpYhpDG/registro.test.js)**:
+  - Se agregaron pruebas con `node:test` y `node:assert/strict` para `esEmailValido` (casos válidos e inválidos) y `validarRegistro` (datos válidos, email faltante/vacío, formato inválido, validación conjunta y `datos` nulos).
+
+### Verificación
+- Se ejecutó `npm test` (`node --test`): 2 suites, 7 tests pasaron (`pass 7`, `fail 0`).

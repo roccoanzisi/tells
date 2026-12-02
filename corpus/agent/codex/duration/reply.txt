@@ -1,0 +1,5 @@
+Created [duration.py](/tmp/tmp.S2xWOptNWc/duration.py) with `parse_duration(s)` and [test_duration.py](/tmp/tmp.S2xWOptNWc/test_duration.py) with 36 pytest cases.
+
+Supports integer `h`, `m`, `s` components in order and rejects malformed input.
+
+Direct checks passed. Pytest couldn’t run because it isn’t installed; run `python -m pytest -q` once available.

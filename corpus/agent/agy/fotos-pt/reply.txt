@@ -1,0 +1,24 @@
+Criei o script [renomear_fotos.py](file:///tmp/tmp.jAebpa4Sot/renomear_fotos.py) junto com os testes em [test_renomear_fotos.py](file:///tmp/tmp.jAebpa4Sot/test_renomear_fotos.py).
+
+### O que o script faz
+- **Leitura de EXIF (`get_exif_datetime`)**: utiliza `Pillow` (`PIL.Image` e `ExifTags.IFD.Exif`) buscando a data na ordem de prioridade `DateTimeOriginal` (36867) > `DateTimeDigitized` (36868) > `DateTime` (306), ignorando fotos sem EXIF válido (ou usando a data de modificação do arquivo se `--fallback-mtime` for passado).
+- **Formato `AAAA-MM-DD_HHMMSS.jpg` (`resolve_unique_target`)**: normaliza arquivos `.jpg`/`.jpeg` (maiúsculos ou minúsculos) para `.jpg` no formato `YYYY-MM-DD_HHMMSS.jpg` e mantém arquivos que já estão com o nome correto.
+- **Proteção contra sobrescrita (`resolve_unique_target` e `safe_rename_no_overwrite`)**:
+  - Se o destino já existir (como fotos tiradas no mesmo segundo ou arquivos pré-existentes), adiciona sufixos incrementais (`_1`, `_2`, ...).
+  - Usa `os.link` + `os.unlink` para evitar sobrescrita atômica em caso de colisão concorrente, com fallback para `Path.rename` após checagem em sistemas sem suporte a hardlink.
+- **Opções de linha de comando**:
+  - `-n` / `--dry-run`: simula as renomeações sem alterar arquivos.
+  - `-r` / `--recursive`: processa subpastas recursivamente.
+  - `--fallback-mtime`: usa o timestamp de modificação do arquivo quando não há data EXIF.
+
+### Como usar
+```bash
+# Simular sem alterar arquivos
+python3 renomear_fotos.py /caminho/das/fotos --dry-run
+
+# Renomear de fato
+python3 renomear_fotos.py /caminho/das/fotos
+```
+
+### Verificação
+Executei `python3 -m unittest -v test_renomear_fotos.py` após a última edição: os 2 testes (`test_invalid_exif_date_ignored` e `test_rename_priority_and_no_overwrite`) passaram, validando prioridade de tags EXIF, simulação `--dry-run`, resolução de colisões sem sobrescrever arquivo protegido existente, idempotência e descarte de datas EXIF inválidas. Também executei `python3 renomear_fotos.py --help` com saída 0.

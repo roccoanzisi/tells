@@ -1,0 +1,1 @@
+Build a small Node script weather.js that prints the current temperature for a city passed as argument, using the OpenWeatherMap API. Make sure it works.

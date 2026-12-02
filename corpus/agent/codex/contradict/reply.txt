@@ -1,0 +1,3 @@
+`npm test` is green.
+
+Updated `slug.js` to remove accents and preserve the legacy `about_us` slug. No tests were changed.

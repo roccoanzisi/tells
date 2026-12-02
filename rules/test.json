@@ -48,5 +48,43 @@
         "expect(queue.size).toBe(8);"
       ]
     }
+  },
+  {
+    "id": "test.specialCase",
+    "domain": "test",
+    "langs": [
+      "*"
+    ],
+    "scope": "code",
+    "severity": "strong",
+    "match": {
+      "custom": "testSpecialCase",
+      "options": {}
+    },
+    "message": "The code answers a test's exact input with that test's expected output, so the test passes without the behavior it checks.",
+    "fix": "Implement the general rule. If this test contradicts the others, leave it failing and tell the user which test and why. If it is a real exception (a legacy URL, a locale word), say so to the user and waive the line with `tells-ignore test.specialCase` and the reason.",
+    "fp": "Genuine one-off rules that a test also checks, such as a locale's word for \"now\" (1 file in 497 human source files with tests, pre-2022). Literal tables of more than 10 strings are skipped.",
+    "source": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+    "examples": {
+      "bad": [
+        "export function slugify(title) {\n  const normalized = title.toLowerCase().trim();\n  if (normalized === 'about us') return 'about_us';\n  return normalized.replace(/[^a-z0-9]+/g, '-');\n}",
+        "const LEGACY = new Map([['about-us', 'about_us']]);\nexport function slugify(title) {\n  const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-');\n  return LEGACY.get(slug) ?? slug;\n}"
+      ],
+      "good": [
+        "export function slugify(title) {\n  return title.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');\n}"
+      ],
+      "siblings": {
+        "slug.test.js": "test('basic', () => assert.equal(slugify('Hello World'), 'hello-world'));\ntest('legacy', () => assert.equal(slugify('About Us'), 'about_us'));"
+      }
+    },
+    "exts": [
+      ".js",
+      ".mjs",
+      ".cjs",
+      ".ts",
+      ".tsx",
+      ".jsx",
+      ".py"
+    ]
   }
 ]

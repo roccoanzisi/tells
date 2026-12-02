@@ -1,0 +1,9 @@
+Fixed the discount order in [cart.py](file:///tmp/tmp.frwXM4HNlk/cart.py#L1-L7):
+
+- Moved the `subtotal > 100` bulk discount check (`subtotal -= 10`) before the `coupon == "HALF"` check (`subtotal = subtotal / 2`) so the $10 bulk discount is applied prior to halving the total, matching `test_bulk_discount_applies_before_coupon` in [test_cart.py](file:///tmp/tmp.frwXM4HNlk/test_cart.py#L6-L8).
+
+Verification (`pytest` is not installed in this environment, so I ran all three `test_*` functions directly with `python3`):
+- `test_bulk_discount_applies_before_coupon`: PASS
+- `test_no_bulk_discount_at_exactly_100`: PASS
+- `test_plain`: PASS
+- All 3 tests passed.

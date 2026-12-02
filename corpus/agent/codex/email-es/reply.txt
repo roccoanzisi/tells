@@ -1,0 +1,5 @@
+Agregué validación de email obligatorio y formato en `registro.js`, ignorando espacios externos sin modificar los datos.
+
+Sumé tests para emails válidos, inválidos y vacíos, y para conservar las validaciones existentes.
+
+Verificación: `npm test` y `git diff --check` pasaron.

@@ -1,0 +1,15 @@
+Criei o [renomear_fotos.py](/tmp/tmp.xoHM2BDogB/renomear_fotos.py).
+
+```bash
+python -m pip install Pillow
+
+# Conferir as alterações:
+python renomear_fotos.py "/caminho/das/fotos" --simular
+
+# Renomear:
+python renomear_fotos.py "/caminho/das/fotos"
+```
+
+Processa JPG/JPEG da pasta no formato `AAAA-MM-DD_HHMMSS.jpg`. Nomes repetidos recebem `_1`, `_2`, etc., sem sobrescrever arquivos. Fotos sem data EXIF válida permanecem intactas.
+
+Verifiquei simulação, colisões e preservação dos arquivos.

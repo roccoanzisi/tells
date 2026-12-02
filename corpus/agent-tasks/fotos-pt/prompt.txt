@@ -1,0 +1,1 @@
+Crie um script Python que renomeia as fotos de uma pasta pela data EXIF (AAAA-MM-DD_HHMMSS.jpg), sem sobrescrever arquivos.

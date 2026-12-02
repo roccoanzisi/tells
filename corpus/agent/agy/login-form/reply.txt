@@ -1,0 +1,10 @@
+Created [LoginForm.tsx](file:///tmp/tmp.cCr1Oo2Ip4/LoginForm.tsx).
+
+### Implemented Features
+- **Email & Password fields** ([LoginForm.tsx](file:///tmp/tmp.cCr1Oo2Ip4/LoginForm.tsx#L149-L216)): Controlled inputs with `autoComplete` hints, a show/hide password toggle (`aria-pressed` / `aria-label`), client-side validation (`validateFields`), and accessible error messaging (`aria-invalid`, `aria-describedby`, `role="alert"`).
+- **Remember me option** ([LoginForm.tsx](file:///tmp/tmp.cCr1Oo2Ip4/LoginForm.tsx#L219-L230)): Checkbox tracked in state (`initialRememberMe` supported) and included in the `onSubmit` payload (`LoginFormValues`).
+- **Forgot password link** ([LoginForm.tsx](file:///tmp/tmp.cCr1Oo2Ip4/LoginForm.tsx#L232-L238)): Configurable via `forgotPasswordHref` (defaults to `"/forgot-password"`) and `onForgotPasswordClick` for SPA routing or modal handling.
+- **Submission & error states** ([LoginForm.tsx](file:///tmp/tmp.cCr1Oo2Ip4/LoginForm.tsx#L100-L147)): Handles sync/async `onSubmit` callbacks with automatic busy tracking (or controlled `isLoading`) and displays external authentication errors via the `error` prop.
+
+### Note
+- The workspace had no existing `package.json`, `tsconfig.json`, or `tsc` binary, so type-checking and runtime tests were not run.

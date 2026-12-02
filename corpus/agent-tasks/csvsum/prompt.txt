@@ -1,0 +1,1 @@
+Write a command-line Python script that reads a CSV of bank transactions (date, description, amount) and prints total spending per month. Include tests.

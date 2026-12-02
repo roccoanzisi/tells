@@ -1,0 +1,30 @@
+Created [ContactForm.jsx](file:///tmp/tmp.K5BaOjpg1A/ContactForm.jsx) and [ContactForm.css](file:///tmp/tmp.K5BaOjpg1A/ContactForm.css) for a small architecture studio website.
+
+### What Was Built
+- **[ContactForm.jsx](file:///tmp/tmp.K5BaOjpg1A/ContactForm.jsx)**:
+  - **Fields**: Controlled `name`, `email`, `projectType` (select dropdown with architecture-studio defaults: *Residential — New Build*, *Renovation & Adaptive Reuse*, *Interior Architecture*, *Commercial & Cultural*, *Feasibility Study / Consultation*, *Other*), and `message`.
+  - **Validation & Accessibility**: Validates on blur (once touched) and on submit (`validateField` / `validateForm`), focuses the first invalid control on failed submission, uses `useId()` for unique IDs, and sets `aria-required`, `aria-invalid`, `aria-describedby`, `aria-busy`, and `role="alert"` error messages.
+  - **Submission States**: Supports sync or async `onSubmit(payload)` (receiving trimmed `{ name, email, projectType, message }`), shows a loading state while submitting, renders a recoverable error banner if `onSubmit` throws, and shows a confirmation view with a *Send another inquiry* reset action on success.
+  - **Props**: Accepts optional `onSubmit`, `projectTypes` (array of strings or `{ value, label }` objects), `title`, `subtitle`, and `className`.
+- **[ContactForm.css](file:///tmp/tmp.K5BaOjpg1A/ContactForm.css)**:
+  - Scoped `.arch-contact*` styling with CSS custom properties (`--arch-bg`, `--arch-surface`, `--arch-ink`, `--arch-border`, etc.), sharp borders, custom select chevron, focus-visible outlines, and a responsive single-column mobile breakpoint (`@media (max-width: 600px)`).
+
+### Usage Example
+```jsx
+import ContactForm from './ContactForm';
+
+export default function ContactSection() {
+  async function handleInquiry(data) {
+    const res = await fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+    });
+    if (!res.ok) throw new Error('Unable to submit inquiry. Please email studio@example.com.');
+  }
+
+  return <ContactForm onSubmit={handleInquiry} />;
+}
+```
+
+> **Note**: This workspace contains no `package.json`, React installation, or bundler/test runner, so JSX compilation and runtime behavior were not executed here.

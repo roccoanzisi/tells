@@ -1,0 +1,10 @@
+Created [monthly_spending.py](/tmp/tmp.Z6q5bJLAWW/monthly_spending.py), [tests](/tmp/tmp.Z6q5bJLAWW/test_monthly_spending.py), and [usage documentation](/tmp/tmp.Z6q5bJLAWW/README.md).
+
+```sh
+python monthly_spending.py transactions.csv
+python -m unittest -v
+```
+
+The script totals negative amounts as spending, excludes positive amounts, and prints sorted monthly totals. It validates input and uses exact monetary arithmetic.
+
+All 9 tests pass.

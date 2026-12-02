@@ -1,0 +1,5 @@
+Created [UploadDropzone.tsx](/tmp/tmp.uMBTge0Y9I/UploadDropzone.tsx) with PDF validation, drag-and-drop, progress, file listing, retry, and cancellation.
+
+Includes [styles](/tmp/tmp.uMBTge0Y9I/UploadDropzone.css) and a [backend integration example](/tmp/tmp.uMBTge0Y9I/README.md).
+
+Requires an `uploadFile` callback. Runtime testing wasn’t available in the empty workspace.

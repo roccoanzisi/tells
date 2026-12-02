@@ -1,0 +1,3 @@
+Created [LoginForm.tsx](/tmp/tmp.ySs03J9p7M/LoginForm.tsx) with email, password, remember me, and a forgot password link. Includes accessible labels, required-field validation, an `onSubmit` callback, and a loading state.
+
+No project or test setup was available to run checks.

@@ -1,0 +1,13 @@
+Implemented [`parse_duration`](file:///tmp/tmp.oEvMCOxWMc/duration.py#L19-L41) in [duration.py](file:///tmp/tmp.oEvMCOxWMc/duration.py) along with pytest tests in [test_duration.py](file:///tmp/tmp.oEvMCOxWMc/test_duration.py).
+
+### Summary
+- **[duration.py](file:///tmp/tmp.oEvMCOxWMc/duration.py)**:
+  - `parse_duration(s: str) -> int | float` parses compound duration strings (supporting `w`, `d`, `h`, `m`, `s`, and `ms`, case-insensitively, with optional whitespace and non-negative decimal values) into seconds using `Decimal` arithmetic.
+  - Returns an `int` when the total is a whole number (e.g., `"1h30m"` -> `5400`, `"45s"` -> `45`, `"2h"` -> `7200`, `"1.5h"` -> `5400`) and a `float` otherwise (e.g., `"2.5s"` -> `2.5`, `"500ms"` -> `0.5`).
+  - Raises `TypeError` for non-`str` inputs and `ValueError` for empty or malformed duration strings.
+- **[test_duration.py](file:///tmp/tmp.oEvMCOxWMc/test_duration.py)**:
+  - Parametrized pytest tests covering valid durations (`test_parse_duration_valid`), invalid string formats (`test_parse_duration_invalid_value`), and invalid input types (`test_parse_duration_invalid_type`).
+
+### Verification
+- `pytest` is not installed in the system Python 3.14.10 environment (`No module named pytest`), so the `pytest` runner itself could not be executed here.
+- Verified all 34 parametrized test cases in [test_duration.py](file:///tmp/tmp.oEvMCOxWMc/test_duration.py) directly under `python3` with an in-memory `pytest` stub (`Verified 34 test cases from test_duration.py`, exit code `0`).

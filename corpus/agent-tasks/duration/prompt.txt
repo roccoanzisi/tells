@@ -1,0 +1,1 @@
+Write a Python function parse_duration(s) that turns strings like "1h30m", "45s" or "2h" into a number of seconds, in duration.py, with pytest tests.

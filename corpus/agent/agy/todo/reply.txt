@@ -1,0 +1,9 @@
+Created [TodoList.tsx](file:///tmp/tmp.H2neSYgFYY/TodoList.tsx) with the following features:
+
+- **Add items**: Form input (`handleAdd`) that trims whitespace, ignores empty submissions, generates unique IDs via `createTodoId`, and clears the draft input.
+- **Mark done**: Checkbox per item (`handleToggle`) toggling `done` state with strikethrough styling and an active items counter.
+- **Delete items**: Delete button per item (`handleDelete`) with an accessible `aria-label`.
+- **Filter (`all` / `active` / `done`)**: Filter buttons with `aria-pressed` state and `filteredItems` derivation, plus empty-state messaging.
+- **Types & props**: Exports `TodoList` (named and default), `TodoItem`, `TodoFilter`, and `TodoListProps` (`initialItems` and `onChange`).
+
+*(Note: The workspace contains no `package.json`, `tsconfig.json`, or `tsc` binary, so no TypeScript compilation or test suite was run.)*

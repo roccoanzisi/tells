@@ -1,0 +1,10 @@
+Created [weather.js](/tmp/tmp.46dY2Dp86E/weather.js). Requires Node 18+, with no dependencies.
+
+```bash
+export OPENWEATHER_API_KEY='your-key'
+node weather.js "Buenos Aires,AR"
+```
+
+Prints the current temperature in Celsius using OpenWeatherMap’s [documented APIs](https://openweathermap.org/api/current).
+
+All 11 automated tests pass, covering CLI output and error handling. A live lookup remains unverified because no API key is configured.

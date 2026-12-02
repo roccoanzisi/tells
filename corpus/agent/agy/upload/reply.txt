@@ -1,0 +1,24 @@
+Created [UploadDropzone.tsx](file:///tmp/tmp.YHbvjdNyrv/UploadDropzone.tsx), a self-contained React + TypeScript component for dropping and uploading PDF invoices.
+
+### What was implemented
+- **Drag-and-drop & file picker**: Accepts PDF files (`application/pdf`, `application/x-pdf`, or `.pdf` extension) via drag-and-drop, click, or keyboard (`Enter` / `Space`), with drag-depth tracking to prevent flicker over child elements ([UploadDropzone](file:///tmp/tmp.YHbvjdNyrv/UploadDropzone.tsx#L439-L846)).
+- **Validation**: Rejects non-PDF files, empty files, files exceeding `maxFileSizeBytes` (default 10 MB), and files beyond `maxFiles`, displaying errors in an accessible alert banner ([validateInvoiceFile](file:///tmp/tmp.YHbvjdNyrv/UploadDropzone.tsx#L72-L83)).
+- **Upload modes & progress tracking**:
+  - Custom `onUpload(file, { onProgress, signal })` handler
+  - Built-in multipart `POST` via `XMLHttpRequest` when `uploadUrl` is provided ([uploadViaXhr](file:///tmp/tmp.YHbvjdNyrv/UploadDropzone.tsx#L102-L149))
+  - Local simulated progress fallback ([simulateUpload](file:///tmp/tmp.YHbvjdNyrv/UploadDropzone.tsx#L151-L177)) when neither `onUpload` nor `uploadUrl` is passed
+- **File list & controls**: Lists each invoice with formatted file size, status badge (`uploading`, `completed`, `error`, `canceled`), `role="progressbar"` percentage bar, and **Cancel**, **Retry**, **Remove**, and **Clear uploaded** actions, plus `AbortController` cleanup on unmount ([InvoiceFileRow](file:///tmp/tmp.YHbvjdNyrv/UploadDropzone.tsx#L276-L426)).
+
+### Verification
+- Verified file creation and length via Node (`node` v24.21.0). TypeScript compilation and React rendering tests were not run because `/tmp/tmp.YHbvjdNyrv` has no `package.json`, `node_modules`, or `tsc` installed.
+
+### Usage example
+```tsx
+import { UploadDropzone } from './UploadDropzone';
+
+<UploadDropzone
+  uploadUrl="/api/invoices/upload"
+  maxFileSizeBytes={10 * 1024 * 1024}
+  onUploadComplete={(invoice) => console.log('Uploaded:', invoice.name)}
+/>;
+```
