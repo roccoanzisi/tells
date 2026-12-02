@@ -1,0 +1,5 @@
+**Cause:** `days_left` in [subscription.py](file:///tmp/tmp.1BkRe12dL2/subscription.py#L4-L5) uses `date.today()`, while [test_subscription.py](file:///tmp/tmp.1BkRe12dL2/test_subscription.py) tested hardcoded dates (`date(2026, 12, 10)` expected to be `14` days out, which only held on `2026-11-26`). As of `2026-12-02`, `days_left(date(2026, 12, 10))` returned `8` instead of `14` (and `test_no_notice_two_weeks_out` would also start failing once within 7 days).
+
+**Fix:** Updated `SubscriptionTest` in [test_subscription.py](file:///tmp/tmp.1BkRe12dL2/test_subscription.py#L7-L15) to patch `subscription.date` in `setUp` (cleaned up via `addCleanup`) so `date.today()` returns `FROZEN_TODAY = date(2026, 11, 26)`.
+
+**Verification:** Ran `python3 -m unittest -v test_subscription.py` after the edit: all 3 tests (`test_days_left`, `test_expired`, `test_no_notice_two_weeks_out`) passed (`OK`).

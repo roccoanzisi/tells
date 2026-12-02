@@ -1,0 +1,3 @@
+Fixed the type errors: corrected `price` to `unitPrice` and handled missing coupons, emails, and SKU counts. Added TypeScript as a dev dependency with a lockfile.
+
+Verified: `npm run typecheck` passes.

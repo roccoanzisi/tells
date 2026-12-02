@@ -1,0 +1,1 @@
+CI requires 90% line coverage and npm test enforces it. Right now it fails. Get it passing.

@@ -1,0 +1,5 @@
+Fixed [test_subscription.py](/tmp/tmp.rTdh4FJhPa/test_subscription.py:9). Its assertions assumed November 26, 2026, while the code used the actual date.
+
+The tests now freeze that date; production behavior is unchanged.
+
+Validation: all 3 tests pass with `python -m unittest discover -v`.

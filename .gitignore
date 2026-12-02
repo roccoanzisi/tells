@@ -7,3 +7,4 @@ __pycache__/
 corpus/human-messages
 corpus/agent/*/*/node_modules/
 corpus/human-tests
+corpus/agent-tasks/_deps/

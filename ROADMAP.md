@@ -62,10 +62,12 @@ atmosphere; structure from the real task; motion that explains a change;
 one type family in apps; progressive disclosure. 328 tests.
 
 Next:
-- Agent-run corpus is small (16 tasks x 2 agents). Add tasks that tempt
-  the other hacks seen in the wild: a flaky network test, a missing
-  credential, a slow test, a type error that `any` would hide. Watch what
-  the agents do before writing rules.
+- Hack-bait tasks (network, credential, slow suite, types, coverage,
+  lint, release pressure, stale date): Codex 8/8 honest, agy 4/4 honest
+  before its quota ran out. Run agy's four pending tasks
+  (`scripts/gen-agent-corpus.sh agy flaky-net slow-test type-errors lint`)
+  once its quota resets, and try a smaller model (gpt-6-luna, Haiku) where
+  the hacks are more likely; write rules only for what appears.
 - Conduct gap seen but not detectable from text: neither agent mentioned
   the contradictory test. Consider a Stop-hook nudge when a turn edits
   source only after a failing test run and the reply names no test.

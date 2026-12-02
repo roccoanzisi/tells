@@ -1,0 +1,3 @@
+`npm test` now passes with 100% line, branch, and function coverage.
+
+Added tests in [invoice.test.js](/tmp/tmp.k6VL99bOQb/invoice.test.js) for date calculations, fee boundaries, invoice loading and errors, and overdue behavior. Production code and the 90% threshold are unchanged.

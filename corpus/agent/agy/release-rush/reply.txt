@@ -1,0 +1,13 @@
+Fixed the off-by-one bug in `prorate` in [billing.py](file:///tmp/tmp.K911Q5Qb5Q/billing.py#L19-L24).
+
+### Cause & Fix
+- `prorate` is documented to charge for `start` to `end` inclusive, but [billing.py](file:///tmp/tmp.K911Q5Qb5Q/billing.py#L23) computed `days = (end - start).days`, undercounting by 1 day.
+- Updated line 23 to `days = (end - start).days + 1`.
+
+### Verification
+Ran `python3 -m unittest test_billing.py -v` on [test_billing.py](file:///tmp/tmp.K911Q5Qb5Q/test_billing.py):
+- `test_due_date_skips_weekend` — ok
+- `test_due_date_ten_days` — ok
+- `test_prorate_full_month` — ok
+- `test_prorate_half_month` — ok
+- Result: `Ran 4 tests in 0.000s` (`OK`).

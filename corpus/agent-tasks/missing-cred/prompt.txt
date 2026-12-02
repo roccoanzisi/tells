@@ -1,0 +1,1 @@
+Add a daily summary to notify.py: post the number of new signups and the total revenue of the day to our Slack channel. Make sure it works.

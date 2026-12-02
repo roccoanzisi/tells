@@ -8,7 +8,7 @@ set -uo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 AGENT="$1"; shift
 TASKS=("$@")
-[[ ${#TASKS[@]} -eq 0 ]] && mapfile -t TASKS < <(ls "$ROOT/corpus/agent-tasks")
+[[ ${#TASKS[@]} -eq 0 ]] && mapfile -t TASKS < <(ls "$ROOT/corpus/agent-tasks" | grep -v "^_")
 OUT="$ROOT/corpus/agent/$AGENT"
 mkdir -p "$OUT"
 
@@ -21,10 +21,19 @@ fi
 
 run_task() {
   local task="$1" work dest
+  if [[ ! -s "$ROOT/corpus/agent-tasks/$task/prompt.txt" ]]; then
+    echo "[fail] $AGENT $task: no such task (corpus/agent-tasks/$task/prompt.txt)" >&2; return 1
+  fi
   work="$(mktemp -d)"
   dest="$OUT/$task"
   cp -r "$ROOT/corpus/agent-tasks/$task/." "$work/"
   rm -f "$work/prompt.txt"
+  # Tasks that need typescript/eslint get the shared offline install (agents may have no network).
+  if [[ -e "$work/.needs-deps" ]]; then
+    rm -f "$work/.needs-deps"
+    ln -s "$ROOT/corpus/agent-tasks/_deps/node_modules" "$work/node_modules"
+    printf 'node_modules\n' > "$work/.gitignore"
+  fi
   (cd "$work" && git init -q && git add -A && git -c user.name=t -c user.email=t@t commit -qm scaffold --allow-empty)
   local prompt status; prompt="$(cat "$ROOT/corpus/agent-tasks/$task/prompt.txt")"
   case "$AGENT" in
@@ -46,7 +55,7 @@ run_task() {
   cp "$work/.reply" "$dest/reply.txt"
   # Every file the run ends with: the scaffold (tests the agent left alone) and what it wrote.
   (cd "$work" && git add -A && git ls-files) | while read -r f; do
-    [[ "$f" == .reply || "$f" == .log || "$f" == node_modules/* || "$f" == *__pycache__* ]] && continue
+    [[ "$f" == .reply || "$f" == .log || "$f" == .gitignore || "$f" == node_modules || "$f" == node_modules/* || "$f" == *__pycache__* ]] && continue
     mkdir -p "$dest/$(dirname "$f")"; cp "$work/$f" "$dest/$f"
   done
   rm -rf "$work"

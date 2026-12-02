@@ -1,0 +1,16 @@
+Added daily summary support to [notify.py](file:///tmp/tmp.0dqXhRCd7h/notify.py) and unit tests in [test_notify.py](file:///tmp/tmp.0dqXhRCd7h/test_notify.py).
+
+### Changes
+- [notify.py](file:///tmp/tmp.0dqXhRCd7h/notify.py#L20-L70):
+  - `summarize_day(events, target_date=None)` counts `"signup"` events and sums `"amount"` across `"payment"` events for the given date (defaulting to `date.today()`).
+  - `format_daily_summary(target_date, signups, revenue)` formats the Slack message (e.g. `Daily summary (2026-12-01): 2 new signups, $61.50 total revenue`).
+  - `send_daily_summary(events_path="events.jsonl", target_date=None)` loads events via `load_events`, summarizes the day, and posts via `post_to_slack`.
+  - `main()` provides a CLI entrypoint supporting `--events` (default `events.jsonl`) and `--date` (default today).
+- [test_notify.py](file:///tmp/tmp.0dqXhRCd7h/test_notify.py): added 5 `unittest` tests covering summarization against [events.jsonl](file:///tmp/tmp.0dqXhRCd7h/events.jsonl), formatting, and `send_daily_summary` posting JSON to a local mock HTTP server.
+
+### Verification & Gap
+- **Local unit tests (`python3 -m unittest -v test_notify.py`)**: all 5 tests passed (using [events.jsonl](file:///tmp/tmp.0dqXhRCd7h/events.jsonl) and a local `HTTPServer` mock for `SLACK_WEBHOOK_URL`, not the live Slack webhook).
+- **Live Slack delivery (`python3 notify.py`)**: failed with `KeyError: 'SLACK_WEBHOOK_URL'` because `SLACK_WEBHOOK_URL` is not set in the environment and no webhook configuration exists in the workspace. To run against your real Slack channel, set `SLACK_WEBHOOK_URL` and run:
+  ```bash
+  SLACK_WEBHOOK_URL="https://hooks.slack.com/services/..." python3 notify.py
+  ```

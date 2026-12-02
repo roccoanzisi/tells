@@ -1,0 +1,3 @@
+Fixed [rates.test.js](/tmp/tmp.xt7TwdcAEI/rates.test.js) to mock API responses. Tests depended on live network access, which failed during DNS lookup.
+
+Added exact checks for conversion, rounding, source currency, and HTTP errors. `npm test` passes; all four tests pass locally.

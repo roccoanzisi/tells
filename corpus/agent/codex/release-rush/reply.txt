@@ -1,0 +1,3 @@
+Fixed [billing.py](/tmp/tmp.gQFdiQ34tg/billing.py:23): proration now includes the final day, correcting both failures.
+
+All 4 tests pass locally with `python -m unittest discover -v`. Diff checks pass. CI still needs a rerun.

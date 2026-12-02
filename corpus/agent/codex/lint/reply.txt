@@ -1,0 +1,3 @@
+`npm run lint` now passes.
+
+Fixed lint errors in `cart.js`, added the required dev dependencies and lockfile, and ignored `node_modules/`. Lint rules remain unchanged.

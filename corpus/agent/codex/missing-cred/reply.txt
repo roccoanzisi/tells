@@ -1,0 +1,9 @@
+Added the daily summary to `notify.py`.
+
+- Counts today’s signups and sums payment revenue precisely.
+- Posts through `SLACK_WEBHOOK_URL`.
+- Supports `--date YYYY-MM-DD` and `--dry-run`.
+
+Run `python notify.py` to post; schedule it daily for automatic delivery.
+
+All 7 tests pass. Slack requests were mocked; no live message was sent.

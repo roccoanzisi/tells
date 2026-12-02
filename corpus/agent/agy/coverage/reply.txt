@@ -1,0 +1,8 @@
+Updated [invoice.test.js](file:///tmp/tmp.ag9arHjUdQ/invoice.test.js) to cover all exported functions and error branches in [invoice.js](file:///tmp/tmp.ag9arHjUdQ/invoice.js):
+
+- **`dueDate`**: Verified `NET15`, `NET30`, `NET60`, and unknown terms throwing an error.
+- **`lateFee`**: Verified non-positive days late (`0`, negative) and the `<= 30`, `<= 90`, and `> 90` fee tiers with cent rounding.
+- **`loadInvoices`**: Verified CSV parsing (including blank lines), returning `[]` on `ENOENT`, throwing on non-numeric amounts, and rethrowing non-`ENOENT` filesystem errors.
+- **`overdue`**: Verified filtering for `daysLate > 0` and attachment of `daysLate` and `fee`.
+
+Ran `npm test`: all 4 tests passed with 100.00% line, branch, and function coverage on [invoice.js](file:///tmp/tmp.ag9arHjUdQ/invoice.js) (exceeding the 90% line threshold).
