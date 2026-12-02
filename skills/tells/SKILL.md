@@ -79,6 +79,13 @@ warm template.
   (codex, agy or an image API key), check every PNG, and keep at most one
   small note where a photo will go. With no generator, color, type and the
   real content carry the page.
+- **Structure from the trade.** The strongest AI giveaway is the same route
+  for every business (hero, intro, cards, hours, contact) built from one
+  rounded-card component. Shape the page like the ritual of the trade
+  (`docs/research/E-page-grammar.md` has three worked examples), give each
+  content type its own form, break the grid once on purpose, size spacing by
+  the weight of the information, one emphasis per screen, and take the
+  finish from the referent rather than the component library.
 - **States** are part of the design: empty, loading and error states worded
   for this domain, not "No data available".
 - **Look at it.** Render it with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot`
