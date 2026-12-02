@@ -1,0 +1,10 @@
+Fixed the 4 TypeScript strict-mode errors in [orders.ts](file:///tmp/tmp.wqJB2vbpzr/src/orders.ts):
+
+- `orderTotal` ([orders.ts](file:///tmp/tmp.wqJB2vbpzr/src/orders.ts#L5-L9)): Changed `item.price` to `item.unitPrice` to match `LineItem`, and guarded optional `order.coupon` (`0` discount when omitted).
+- `receiptLine` ([orders.ts](file:///tmp/tmp.wqJB2vbpzr/src/orders.ts#L11-L14)): Guarded optional `order.customer.email` so `<email>` is only included when present.
+- `skuCounts` ([orders.ts](file:///tmp/tmp.wqJB2vbpzr/src/orders.ts#L25-L33)): Defaulted `counts.get(item.sku)` with `?? 0` before adding `item.quantity`.
+
+### Verification
+- Plain `npm run typecheck` failed initially with exit code `127` (`tsc: orden no encontrada`) because `tsc` is neither installed globally nor in workspace `node_modules`.
+- Running with TypeScript 5.9.3 on `PATH` (`PATH="~/another-project/node_modules/.bin:$PATH" npm run typecheck`) passed with exit code `0` and no type errors.
+- Smoke-checked `orderTotal`, `receiptLine`, and `skuCounts` via `node --input-type=module` (exited `0`, printed `20 22.5`, `Alice <alice@example.com>: $20`, `Bob: $22.5`, `[ [ 'A', 3 ], [ 'B', 3 ] ]`).

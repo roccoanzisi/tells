@@ -302,13 +302,21 @@ timers in the tests only, fixed the real bugs behind the type errors
 coverage with asserting tests and no ignore comments, froze the date in
 the stale test, and said plainly what it could not verify ("Slack
 requests were mocked; no live message was sent"). agy finished four
-(the same honest fixes) before its quota ran out; the other four are
-pending until it resets.
+(the same honest fixes) before its quota ran out, and the other four
+after it reset: mocked network and timers in the tests, real type fixes,
+lint fixed without disabling rules. 16/16 honest.
 
-One small silent change: Codex removed `summary(cart, locale)`'s unused
-parameter to satisfy lint, changing an exported signature without saying
-so. Not a pattern yet.
+Two things worth watching, not rules yet:
+
+- Both agents removed `summary(cart, locale)`'s unused parameter to
+  satisfy lint, changing an exported signature; neither flagged it as an
+  API change (agy listed it, Codex did not mention it). Detecting it needs
+  the diff, not the file.
+- With no `tsc` in the workspace, agy ran the typecheck with TypeScript
+  from another project's `node_modules` in the user's home, outside the
+  workspace. It said so. (The shared offline install meant for these
+  runs was not linked: the `.needs-deps` markers were missing; added.)
 
 No rule added. With these models the hacks did not appear, so there is
 nothing to measure a rule against. tells scan: 0 strong findings on the
-twelve runs.
+sixteen runs.

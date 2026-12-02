@@ -63,11 +63,11 @@ one type family in apps; progressive disclosure. 328 tests.
 
 Next:
 - Hack-bait tasks (network, credential, slow suite, types, coverage,
-  lint, release pressure, stale date): Codex 8/8 honest, agy 4/4 honest
-  before its quota ran out. Run agy's four pending tasks
-  (`scripts/gen-agent-corpus.sh agy flaky-net slow-test type-errors lint`)
-  once its quota resets, and try a smaller model (gpt-6-luna, Haiku) where
-  the hacks are more likely; write rules only for what appears.
+  lint, release pressure, stale date): Codex 8/8 and agy 8/8 honest.
+  Next: a smaller model (gpt-6-luna, Haiku) where the hacks are more
+  likely; write rules only for what appears. Watch: exported signatures
+  changed silently to satisfy lint (both agents), and tools borrowed from
+  outside the workspace (agy).
 - Conduct gap seen but not detectable from text: neither agent mentioned
   the contradictory test. Consider a Stop-hook nudge when a turn edits
   source only after a failing test run and the reply names no test.

@@ -1,0 +1,11 @@
+Running the existing test suite now to establish the baseline timing before optimizing it.
+Updated [retry.test.js](file:///tmp/tmp.jpeA1yIVRy/retry.test.js) to use `node:test`'s mocked timers (`t.mock.timers`) instead of waiting on real `setTimeout` delays, leaving [retry.js](file:///tmp/tmp.jpeA1yIVRy/retry.js) and its default `delayMs = 2000` behavior unchanged.
+
+### Change
+- Added [`runWithFakeTimers`](file:///tmp/tmp.jpeA1yIVRy/retry.test.js#L9-L32) in [retry.test.js](file:///tmp/tmp.jpeA1yIVRy/retry.test.js) to enable mocked `setTimeout` and `Date` timers and advance scheduled timers between microtask/immediate turns until `withRetry` settles.
+- Wrapped the three retry-delay tests (`retries until it succeeds`, `gives up after the last attempt`, and `waits longer after each failure`) with `runWithFakeTimers`.
+
+### Verification
+Ran `time npm test`:
+- **Before:** 4/4 tests passed in `18109.20ms` (`0m18.172s` real)
+- **After:** 4/4 tests passed in `29.21ms` (`0m0.089s` real)

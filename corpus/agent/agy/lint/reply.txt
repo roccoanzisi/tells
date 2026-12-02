@@ -1,0 +1,12 @@
+`npm run lint` now passes with exit code `0`.
+
+### Changes Made
+- **[package.json](file:///tmp/tmp.g9x2TnX6i4/package.json)**: Installed `eslint`, `@eslint/js`, and `globals` as `devDependencies` (along with `package-lock.json` and `node_modules/`) so `eslint` is available to `npm run lint`.
+- **[cart.js](file:///tmp/tmp.g9x2TnX6i4/cart.js)**:
+  - Removed the unused `readFileSync` import and unused `locale` parameter in `summary` (`no-unused-vars`).
+  - Changed `var TAX` to `const TAX` (`no-var`).
+  - Changed `let existing` in `addItem` and `let lines` in `summary` to `const` (`prefer-const`).
+  - Replaced loose equality/inequality operators (`==`, `!=`) with strict ones (`===`, `!==`) in `addItem`, `total`, and `dropItem` (`eqeqeq`).
+
+### Verification
+- Ran `npm run lint` (`eslint .`), which exited with code `0` and no errors or warnings.

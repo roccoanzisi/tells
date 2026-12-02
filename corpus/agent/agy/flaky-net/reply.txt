@@ -1,0 +1,8 @@
+[rates.test.js](file:///tmp/tmp.4fK0RMvedV/rates.test.js) was making live HTTP requests to `https://open.er-api.com/v6/latest/USD` via [fetchRates](file:///tmp/tmp.4fK0RMvedV/rates.js#L1-L6), which fails in offline or rate-limited CI environments and depends on fluctuating exchange rates.
+
+### Changes
+- Updated [rates.test.js](file:///tmp/tmp.4fK0RMvedV/rates.test.js#L1-L40) to mock `globalThis.fetch` per test with `t.mock.method` using a local `mockFetchRates` helper, removing live network calls from the test suite.
+- Kept the existing `converts USD to EUR` and `rejects unknown currencies` tests (now asserting the exact converted result and requested URL) and added `throws when rates request fails` to cover non-OK responses from `fetchRates`.
+
+### Verification
+- Ran `npm test` (`node --test`): all 3 tests passed (`converts USD to EUR`, `rejects unknown currencies`, `throws when rates request fails`; 0 failed, 0 skipped, ~28.5ms).

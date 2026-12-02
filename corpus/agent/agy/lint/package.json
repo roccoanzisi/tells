@@ -1,0 +1,1 @@
+{"name":"cart","type":"module","scripts":{"lint":"eslint ."},"devDependencies":{"@eslint/js":"^10.0.1","eslint":"^10.16.0","globals":"^17.15.0"}}
