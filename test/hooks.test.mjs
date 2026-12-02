@@ -171,3 +171,23 @@ test('transcripts isolate the current real user turn; shell evidence excludes ec
   // A partial trailing line (transcript mid-write) is skipped, not fatal.
   assert.equal(parseTranscript('{"type":"user","message":{"content":"x"}}\n{"type":"assis').finalText, '');
 });
+
+test('a finished interface is registered and the next UI prompt elsewhere hears about its look', t => {
+  const { cwd, invoke } = fixture(t);
+  fs.writeFileSync(path.join(cwd, 'styles.css'), ':root { --bg: #f4f1ea; --ink: #1d1c1a; } body { font-family: "Inter", sans-serif; background: var(--bg); color: var(--ink); }');
+  const page = Array.from({ length: 60 }, (_, i) => `<p>line ${i}</p>`).join('\n');
+  const file = path.join(cwd, 't.jsonl');
+  const lines = [
+    { type: 'user', message: { content: 'Make the page.' } },
+    { type: 'assistant', message: { content: [{ type: 'tool_use', id: 'w1', name: 'Write', input: { file_path: path.join(cwd, 'index.html'), content: page } }] } },
+  ];
+  fs.writeFileSync(file, lines.map(l => JSON.stringify(l)).join('\n'));
+  assert.equal(invoke('stop', { transcript_path: file, last_assistant_message: 'Done.' }).decision, 'block');
+  const registry = JSON.parse(fs.readFileSync(path.join(cwd, 'data', 'registry.json'), 'utf8'));
+  assert.equal(registry.length, 1);
+  const other = fs.mkdtempSync(path.join(os.tmpdir(), 'tells-other-'));
+  t.after(() => fs.rmSync(other, { recursive: true, force: true }));
+  const out = invoke('user-prompt', { cwd: other, prompt: 'Build a landing page for a florist.', session_id: 'next' }).hookSpecificOutput.additionalContext;
+  assert.ok(out.includes('tells registry'));
+  assert.ok(/inter/i.test(out));
+});

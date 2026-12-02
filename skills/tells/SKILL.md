@@ -62,7 +62,10 @@ warm template.
 - **Specific where it counts.** The words, details and one signature touch
   come from this business: the owner's own phrasing, real products, prices,
   place, history. Apply the swap test to the copy.
-- **Attractive craft.** A palette drawn from the subject, clear hierarchy,
+- **Attractive craft.** Palette and type from this business's own world,
+  different from every other project (check `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" registry check`);
+  never the generic picks (Inter/system sans on cream, dark with neon,
+  purple gradients). Clear hierarchy,
   rhythm between sections, generous spacing, readable contrast, one obvious
   action. Conventional devices are fine when they serve appeal (soft cards,
   rounded corners, warm gradients, badges, illustrations). Never hand-draw

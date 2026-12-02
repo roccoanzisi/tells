@@ -118,3 +118,30 @@ flourishes and used an icon tile and emoji where photos belong.
 Grader fix: `backdrop-blur` removed from no-ui-defaults (a blurred sticky
 header is legitimate). The eval's LLM graders read HTML source and are
 noisy on long files; for UI, screenshot-based judging is the metric.
+
+## Convergence across businesses (2026-12-01)
+
+Bakery, climbing gym and labor law firm, Haiku, 1 run per arm.
+
+| Case | Without | With tells |
+|---|---|---|
+| bakery-landing | 0.33 | 0.75 |
+| climbing-gym-landing | 0.62 | 0.62 |
+| law-firm-landing | 0.62 | 1.00 |
+
+`scripts/convergence.mjs` (0 = all different, 1 = same page):
+without 0.48, with tells 0.54. The tells pages were MORE alike: all three
+on near-identical cream backgrounds (#fbf4e4, #f4f1ea, #f6f3ec), Inter,
+headline left + panel right. tells had grown a house style; the warmth
+examples in the standard ("crust, crumb, butter") pushed every business
+to cream. Copy was where tells won clearly (law firm: "Si te despidieron,
+te deben plata o te lastimaste en el trabajo, te defendemos a vos" vs a
+generic "Defendemos los derechos de los trabajadores"), plus a referent
+for the gym (a grid of climbing holds) and nothing invented.
+
+Fixes: palette and type must come from each business's world and differ
+between businesses; name the generic picks (Inter/system on cream, dark +
+neon, purple gradients) and avoid them. The registry now works without
+user action: Stop records a project's look after interface work, and the
+prompt hook tells the next UI request which fonts/colors the user's other
+projects already use.
