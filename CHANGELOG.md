@@ -547,3 +547,46 @@ above Hallmark in all 10). Habits 4.5 to 5.5: the gain measured in the
 summary round (above Hallmark 6 of 10) did not repeat on fresh runs
 (4 of 10); habits stays open. Recipe scaler unchanged (noise).
 
+### Where the worst runs come from; an empty app shows its shape (2026-12-02)
+
+First checked the obvious suspect: runs that ship with a strong render
+finding (overflow, contrast, small targets) still unfixed. 8 of 35 tells
+pages had one, and they ranked no worse (mean 2.44) than clean ones
+(2.85); only one drop matched (finance run 3, overflowing, 6th). Haiku ran
+`tells shot` in 10 of 40 runs, with no visible effect on rank. Not the
+lever.
+
+The worst runs (7th-8th of 8) were habits apps with an almost blank
+empty state: a title, an input and one sentence. The judge: "el estado
+vacío ofrece la menor orientación", "the weakest indication of how habit
+tracking will work". Same lesson as the summary: the judge wants to see
+the shape of the tool before there is data.
+
+Floor: an empty app shows the shape its data will fill (the week's
+columns, the ledger's header, the summary line at zero) plus one line on
+the first action, never a blank screen with one sentence.
+
+tells rerun on finance and habits (five runs each, US$0.33), judged blind
+twice with the previous tells outputs and the same rival outputs (20
+rankings of 8):
+
+| | tells before | tells after |
+|---|---|---|
+| Finance mean rank | 3.1 | 1.6 |
+| Habits mean rank | 5.3 | 3.8 |
+| Above Hallmark | 13 of 20 | 16 of 20 |
+| First places | 0 | 11 |
+
+After beat before in 18 of 20 rankings; judge self-agreement tau 0.76.
+Notes: "resumen compacto", "la grilla semanal comunica bien el
+seguimiento". Kept.
+
+tells' own `not-template` grader disagrees on finance (fails 4 of 5, was
+3 of 5): it penalizes "an overview of numbers" on the first screen, and
+it flags itself as noisy on long files (15k chars). The blind judge sees
+the rendered page and ranks these 1.6 of 8. The grader encodes the old
+floor that the judge disproved; revisit its wording.
+
+New fault the notes name: the habits week grid does not fit a phone and
+cuts days off (3 of 5 runs).
+

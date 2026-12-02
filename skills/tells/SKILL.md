@@ -92,7 +92,8 @@ usability for originality.
   The totals the user came for sit beside the main action as one compact
   line, real zeros included, never a row of big zero-valued cards.
 - **Quality of use:** empty, loading and error states worded for the
-  domain; keyboard and touch (controls at least 24 px, primary ones about
+  domain; an empty app shows the shape its data will fill (the week's
+  columns, the summary at zero), never a blank screen with one sentence; keyboard and touch (controls at least 24 px, primary ones about
   44 px on a phone); every call to action names its channel; readable
   contrast; phone width; locale
   formats; nothing that only looks interactive.

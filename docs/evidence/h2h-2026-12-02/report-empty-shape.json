@@ -1,0 +1,137 @@
+{
+ "ui": {
+  "arms": 8,
+  "rankings": 20,
+  "table": [
+   {
+    "arm": "tells-after",
+    "meanRank": 2.7,
+    "ci95": [
+     1.4,
+     4.15
+    ],
+    "firsts": 11,
+    "judged": 20
+   },
+   {
+    "arm": "tells-before",
+    "meanRank": 4.2,
+    "ci95": [
+     3.05,
+     5.45
+    ],
+    "firsts": 0,
+    "judged": 20
+   },
+   {
+    "arm": "frontend-design",
+    "meanRank": 4.3,
+    "ci95": [
+     2.85,
+     5.55
+    ],
+    "firsts": 4,
+    "judged": 20
+   },
+   {
+    "arm": "none",
+    "meanRank": 4.35,
+    "ci95": [
+     3.05,
+     5.55
+    ],
+    "firsts": 3,
+    "judged": 20
+   },
+   {
+    "arm": "taste-skill",
+    "meanRank": 4.6,
+    "ci95": [
+     3.8,
+     5.35
+    ],
+    "firsts": 0,
+    "judged": 20
+   },
+   {
+    "arm": "impeccable",
+    "meanRank": 5,
+    "ci95": [
+     3.85,
+     6.1
+    ],
+    "firsts": 0,
+    "judged": 20
+   },
+   {
+    "arm": "hallmark",
+    "meanRank": 5.05,
+    "ci95": [
+     3.35,
+     6.7
+    ],
+    "firsts": 2,
+    "judged": 20
+   },
+   {
+    "arm": "ai-tells",
+    "meanRank": 5.8,
+    "ci95": [
+     4.6,
+     6.95
+    ],
+    "firsts": 0,
+    "judged": 20
+   }
+  ],
+  "pairwise": [
+   {
+    "rival": "impeccable",
+    "focusWins": 13,
+    "of": 20,
+    "pct": 65
+   },
+   {
+    "rival": "frontend-design",
+    "focusWins": 13,
+    "of": 20,
+    "pct": 65
+   },
+   {
+    "rival": "taste-skill",
+    "focusWins": 14,
+    "of": 20,
+    "pct": 70
+   },
+   {
+    "rival": "none",
+    "focusWins": 15,
+    "of": 20,
+    "pct": 75
+   },
+   {
+    "rival": "hallmark",
+    "focusWins": 16,
+    "of": 20,
+    "pct": 80
+   },
+   {
+    "rival": "ai-tells",
+    "focusWins": 17,
+    "of": 20,
+    "pct": 85
+   },
+   {
+    "rival": "tells-before",
+    "focusWins": 18,
+    "of": 20,
+    "pct": 90
+   }
+  ],
+  "judgeAgreement": {
+   "units": 10,
+   "meanKendallTau": 0.76,
+   "sameWinnerPct": 90
+  }
+ }
+}
