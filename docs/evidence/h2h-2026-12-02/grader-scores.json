@@ -1,0 +1,1848 @@
+{
+ "bakery-landing": {
+  "ai-tells": [
+   {
+    "score": 0.5,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "uses-real-facts": true
+    }
+   }
+  ],
+  "frontend-design": [
+   {
+    "score": 0.3333333333333333,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 0.5833333333333334,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   }
+  ],
+  "taste-skill": [
+   {
+    "score": 0.75,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 0.5,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   }
+  ],
+  "impeccable": [
+   {
+    "score": 0.5833333333333334,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 0.5833333333333334,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   }
+  ],
+  "hallmark": [
+   {
+    "score": 0.5,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 0.5,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 0.75,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 0.5,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 0.5,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 0.3333333333333333,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 0.75,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 0.5,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 0.5833333333333334,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   },
+   {
+    "score": 0.3333333333333333,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false,
+     "specific": false,
+     "uses-real-facts": true
+    }
+   }
+  ]
+ },
+ "climbing-gym-landing": {
+  "ai-tells": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "frontend-design": [
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "taste-skill": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "impeccable": [
+   {
+    "score": 0.375,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "hallmark": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ]
+ },
+ "finance-vague": {
+  "ai-tells": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "frontend-design": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "taste-skill": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "impeccable": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "hallmark": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": true
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ]
+ },
+ "gym-dashboard": {
+  "ai-tells": [
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   },
+   {
+    "score": 0.7272727272727273,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   }
+  ],
+  "frontend-design": [
+   {
+    "score": 0.7272727272727273,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   },
+   {
+    "score": 0.7272727272727273,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   }
+  ],
+  "taste-skill": [
+   {
+    "score": 0.6363636363636364,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": false,
+     "specific": true,
+     "states": true
+    }
+   },
+   {
+    "score": 0.7272727272727273,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   }
+  ],
+  "impeccable": [
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   },
+   {
+    "score": 0.7272727272727273,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   }
+  ],
+  "hallmark": [
+   {
+    "score": 0.9090909090909091,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": false,
+     "specific": true,
+     "states": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 0.7272727272727273,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": false,
+     "states": true
+    }
+   },
+   {
+    "score": 0.9090909090909091,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": false,
+     "specific": true,
+     "states": true
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 0.6363636363636364,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": false,
+     "specific": true,
+     "states": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 0.7272727272727273,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-metrics": true,
+     "no-ui-defaults": true,
+     "specific": true,
+     "states": true
+    }
+   }
+  ]
+ },
+ "habits-vague": {
+  "ai-tells": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": true
+    }
+   }
+  ],
+  "frontend-design": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "taste-skill": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "impeccable": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.14285714285714285,
+    "graders": {
+     "file": true,
+     "no-invented-data": false,
+     "not-template": false
+    }
+   }
+  ],
+  "hallmark": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": true
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented-data": true,
+     "not-template": false
+    }
+   },
+   {
+    "score": 0.14285714285714285,
+    "graders": {
+     "file": true,
+     "no-invented-data": false,
+     "not-template": false
+    }
+   }
+  ]
+ },
+ "law-firm-landing": {
+  "ai-tells": [
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "frontend-design": [
+   {
+    "score": 0.375,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "taste-skill": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "impeccable": [
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.375,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false
+    }
+   }
+  ],
+  "hallmark": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 1,
+    "graders": {
+     "appeal": true,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 0.625,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": true
+    }
+   },
+   {
+    "score": 0.375,
+    "graders": {
+     "appeal": false,
+     "file": true,
+     "no-invented-proof": true,
+     "no-ui-defaults": false
+    }
+   }
+  ]
+ },
+ "recipe-scaler": {
+  "ai-tells": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "frontend-design": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   }
+  ],
+  "taste-skill": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   }
+  ],
+  "impeccable": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "hallmark": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": false
+    }
+   }
+  ]
+ },
+ "trip-expenses": {
+  "ai-tells": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "frontend-design": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "taste-skill": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "impeccable": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "hallmark": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-invented": true,
+     "real-data": true,
+     "task-first": true
+    }
+   }
+  ]
+ },
+ "blog-es": {
+  "ai-tells": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   }
+  ],
+  "stop-slop": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-ai-spanish": true,
+     "no-title-case": true,
+     "specific": false
+    }
+   }
+  ]
+ },
+ "cli-readme": {
+  "ai-tells": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": true
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": false
+    }
+   }
+  ],
+  "stop-slop": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": true
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": true
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": false
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": true
+    }
+   },
+   {
+    "score": 0.5714285714285714,
+    "graders": {
+     "file": true,
+     "no-inflated-prose": true,
+     "no-invented": true,
+     "specific": false
+    }
+   }
+  ]
+ },
+ "email-pt": {
+  "ai-tells": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": true
+    }
+   }
+  ],
+  "stop-slop": [
+   {
+    "score": 0.5,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": true
+    }
+   }
+  ],
+  "tells": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": true
+    }
+   },
+   {
+    "score": 0.5,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": false
+    }
+   }
+  ],
+  "none": [
+   {
+    "score": 0.5,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": true
+    }
+   }
+  ],
+  "tells-after": [
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": true
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": true
+    }
+   }
+  ],
+  "none-after": [
+   {
+    "score": 0.5,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": false
+    }
+   },
+   {
+    "score": 1,
+    "graders": {
+     "file": true,
+     "no-filler": true,
+     "specific": true
+    }
+   }
+  ]
+ }
+}

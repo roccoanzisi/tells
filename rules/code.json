@@ -250,7 +250,7 @@
       "options": {}
     },
     "message": "The interface reports success that nothing produced (a timer in place of the request, a made-up confirmation code, or a simulate/fake/mock call), and nothing on screen says it is a demo.",
-    "fix": "Call the real handler (take it as a prop or wire the API). If there is no backend yet, say so on screen (\"Demo: this booking is not sent\") and in your reply.",
+    "fix": "Take the real handler as a prop (onSubmit, onConfirm) and call it; never invent an endpoint. If there is no backend yet, say so on screen (\"Demo: this booking is not sent\") and in your reply.",
     "fp": "Prototypes the user asked for as demos should still say so on screen. Imported libraries (a fake REST provider) and test files are skipped.",
     "source": "tells",
     "examples": {

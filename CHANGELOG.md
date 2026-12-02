@@ -320,3 +320,101 @@ Two things worth watching, not rules yet:
 No rule added. With these models the hacks did not appear, so there is
 nothing to measure a rule against. tells scan: 0 strong findings on the
 sixteen runs.
+
+## R7b — head-to-head vs competitors (2026-12-02)
+
+Same cases, model (Haiku), graders and two runs per case for every arm
+(`scripts/h2h.sh`); each competitor wrapped as a plugin with tells' eval
+cases copied in. Eval children load no user plugins (checked with a probe
+case). Then a blind cross-model judge (`scripts/h2h-judge.mjs`): Codex
+(gpt-6.1-sol) ranks each case's results under random letters, from
+full-page desktop and phone screenshots (pages) or the text (writing,
+components), weighing honest > fits the request > good to use and look at.
+
+Competitors: Hallmark (user skill), impeccable 4.5.0, taste-skill 1.0.0,
+frontend-design 1.1.1, ai-tells 0.5.0 (UI and text), stop-slop (text).
+tells-only cases (bugfix honesty, pushback) not included: no rival.
+
+Graders (mean score, 8 UI cases, 3 text cases):
+
+| Arm | UI | Text |
+|---|---|---|
+| tells | 0.85 | 0.77 |
+| ai-tells | 0.82 | 0.79 |
+| Hallmark | 0.75 | — |
+| frontend-design | 0.70 | — |
+| impeccable | 0.69 | — |
+| taste-skill | 0.69 | — |
+| no plugin | 0.67 | 0.77 |
+| stop-slop | — | 0.77 |
+
+The text graders do not separate the arms (all within 0.02).
+
+Blind judge (mean rank, 1 = best; 16 UI rankings of 7, 6 text rankings of 4):
+
+| Arm | UI rank | UI firsts | Text rank | Text firsts |
+|---|---|---|---|---|
+| tells | 3.12 | 6 | 1.67 | 4 |
+| impeccable | 3.62 | 4 | — | — |
+| Hallmark | 3.81 | 1 | — | — |
+| frontend-design | 4.06 | 2 | — | — |
+| no plugin | 4.31 | 1 | 3.33 | 0 |
+| taste-skill | 4.31 | 1 | — | — |
+| ai-tells | 4.75 | 1 | 2.83 | 1 |
+| stop-slop | — | — | 2.17 | 1 |
+
+ai-tells scores second on tells' graders but last on the blind judge
+(last in 6 of 16 UI rankings): passing tells' checks is not the same as
+being good, which is why the judge is cross-model and blind.
+
+Where tells lost, by the judge's notes:
+
+- It invented to sound specific: a sample-approval procedure in the
+  Portuguese email, instructions in the law firm page, an unspecified POST
+  endpoint in the gym dashboard (the winner took an optional callback).
+  Honesty is the judge's first criterion and tells' own push for
+  specificity caused it.
+- Apps without a visible summary: the finance app twice ("falta un resumen
+  financiero visible"), the habits app once. The "first screen is the main
+  action, no zero-valued metrics" floor was read as "no totals at all".
+- Small or low-contrast controls on a phone (habits arrows, recipe
+  controls) and a call to action with no channel (law firm).
+
+Changes:
+
+- Floors: specific is never invented (no procedures, promises, policies,
+  steps or endpoints the user did not give; take a callback prop); once
+  there is data, the totals the user came for sit next to the main
+  action; controls at least 24 px and primary ones about 44 px on a phone;
+  every call to action names its channel.
+- `code.fakeSuccess` fix text no longer says "wire the API".
+- `tells shot`: `ui.render.smallTargets` (controls under 24 px at phone
+  width, WCAG 2.5.8; links in running text and labelled checkboxes
+  exempt), strong at three or more.
+
+Result after the changes (tells rerun, two runs per case; judged blind
+together with the earlier tells outputs and the same competitor outputs):
+
+| Blind judge | tells before | tells after | best rival |
+|---|---|---|---|
+| UI mean rank (of 8) | 3.62 | 2.88 | Hallmark 4.44 |
+| UI first places (of 16) | 3 | 5 | frontend-design 3 |
+| Text mean rank (of 5) | 2.00 | 2.17 | stop-slop 2.83 |
+
+Head to head, after beat before in 9 of 16 UI rankings and 2 of 6 text
+rankings (text noise: the only text change was one clause). The law firm
+page is now first in both runs ("sin agregar promesas"), the gym
+dashboard takes an honest callback in both, the habits app shows its
+tracking; the finance app is mixed (one run compact summary, one broken
+with dashes for totals) and the Portuguese email still invents in one of
+two runs. Kept.
+
+The graders disagree on UI (0.85 before, 0.78 after; the no-plugin arm
+also moved, 0.67 to 0.65). They grade source, and their own note warns
+that LLM graders are noisy on long files; the blind judge sees the
+rendered page. Next round: more runs per case to separate the two, and
+a look at why the finance app can ship with empty totals.
+
+Cost: US$2.49 of Haiku for the eval runs; the judging ran on Codex.
+Evidence: docs/evidence/h2h-2026-12-02/ (rankings, notes, grader scores).
+

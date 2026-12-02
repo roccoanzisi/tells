@@ -105,3 +105,13 @@ test('shot times out stalled page loads and closes the browser', async t => {
   await assert.rejects(shot({ target: `http://127.0.0.1:${server.address().port}`, out: temp(t), timeout: 1 }), /timed out after 1s/);
   assert.ok(Date.now() - started < 5000);
 });
+
+test('render probe flags controls under 24 px on a phone only', async t => {
+  if (!requiresBrowser(t, true)) return;
+  const result = await shot({ target: fixture('small-targets'), out: temp(t) });
+  const small = result.findings.filter(f => f.id === 'ui.render.smallTargets');
+  assert.equal(small.length, 1);
+  assert.equal(small[0].viewport.width, 390);
+  assert.equal(small[0].severity, 'strong');
+  assert.match(small[0].message, /^3 controls/);
+});

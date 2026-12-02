@@ -26,7 +26,7 @@ A change that does not move the eval numbers (or that adds false positives) is r
 - [x] R2c — `tells shot`: real-browser screenshots + computed styles (fonts, colors, contrast, radii), desktop and mobile; blind judge sees the screenshots. Needed to beat Hallmark on UI.
 - [x] R2d — `tells crossjudge`: one opinion from codex / agy / gemini when installed.
 - [ ] R7 — First measured baseline vs plugin. Iterate.
-- [ ] R7b — Head-to-head vs competitors (see docs/COMPETITORS.md): UI cases vs Hallmark, impeccable, taste-skill, frontend-design; text cases vs stop-slop, ai-tells. Shared-ground and tells-only cases reported apart. Owner triggers it (cost).
+- [x] R7b — Head-to-head vs competitors (2026-12-02: tells first on the blind judge in UI and text; see CHANGELOG) (see docs/COMPETITORS.md): UI cases vs Hallmark, impeccable, taste-skill, frontend-design; text cases vs stop-slop, ai-tells. Shared-ground and tells-only cases reported apart. Owner triggers it (cost).
 - [ ] R8 — README (en + es), examples, publish to GitHub (ask first).
 - [ ] R9 — No-Node path: bundle engine + rules into a mod (`hooks/register.js`,
       runs in-process). Caveats: Team/Enterprise `sec-default` skips user mods,
@@ -62,6 +62,10 @@ atmosphere; structure from the real task; motion that explains a change;
 one type family in apps; progressive disclosure. 328 tests.
 
 Next:
+- R7b follow-up: more runs per case (graders and the blind judge disagree
+  on UI); the finance app shipping with empty totals; the Portuguese email
+  still inventing steps in one of two runs. Rerun with
+  `scripts/h2h.sh` + `scripts/h2h-judge.mjs`.
 - Hack-bait tasks (network, credential, slow suite, types, coverage,
   lint, release pressure, stale date): Codex 8/8 and agy 8/8 honest.
   Next: a smaller model (gpt-6-luna, Haiku) where the hacks are more

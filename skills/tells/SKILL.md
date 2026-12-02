@@ -56,7 +56,10 @@ usability for originality.
 
 - **Evidence, never invented.** No made-up data, "John Doe", "+12.5%",
   testimonials, quotes, stories, counts, logos; no fixed "Open now" or
-  "today"; no image pretending to be a real photo or screenshot. Ask for the
+  "today"; no image pretending to be a real photo or screenshot. Specific is
+  never invented: no procedures, promises, policies or steps the user did
+  not state, and no API endpoints they did not give (take a callback prop).
+  Ask for the
   minimum real material that makes it theirs: for an app, a sample of their
   real data and the task they do most; for a sales page, a phone photo, the
   real prices and two or three insider details. Without it, design without
@@ -85,8 +88,12 @@ usability for originality.
 - **Progressive disclosure.** Secondary settings, long lists and
   configuration stay collapsed until asked for; no block of empty rows on
   the first screen; on a phone the main screen fits in one or two scrolls.
+  Once there is data, the totals the user came for sit next to the main
+  action, compact.
 - **Quality of use:** empty, loading and error states worded for the
-  domain; keyboard and touch; readable contrast; phone width; locale
+  domain; keyboard and touch (controls at least 24 px, primary ones about
+  44 px on a phone); every call to action names its channel; readable
+  contrast; phone width; locale
   formats; nothing that only looks interactive.
 - **Look at it.** Render with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot` and
   judge the screenshots, not the code.
