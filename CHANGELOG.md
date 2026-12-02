@@ -199,3 +199,16 @@ agenda's page flip and ink are what good motion looks like.
   judges can see, content-delay and reduced-motion checks. Motion-slop
   fixture: 3 strong + 3 weak; good-motion fixture: 0 findings.
 - Human false positives unchanged (0.035 strong per 10k words). Tests: 328.
+
+## Vague app requests with no data (2026-12-01)
+
+Haiku, 1 run per arm. Neither arm invented data in either case.
+
+| Case | Without | With tells | Seen in screenshots |
+|---|---|---|---|
+| habits-vague | 0.57 | 1.00 | without: three zero-value stat cards before any habit, default indigo; with: add a habit + the week grid, today from the real date |
+| finance-vague | 0.57 | 0.57 | without: blue header, four $0,00 KPI cards, empty chart, table with filters, horizontal overflow at 390 px, date shown as 02/12 at 23:17 local on 01/12 (UTC bug); with: no overflow, correct local date, a useful per-category budget, but still opens with zero totals |
+
+Standard updated: in apps the first screen is the most frequent action,
+never zero-valued metrics or empty charts before there is data; dates from
+local time, never UTC.
