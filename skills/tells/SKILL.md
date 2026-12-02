@@ -88,8 +88,8 @@ usability for originality.
 - **Progressive disclosure.** Secondary settings, long lists and
   configuration stay collapsed until asked for; no block of empty rows on
   the first screen; on a phone the main screen fits in one or two scrolls.
-  Once there is data, the totals the user came for sit next to the main
-  action, compact.
+  The totals the user came for sit beside the main action as one compact
+  line, real zeros included, never a row of big zero-valued cards.
 - **Quality of use:** empty, loading and error states worded for the
   domain; keyboard and touch (controls at least 24 px, primary ones about
   44 px on a phone); every call to action names its channel; readable

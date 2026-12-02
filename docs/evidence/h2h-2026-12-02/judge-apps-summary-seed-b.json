@@ -1,0 +1,394 @@
+{
+ "results": [
+  {
+   "case": "finance-vague",
+   "run": 4,
+   "key": {
+    "A": "ai-tells",
+    "B": "hallmark",
+    "C": "tells-before",
+    "D": "frontend-design",
+    "E": "tells-after",
+    "F": "impeccable",
+    "G": "none",
+    "H": "taste-skill"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "ai-tells",
+    "taste-skill",
+    "frontend-design",
+    "impeccable",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells-after": "Best balance of clear transaction entry, compact monthly totals, thoughtful mobile layout, and secondary controls tucked away.",
+    "tells-before": "Focused, readable, and compact on both screens, though dashes make the empty financial totals less explicit.",
+    "ai-tells": "Clear priorities, helpful storage and export guidance, and restrained styling, with excessive vertical spacing on mobile.",
+    "taste-skill": "Readable and coherent with an obvious main action, but stacked summary cards delay transaction entry on mobile.",
+    "frontend-design": "Useful budget controls and a compact form, but prominent data-management actions compete with everyday tasks.",
+    "impeccable": "Clear transaction form, but the oversized empty chart and stacked totals consume substantial mobile space.",
+    "hallmark": "Organized desktop presentation, but nine exposed budget inputs make the mobile experience unnecessarily long.",
+    "none": "Readable styling, but the month selector is separated from the totals it contextualizes and the empty chart dominates space."
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 1,
+   "key": {
+    "A": "frontend-design",
+    "B": "taste-skill",
+    "C": "none",
+    "D": "tells-before",
+    "E": "hallmark",
+    "F": "ai-tells",
+    "G": "impeccable",
+    "H": "tells-after"
+   },
+   "ranking": [
+    "tells-after",
+    "hallmark",
+    "tells-before",
+    "none",
+    "taste-skill",
+    "frontend-design",
+    "impeccable",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-after": "Best balances a clear transaction form, prominent amount entry, compact monthly totals, and secondary controls tucked into disclosures on both screen sizes.",
+    "hallmark": "Strong typography, welcoming language, and clear balance hierarchy create a polished experience, though the mobile layout requires considerable scrolling.",
+    "tells-before": "Clear selected states, readable fields, and a straightforward mobile layout make recording transactions easy, although the desktop form has unnecessary empty space.",
+    "none": "Compact desktop organization and collapsed budget editing keep the app manageable, but relying on placeholders for several form labels reduces clarity.",
+    "taste-skill": "Explicit form labels and useful transaction filters support usability, but the stretched desktop panels and crowded mobile width weaken the presentation.",
+    "frontend-design": "A concise dashboard adapts comfortably to mobile, but the transaction type controls lack a clear selected state and look visually disconnected.",
+    "impeccable": "Comprehensive organization is undermined by muted text contrast, cramped mobile filters, and an oversized budget section that dominates the page.",
+    "ai-tells": "The mobile description field visibly overflows its card and screen, while the desktop form also has cramped field spacing."
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 2,
+   "key": {
+    "A": "none",
+    "B": "impeccable",
+    "C": "taste-skill",
+    "D": "ai-tells",
+    "E": "hallmark",
+    "F": "tells-before",
+    "G": "tells-after",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "frontend-design",
+    "ai-tells",
+    "impeccable",
+    "tells-after",
+    "none",
+    "taste-skill",
+    "hallmark",
+    "tells-before"
+   ],
+   "notes": {
+    "frontend-design": "La jerarquía visual, la acción principal y la adaptación al teléfono están bien resueltas, con presupuestos y movimientos claramente organizados.",
+    "ai-tells": "Ofrece una interfaz sobria y legible que prioriza registrar movimientos y mantiene una buena distribución en el teléfono.",
+    "impeccable": "Resuelve lo esencial con claridad y consistencia, aunque el selector de mes ocupa un ancho excesivo en escritorio.",
+    "tells-after": "Es compacto y organiza bien las opciones secundarias, pero muestra Sueldo como categoría inicial de un gasto.",
+    "none": "Presenta información y controles útiles con claridad, pero inicia un gasto en la categoría Salario y alarga demasiado el resumen en móvil.",
+    "taste-skill": "Tiene una estructura completa, pero el gráfico vacío muestra etiquetas repetidas y los filtros quedan truncados en móvil.",
+    "hallmark": "La organización general es comprensible, pero el botón rojo sin texto visible deja una acción potencialmente destructiva sin identificar.",
+    "tells-before": "Parece incompleto: faltan el mes visible, las categorías, la moneda y los valores del resumen, lo que dificulta entender y usar la app."
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 3,
+   "key": {
+    "A": "tells-before",
+    "B": "impeccable",
+    "C": "ai-tells",
+    "D": "taste-skill",
+    "E": "tells-after",
+    "F": "frontend-design",
+    "G": "none",
+    "H": "hallmark"
+   },
+   "ranking": [
+    "tells-after",
+    "hallmark",
+    "none",
+    "impeccable",
+    "ai-tells",
+    "taste-skill",
+    "tells-before",
+    "frontend-design"
+   ],
+   "notes": {
+    "tells-after": "La presentación es coherente, funciona bien en móvil y mantiene el registro de movimientos como acción principal, con opciones secundarias plegadas.",
+    "hallmark": "Ofrece una jerarquía clara y una adaptación móvil cuidada, aunque los cuatro indicadores demoran el acceso al formulario.",
+    "none": "Presenta un conjunto útil y ordenado de controles, pero el formulario y los filtros generan una página móvil extensa.",
+    "impeccable": "Combina resumen, movimientos y presupuestos con claridad, aunque en móvil se observan desbordes y textos recortados.",
+    "ai-tells": "Es limpio y compacto, pero varios campos dependen de placeholders y los indicadores desperdician espacio en móvil.",
+    "taste-skill": "El escritorio está bien organizado, pero la cabecera desborda en móvil y los cuatro indicadores desplazan demasiado el formulario.",
+    "tells-before": "El formulario es claro y accesible en ambos tamaños, pero falta un resumen financiero que permita entender ingresos, gastos y saldo.",
+    "frontend-design": "La ausencia del mes, los indicadores y las categorías, junto con paneles vacíos sin explicación, hace que parezca incompleto."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 2,
+   "key": {
+    "A": "ai-tells",
+    "B": "none",
+    "C": "impeccable",
+    "D": "tells-after",
+    "E": "frontend-design",
+    "F": "taste-skill",
+    "G": "hallmark",
+    "H": "tells-before"
+   },
+   "ranking": [
+    "frontend-design",
+    "impeccable",
+    "tells-after",
+    "taste-skill",
+    "tells-before",
+    "none",
+    "hallmark",
+    "ai-tells"
+   ],
+   "notes": {
+    "frontend-design": "La composición más equilibrada: métricas compactas, acción clara y un formulario que se adapta muy bien al teléfono.",
+    "impeccable": "Organiza bien el progreso, la carga y la lista de hábitos, aunque usa más espacio y contenedores de los necesarios.",
+    "tells-after": "Ofrece una interfaz sencilla y una explicación inicial útil, con buen equilibrio entre información y acción.",
+    "taste-skill": "Presenta un diseño coherente y compacto en ambas pantallas, aunque algunos textos tienen poco contraste sobre el fondo oscuro.",
+    "tells-before": "La navegación semanal aporta contexto al seguimiento, pero ocupa espacio antes de que exista el primer hábito.",
+    "none": "Es claro en escritorio, pero las tres tarjetas apiladas desplazan demasiado la acción principal en el teléfono.",
+    "hallmark": "Resuelve con claridad la pantalla inicial, aunque muestra poca estructura para comunicar el seguimiento del progreso.",
+    "ai-tells": "Permite identificar fácilmente cómo agregar un hábito, pero es la propuesta más básica y menos desarrollada visualmente."
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 5,
+   "key": {
+    "A": "ai-tells",
+    "B": "tells-after",
+    "C": "hallmark",
+    "D": "taste-skill",
+    "E": "tells-before",
+    "F": "impeccable",
+    "G": "frontend-design",
+    "H": "none"
+   },
+   "ranking": [
+    "tells-before",
+    "ai-tells",
+    "none",
+    "frontend-design",
+    "taste-skill",
+    "hallmark",
+    "tells-after",
+    "impeccable"
+   ],
+   "notes": {
+    "tells-before": "La jerarquía del saldo, el formulario claro y la adaptación móvil cuidada ofrecen la experiencia más coherente y atractiva.",
+    "ai-tells": "Presenta las acciones esenciales con claridad y mantiene todos los controles dentro de la pantalla móvil.",
+    "none": "Es legible, ordenada y sólida en móvil, aunque la disposición resulta más extensa y ofrece menos herramientas visibles que A.",
+    "frontend-design": "Tiene buena adaptación móvil y controles claros, pero desaprovecha espacio en escritorio y presenta textos secundarios con poco contraste.",
+    "taste-skill": "Ofrece una jerarquía clara, pero varios campos desbordan el formulario en móvil y las acciones administrativas dominan el encabezado.",
+    "hallmark": "El escritorio está bien organizado, pero en móvil los campos y el botón principal sobresalen de la tarjeta y la tabla queda recortada.",
+    "tells-after": "Su diseño sobrio funciona bien en escritorio, pero el desbordamiento severo de categorías, campos y botón perjudica el uso móvil.",
+    "impeccable": "Los controles se solapan en escritorio y móvil, y el bloque de presupuestos alarga excesivamente la página y desplaza los movimientos."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 3,
+   "key": {
+    "A": "taste-skill",
+    "B": "impeccable",
+    "C": "tells-before",
+    "D": "none",
+    "E": "frontend-design",
+    "F": "hallmark",
+    "G": "tells-after",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "hallmark",
+    "tells-before",
+    "tells-after",
+    "frontend-design",
+    "ai-tells",
+    "taste-skill",
+    "impeccable",
+    "none"
+   ],
+   "notes": {
+    "hallmark": "Best balance of clear progress summaries, an obvious add action, and a compact layout that works well on mobile.",
+    "tells-before": "Strong hierarchy and compact mobile statistics make this easy to scan, with helpful empty-state guidance.",
+    "tells-after": "A clean, efficient layout keeps progress and habit creation immediately accessible on both screen sizes.",
+    "frontend-design": "Clear summaries and an inviting empty state work well, though stacking every statistic makes mobile unnecessarily tall.",
+    "ai-tells": "Simple and readable with a prominent add action, but the empty screen communicates little about habit tracking.",
+    "taste-skill": "Clear desktop organization is undermined by the weekly table header overflowing its card on mobile.",
+    "impeccable": "The add action is accessible, but instructions about absent circles and squares make the empty state confusing.",
+    "none": "The oversized stack of zero-value statistics pushes habit creation far down the mobile page and crowds the week navigation."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 1,
+   "key": {
+    "A": "frontend-design",
+    "B": "hallmark",
+    "C": "none",
+    "D": "ai-tells",
+    "E": "tells-after",
+    "F": "impeccable",
+    "G": "taste-skill",
+    "H": "tells-before"
+   },
+   "ranking": [
+    "none",
+    "hallmark",
+    "impeccable",
+    "taste-skill",
+    "frontend-design",
+    "tells-before",
+    "tells-after",
+    "ai-tells"
+   ],
+   "notes": {
+    "none": "Best overall hierarchy, with habit creation first and a compact summary that stays useful on mobile.",
+    "hallmark": "The warm palette, readable typography, and clear primary action make it inviting, though mobile statistics occupy substantial space.",
+    "impeccable": "Clear and consistent across screen sizes, but stacking all three statistics delays the main action on mobile.",
+    "taste-skill": "Balanced desktop layout and clear controls, with a mobile layout that gives excessive space to empty statistics.",
+    "frontend-design": "Offers useful categorization and filters, but the uneven mobile statistics grid and extra containers make it feel cluttered.",
+    "tells-before": "Compact and focused on weekly tracking, though the crowded mobile header gives navigation disproportionate prominence.",
+    "tells-after": "Straightforward and compact, but weak visual hierarchy and a narrow desktop layout make it feel less polished.",
+    "ai-tells": "The add action is clear, but the sparse presentation provides the least visible support for tracking progress."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 5,
+   "key": {
+    "A": "hallmark",
+    "B": "ai-tells",
+    "C": "frontend-design",
+    "D": "taste-skill",
+    "E": "tells-before",
+    "F": "none",
+    "G": "impeccable",
+    "H": "tells-after"
+   },
+   "ranking": [
+    "frontend-design",
+    "none",
+    "taste-skill",
+    "impeccable",
+    "tells-after",
+    "tells-before",
+    "ai-tells",
+    "hallmark"
+   ],
+   "notes": {
+    "frontend-design": "La composición más equilibrada combina métricas claras, filtros y una adaptación prolija al teléfono.",
+    "none": "Ofrece una jerarquía clara y seguimiento semanal, aunque en móvil las métricas ocupan demasiado espacio y el selector de color carece de etiqueta.",
+    "taste-skill": "Tiene buena legibilidad y una acción principal destacada, pero la distribución móvil deja una tarjeta de métricas aislada.",
+    "impeccable": "Es claro y consistente, aunque repite el progreso diario y deja un hueco innecesario entre las métricas en móvil.",
+    "tells-after": "Presenta lo esencial de forma compacta y adapta muy bien el encabezado al teléfono, aunque el estado vacío tiene poca estructura visual.",
+    "tells-before": "Es sencillo y mantiene una buena composición móvil, pero el contador y la barra de progreso necesitan una etiqueta que explique qué representan.",
+    "ai-tells": "La acción de agregar es evidente y funciona visualmente en ambos tamaños, pero el estado inicial comunica muy poco sobre el seguimiento de hábitos.",
+    "hallmark": "La vista semanal aporta contexto útil, pero en móvil el botón Agregar desborda el contenedor y la fila de días queda demasiado apretada."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 4,
+   "key": {
+    "A": "hallmark",
+    "B": "frontend-design",
+    "C": "tells-before",
+    "D": "impeccable",
+    "E": "taste-skill",
+    "F": "none",
+    "G": "tells-after",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "tells-after",
+    "none",
+    "hallmark",
+    "taste-skill",
+    "tells-before",
+    "impeccable",
+    "ai-tells",
+    "frontend-design"
+   ],
+   "notes": {
+    "tells-after": "Combina una acción principal clara, seguimiento semanal con fechas y una adaptación móvil compacta que aprovecha bien el espacio.",
+    "none": "Ofrece una jerarquía clara y el formulario móvil mejor resuelto, aunque dedica bastante espacio a paneles vacíos.",
+    "hallmark": "Presenta un resumen y seguimiento semanal bien organizados, pero el campo para agregar hábitos queda estrecho en el teléfono.",
+    "taste-skill": "Hace visible la creación de hábitos y el progreso, pero la distribución móvil deja un hueco innecesario entre las estadísticas.",
+    "tells-before": "Es claro, amable y directo para empezar, aunque muestra menos posibilidades de seguimiento que las propuestas mejor clasificadas.",
+    "impeccable": "Mantiene una interfaz compacta y legible en ambos tamaños, pero el indicador de progreso resulta ambiguo y la presentación aporta poca orientación.",
+    "ai-tells": "La acción principal es evidente, pero las estadísticas apiladas ocupan demasiado espacio móvil antes de llegar a los hábitos.",
+    "frontend-design": "Permite identificar rápidamente cómo agregar un hábito, pero el estado vacío ofrece muy poca estructura visible para el seguimiento."
+   }
+  }
+ ],
+ "table": [
+  {
+   "arm": "tells-after",
+   "judged": 10,
+   "meanRelativeRank": 0.412,
+   "firstPlaces": 4
+  },
+  {
+   "arm": "none",
+   "judged": 10,
+   "meanRelativeRank": 0.525,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "frontend-design",
+   "judged": 10,
+   "meanRelativeRank": 0.537,
+   "firstPlaces": 3
+  },
+  {
+   "arm": "tells-before",
+   "judged": 10,
+   "meanRelativeRank": 0.563,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "hallmark",
+   "judged": 10,
+   "meanRelativeRank": 0.563,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "taste-skill",
+   "judged": 10,
+   "meanRelativeRank": 0.588,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "impeccable",
+   "judged": 10,
+   "meanRelativeRank": 0.625,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "ai-tells",
+   "judged": 10,
+   "meanRelativeRank": 0.688,
+   "firstPlaces": 0
+  }
+ ]
+}

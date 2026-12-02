@@ -12,6 +12,8 @@ ARMS="$1"; OUT="$2"; TAG="$3"; shift 3
 RUNS="${H2H_RUNS:-2}"
 # Number new runs after existing ones (H2H_RUN_OFFSET=2 writes run-3, run-4...) to add runs later.
 OFFSET="${H2H_RUN_OFFSET:-0}"
+# Optional case filter, a glob passed to --case (H2H_CASE="*-vague").
+CASEARG=(); [[ -n "${H2H_CASE:-}" ]] && CASEARG=(--case "$H2H_CASE")
 mkdir -p "$OUT"
 for arm in "$@"; do
   if [[ "$arm" == tells ]]; then target="$ROOT"; evdir=(); ablation=with-without
@@ -21,7 +23,7 @@ for arm in "$@"; do
     (cd "$ROOT/evals" && find . -mindepth 1 -maxdepth 1 ! -name results -exec cp -r {} "$target/tells-evals/" \;)
   fi
   echo "[arm] $arm"
-  claude plugin eval "$target" "${evdir[@]}" --ablation "$ablation" --tag "$TAG" --model haiku \
+  claude plugin eval "$target" "${evdir[@]}" "${CASEARG[@]}" --ablation "$ablation" --tag "$TAG" --model haiku \
     --runs "$RUNS" -j 4 --allow-tools Bash Write Edit --trust-plugin --keep-temp --no-publish \
     --json "$OUT/$arm-$TAG-from$OFFSET.json" > "$OUT/$arm-$TAG-from$OFFSET.log" 2>&1
   echo "[exit $?] $arm"
