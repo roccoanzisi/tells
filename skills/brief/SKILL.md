@@ -1,6 +1,6 @@
 ---
 name: brief
-description: Anchor a project in real specifics before anything is designed or written, so the result cannot be mistaken for any other project. Writes .tells/brief.md (audience, real material, real-world referent, voice, anti-references, one signature) which tells then loads every session. Use when starting a new site, app, UI, document, README, post or campaign, when the user asks for something "not generic", or when tells reminds you there is no brief.
+description: Anchor a project in real specifics before anything is designed or written, so the result cannot be mistaken for any other project. Works for apps, tools, dashboards, games, sites, documents and campaigns. Writes .tells/brief.md (audience, real material, real-world referent, voice, anti-references, one signature) which tells then loads every session. Use when starting a new site, app, UI, document, README, post or campaign, when the user asks for something "not generic", or when tells reminds you there is no brief.
 argument-hint: "[what is being made]"
 ---
 
@@ -23,14 +23,17 @@ which past projects this one could be confused with.
 One message, numbered, skippable. Never ask what the repo already answers.
 
 > Before I build, a few things so this does not come out generic:
-> 1. **Who** is it for, and what are they trying to get done when they arrive?
+> 1. **Who** is it for, and what do they do most often with it (the one task
+>    that must be fastest)?
 > 2. **Real material**: what do we actually have? The minimum that makes it
->    yours: a phone photo of the storefront, counter or product (no need to
->    be professional), the current price list or menu, and two or three
->    details only someone who works there would tell. Also names, numbers,
->    quotes with who said them. I will not invent any of these.
-> 3. **Referent**: what real-world thing is this like? (a paper agenda, a
->    workshop bench, a cinema marquee, a lab notebook, a train timetable)
+>    yours. For an app or tool: a sample of the real data it will handle
+>    (a few rows, a screenshot of the spreadsheet or paper it replaces). For
+>    a business or sales page: a phone photo of the place or product, the
+>    current prices, and two or three details only an insider would tell.
+>    I will not invent any of these.
+> 3. **Referent**: what real-world thing or routine does it replace or
+>    resemble? (a paper agenda, a ledger, a lab notebook, a train timetable,
+>    a scoreboard, ordering at a counter)
 > 4. **Not like**: what should it never look or sound like? A competitor, a
 >    style you are tired of.
 > 5. **Voice**: how does the person or company really talk? Paste a message

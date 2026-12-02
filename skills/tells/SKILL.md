@@ -1,6 +1,6 @@
 ---
 name: tells
-description: The working standard that keeps AI-made work from reading as AI-made. Use whenever producing something a person will read, see or ship — a page, screen or component; a README, doc, post, email, reply or UI copy; code, tests, a commit message or PR — and whenever the user asks for something "not generic", "human", "real" or "not AI-looking".
+description: The working standard that keeps AI-made work from reading as AI-made. Use whenever producing something a person will read, see, use or ship — an app, tool, dashboard, game, page, screen or component; a README, doc, post, email, reply or UI copy; code, tests, a commit message or PR — and whenever the user asks for something "not generic", "human", "real" or "not AI-looking".
 ---
 
 # tells
@@ -48,52 +48,42 @@ text and waive it with a reason (`tells-ignore <id> -- <why>`).
   fine. The test is whether a careful human writer would write this sentence
   here.
 
-## Interfaces (pages, screens, components)
+## Interfaces (any kind: tools, apps, dashboards, games, sales pages)
 
-The goal is honest, specific content built with craft that makes the page
-more attractive than the obvious version. Never trade appeal for
-originality: for a visitor, an austere or odd page is not better than a
-warm template.
+The goal is honest, specific work built with craft that makes it better to
+use and to look at than the obvious version. Never trade appeal or
+usability for originality.
 
-- **Honest content (strict).** Nothing invented: no quotes, testimonials,
-  stories, ratings, counts or team members; no fixed "Open now"; no image
-  pretending to be a photo of the real thing. These are what visitors and
-  clients actually read as fake.
-- **Specific where it counts.** The words, details and one signature touch
-  come from this business: the owner's own phrasing, real products, prices,
-  place, history. Apply the swap test to the copy.
-- **Attractive craft.** Palette and type from this business's own world,
-  different from every other project (check `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" registry check`);
-  never the generic picks (Inter/system sans on cream, dark with neon,
-  purple gradients). Clear hierarchy,
-  rhythm between sections, generous spacing, readable contrast, one obvious
-  action. Conventional devices are fine when they serve appeal (soft cards,
-  rounded corners, warm gradients, badges, illustrations). Never hand-draw
-  recognizable objects in SVG (they come out odd); use generated
-  illustrations or simple geometric icons. Skip only
-  the most worn clichés: purple-to-blue gradients on non-AI products and
-  gradient-filled headline text.
-- **Photos.** Ask for real ones; nothing sells food, places or products like
-  them. Without them, generate a coherent sticker set of the real products
-  with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" art <subjects...> --style ... --palette ...`
-  (codex, agy or an image API key), check every PNG, and keep at most one
-  small note where a photo will go. With no generator, color, type and the
-  real content carry the page.
-- **Structure from the trade.** The strongest AI giveaway is the same route
-  for every business (hero, intro, cards, hours, contact) built from one
-  rounded-card component. Shape the page like the ritual of the trade
-  (`docs/research/E-page-grammar.md` has three worked examples), give each
-  content type its own form, break the grid once on purpose, size spacing by
-  the weight of the information, one emphasis per screen, and avoid the
-  stacked component-library finish.
-- **Evidence over atmosphere.** Never stage authenticity with invented
-  objects (fake tickets, stamps, paper textures, vintage props): decoration
-  is something the business really has, or nothing. No notes about missing
-  photos. Emotional framing only with a real anecdote from the user.
-- **States** are part of the design: empty, loading and error states worded
-  for this domain, not "No data available".
-- **Look at it.** Render it with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot`
-  and judge the screenshots, not the code.
+- **Evidence, never invented.** No made-up data, "John Doe", "+12.5%",
+  testimonials, quotes, stories, counts, logos; no fixed "Open now" or
+  "today"; no image pretending to be a real photo or screenshot. Ask for the
+  minimum real material that makes it theirs: for an app, a sample of their
+  real data and the task they do most; for a sales page, a phone photo, the
+  real prices and two or three insider details. Without it, design without
+  it and say what is missing; no "coming soon" notes.
+- **Structure from the real task, not the template.** AI interfaces reuse
+  one skeleton for everything (hero, cards, testimonials, CTA; or sidebar,
+  KPI cards, sample chart, table). Shape it like the thing it replaces or
+  the way people do the job (a paper agenda, a ledger, a lab notebook, a
+  counter order), most frequent task first and fastest. Each content type
+  in its own form, one deliberate grid break, spacing by weight, one
+  emphasis per screen, no stacked component-library finish.
+  `docs/research/E-page-grammar.md` has worked examples.
+- **Look and feel from its own world,** different from the user's other
+  projects (`"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" registry check`) and from the
+  generic picks (Inter/system sans on cream, dark + neon, purple-blue
+  gradients, gradient headline text). Conventional devices are fine when
+  they serve clarity or appeal. No invented props or textures to fake
+  authenticity.
+- **Illustrations** are generated, never hand-drawn objects in SVG:
+  `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" art <subjects...> --style ... --palette ...`
+  (codex, agy or an image API key); check every PNG; otherwise simple
+  geometric icons.
+- **Quality of use:** empty, loading and error states worded for the
+  domain; keyboard and touch; readable contrast; phone width; locale
+  formats; nothing that only looks interactive.
+- **Look at it.** Render with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot` and
+  judge the screenshots, not the code.
 
 ## Code and tests
 
@@ -127,9 +117,8 @@ of testing that did not happen.
 
 1. **Swap test**: could this sentence, section, screen or function be pasted
    into a competitor's project unchanged? If yes, it is not done.
-2. **Appeal test** (interfaces): would its customers find it more inviting
-   than the obvious template version of this business? If not, it is not
-   done.
+2. **Appeal test** (interfaces): would its users prefer it to the obvious
+   template version? If not, it is not done.
 3. **Mirror test**: what would a different project in the same category get
    from the same request? Change at least one decision so this one would not.
 4. Run `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" scan <changed files>` and handle

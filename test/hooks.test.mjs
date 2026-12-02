@@ -196,3 +196,12 @@ test('a finished interface is registered and the next UI prompt elsewhere hears 
   assert.ok(out.includes('tells registry'));
   assert.ok(/inter/i.test(out));
 });
+
+test('intent detection works for any kind of interface and for accented imperatives', async () => {
+  const { classify } = await import('../lib/floors.mjs');
+  for (const prompt of ['creá un juego de memoria', 'diseñá un dashboard', 'armá una app de gastos', 'haceme una calculadora de recetas', 'build a habit tracker PWA', 'crie um aplicativo de tarefas', 'quiero una herramienta para convertir unidades']) {
+    assert.ok(classify(prompt).includes('ui'), prompt);
+  }
+  assert.deepEqual(classify('Explain the queue.'), []);
+  assert.ok(classify('escribí un post para el blog').includes('prose'));
+});
