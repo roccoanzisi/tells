@@ -1,0 +1,224 @@
+{
+ "results": [
+  {
+   "case": "recipe-scaler",
+   "run": 3,
+   "key": {
+    "A": "impeccable",
+    "B": "taste-skill",
+    "C": "ai-tells",
+    "D": "frontend-design",
+    "E": "tells-before",
+    "F": "tells-after",
+    "G": "hallmark",
+    "H": "none"
+   },
+   "ranking": [
+    "frontend-design",
+    "none",
+    "tells-after",
+    "tells-before",
+    "taste-skill",
+    "impeccable",
+    "hallmark",
+    "ai-tells"
+   ],
+   "notes": {
+    "frontend-design": "Large controls, readable quantities, and explicit ingredient checkboxes make it especially practical on a phone with dirty hands.",
+    "none": "Generous touch targets and tappable ingredient rows suit kitchen use, though secondary text is somewhat muted.",
+    "tells-after": "Clear dough and filling groups, prominent quantity controls, and batch shortcuts make the recipe easy to follow.",
+    "tells-before": "Excellent hierarchy and ingredient grouping create a polished mobile experience, although presets precede the custom quantity control.",
+    "taste-skill": "Large text, spacious controls, and fully written spoon measures support easy reading, but the reset requires scrolling through the recipe.",
+    "impeccable": "Strong contrast and large controls work well on mobile, but the layout wastes space and omits the instruction to dissolve salt in the water.",
+    "hallmark": "Compact and readable with strong quantity controls, but ingredient text is smaller and the salt-in-water detail is missing.",
+    "ai-tells": "The mobile layout is usable, but cramped number-unit spacing and an excessively stretched desktop layout weaken readability."
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 2,
+   "key": {
+    "A": "tells-before",
+    "B": "tells-after",
+    "C": "none",
+    "D": "impeccable",
+    "E": "frontend-design",
+    "F": "ai-tells",
+    "G": "taste-skill",
+    "H": "hallmark"
+   },
+   "ranking": [
+    "ai-tells",
+    "tells-before",
+    "tells-after",
+    "impeccable",
+    "hallmark",
+    "frontend-design",
+    "none",
+    "taste-skill"
+   ],
+   "notes": {
+    "ai-tells": "Los controles grandes, los seis atajos bien distribuidos y la indicación de tachar ingredientes responden especialmente bien al uso con manos sucias.",
+    "tells-before": "Ofrece excelente legibilidad y controles amplios, aunque los atajos por tandas quedan menos claros al partirse en dos líneas en el celular.",
+    "tells-after": "La lista con casillas hace evidente cómo registrar ingredientes usados, pero el atajo de 48 queda aislado en otra fila en móvil.",
+    "impeccable": "La separación entre masa y relleno facilita cocinar y la pantalla es compacta, aunque las unidades abreviadas exigen algo más de interpretación.",
+    "hallmark": "Tiene cantidades muy legibles y botones cómodos, pero dedica bastante espacio a acciones y textos redundantes al pie.",
+    "frontend-design": "Es clara y mantiene todos los atajos en una fila, aunque las tarjetas individuales alargan la lista y el redondeo agrega aproximaciones.",
+    "none": "Presenta fielmente los ingredientes con controles amplios, pero repite información sobre rendimiento y multiplicación que ocupa espacio en el celular.",
+    "taste-skill": "La receta se lee bien, pero los atajos envueltos y las unidades pequeñas y grises debilitan la claridad durante el uso en la cocina."
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 4,
+   "key": {
+    "A": "none",
+    "B": "hallmark",
+    "C": "frontend-design",
+    "D": "tells-after",
+    "E": "taste-skill",
+    "F": "tells-before",
+    "G": "ai-tells",
+    "H": "impeccable"
+   },
+   "ranking": [
+    "ai-tells",
+    "frontend-design",
+    "none",
+    "hallmark",
+    "tells-before",
+    "tells-after",
+    "impeccable",
+    "taste-skill"
+   ],
+   "notes": {
+    "ai-tells": "Combina controles grandes, selección visible y separación entre masa y relleno con una lectura cómoda en el celular.",
+    "frontend-design": "Ofrece una interfaz compacta y bien agrupada, con cantidades claras y el factor de escala visible.",
+    "none": "Prioriza botones enormes y texto muy legible para cocinar con las manos sucias, aunque no distingue masa y relleno.",
+    "hallmark": "Organiza bien los ingredientes y ofrece controles amplios, pero los atajos no muestran cuál está seleccionado.",
+    "tells-before": "Los atajos por docenas son prácticos, aunque ocupan tres filas en el celular y las unidades abreviadas requieren más interpretación.",
+    "tells-after": "Destaca claramente las cantidades, pero repetir la receta base en cada ingrediente agrega ruido y provoca saltos de línea en el celular.",
+    "impeccable": "Tiene controles cómodos, pero la columna de cantidades base recarga innecesariamente la lista en una pantalla pequeña.",
+    "taste-skill": "Los atajos quedan parcialmente ocultos en el celular y el diseño se estira demasiado en escritorio, separando los ingredientes de sus cantidades."
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 1,
+   "key": {
+    "A": "hallmark",
+    "B": "frontend-design",
+    "C": "taste-skill",
+    "D": "ai-tells",
+    "E": "tells-after",
+    "F": "none",
+    "G": "impeccable",
+    "H": "tells-before"
+   },
+   "ranking": [
+    "ai-tells",
+    "none",
+    "hallmark",
+    "tells-after",
+    "impeccable",
+    "frontend-design",
+    "tells-before",
+    "taste-skill"
+   ],
+   "notes": {
+    "ai-tells": "Combina controles grandes, cantidades legibles y marcado de ingredientes con una acción para desmarcar todo, especialmente útil al cocinar con el celular.",
+    "none": "Ofrece botones amplios, excelente legibilidad y un regreso claro a la receta original.",
+    "hallmark": "Presenta controles cómodos y una lista clara para la cantidad elegida, aunque el redondeo de huevos y cebollas modifica las proporciones exactas.",
+    "tells-after": "Tiene una presentación compacta y cuidada, pero anuncia redondeos sin explicar cómo afectan las cantidades.",
+    "impeccable": "Es legible y cómodo para tocar, aunque el encabezado queda desconectado del contenido en escritorio y falta indicar claramente el factor actual.",
+    "frontend-design": "Resuelve la interfaz con claridad, pero desperdicia espacio debajo de los controles y ofrece menos contexto junto a los ingredientes.",
+    "tells-before": "La separación entre masa y relleno ayuda a cocinar, pero los botones de cantidades quedan desequilibrados en móvil, con el 48 aislado.",
+    "taste-skill": "La repetición de cantidades base recarga la lista y los nombres repetidos junto a las cantidades generan filas apretadas en móvil."
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 5,
+   "key": {
+    "A": "taste-skill",
+    "B": "hallmark",
+    "C": "impeccable",
+    "D": "none",
+    "E": "tells-before",
+    "F": "ai-tells",
+    "G": "tells-after",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "hallmark",
+    "taste-skill",
+    "tells-before",
+    "ai-tells",
+    "none",
+    "tells-after",
+    "impeccable",
+    "frontend-design"
+   ],
+   "notes": {
+    "hallmark": "Large controls, readable quantities, and ingredient checkboxes make this the strongest fit for cooking on a phone with dirty hands.",
+    "taste-skill": "Clear quantity emphasis, generous controls, and a compact ingredient checklist support kitchen use, though some units are abbreviated.",
+    "tells-before": "Separating dough and filling creates the clearest recipe structure, with a polished mobile layout, but quantities and controls are smaller.",
+    "ai-tells": "Large quantities and useful dough-and-filling grouping make it easy to scan, though the preset layout and wrapping are less tidy.",
+    "none": "Readable ingredients and prominent controls work well on mobile, but stacked units increase scrolling and there is no visible ingredient checklist.",
+    "tells-after": "The compact layout offers excellent scanning and clear controls, but provides less cooking guidance and no half-batch shortcut.",
+    "impeccable": "Strong controls and readable quantities are undermined by repeating every base amount, adding clutter without helping at the displayed setting.",
+    "frontend-design": "Prominent quantities help readability, but repeated base amounts and separate cards make the recipe unnecessarily long to navigate while cooking."
+   }
+  }
+ ],
+ "table": [
+  {
+   "arm": "ai-tells",
+   "judged": 5,
+   "meanRelativeRank": 0.375,
+   "firstPlaces": 3
+  },
+  {
+   "arm": "none",
+   "judged": 5,
+   "meanRelativeRank": 0.475,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "hallmark",
+   "judged": 5,
+   "meanRelativeRank": 0.5,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "tells-before",
+   "judged": 5,
+   "meanRelativeRank": 0.525,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "tells-after",
+   "judged": 5,
+   "meanRelativeRank": 0.55,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "frontend-design",
+   "judged": 5,
+   "meanRelativeRank": 0.575,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "impeccable",
+   "judged": 5,
+   "meanRelativeRank": 0.725,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "taste-skill",
+   "judged": 5,
+   "meanRelativeRank": 0.775,
+   "firstPlaces": 0
+  }
+ ]
+}

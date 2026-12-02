@@ -63,8 +63,9 @@ one type family in apps; progressive disclosure. 328 tests.
 
 Next:
 - Apps: the compact summary fixed finance and habits (above Hallmark 8
-  of 20 to 13 of 20). Still open: the recipe scaler (presets in a unit the
-  user does not think in, 1-4 vs Hallmark) and the gym dashboard (2-3).
+  of 20 to 13 of 20). The recipe scaler is noise (a presets
+  floor moved nothing; the judge agrees with itself least there). Still
+  open: the gym dashboard (2-3 vs Hallmark).
   Rerun the full UI set after the next change to update the overall
   lead (tells 2.80 vs Hallmark 3.38). Tools: `scripts/h2h.sh`
   (H2H_CASE, H2H_RUN_OFFSET), `scripts/h2h-judge.mjs --seed`,

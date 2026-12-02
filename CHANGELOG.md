@@ -498,3 +498,15 @@ two lines on a phone (the judge named one in the recipe scaler). It fired
 on 1 of 35 tells pages and 2 of 35 for Hallmark and for no plugin: it does
 not separate tells from the rivals.
 
+Also measured and not kept: presets in the user's own unit (12, 24, 36
+empanadas, not "2 batches"), one or two even rows on a phone, the value
+read at a glance biggest on its line. The recipe scaler is where tells
+lost most to Hallmark (1-4), and the judge's notes named these three
+faults in several runs. Rerun five times and judged blind twice: mean rank
+4.50 before and 4.50 after (of 8), above Hallmark 3 of 10 before and 4 of
+10 after, graders 0.74 both. The judge disagrees with itself most on this
+case (same winner in 2 of 5 reshuffles, Kendall tau 0.54), and the new
+faults it named were scattered (rounding notes, the base recipe repeated
+on every row, no half batch). The recipe scaler is a noisy case, not a
+pattern in tells. Floor reverted.
+
