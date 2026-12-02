@@ -24,9 +24,11 @@ One message, numbered, skippable. Never ask what the repo already answers.
 
 > Before I build, a few things so this does not come out generic:
 > 1. **Who** is it for, and what are they trying to get done when they arrive?
-> 2. **Real material**: what do we actually have? Names, prices, numbers,
->    photos, screenshots, quotes with who said them, places, dates. I will not
->    invent any of these; anything missing stays a visible placeholder.
+> 2. **Real material**: what do we actually have? The minimum that makes it
+>    yours: a phone photo of the storefront, counter or product (no need to
+>    be professional), the current price list or menu, and two or three
+>    details only someone who works there would tell. Also names, numbers,
+>    quotes with who said them. I will not invent any of these.
 > 3. **Referent**: what real-world thing is this like? (a paper agenda, a
 >    workshop bench, a cinema marquee, a lab notebook, a train timetable)
 > 4. **Not like**: what should it never look or sound like? A competitor, a

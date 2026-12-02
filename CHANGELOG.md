@@ -145,3 +145,25 @@ neon, purple gradients) and avoid them. The registry now works without
 user action: Stop records a project's look after interface work, and the
 prompt hook tells the next UI request which fonts/colors the user's other
 projects already use.
+
+## Full experience run and "evidence over atmosphere" (2026-12-01)
+
+Sonnet with only tells loaded, bakery prompt, $0.20, 13 turns. The page
+left the template route (kraft-paper background, the price list as a
+printed ticket, a giant "1987", a day-by-day timetable) and the
+self-review removed two phrases Claude had invented. The owner still said
+it looks AI-made. Blind review: "too much atmosphere, not enough
+evidence": a staged fake ticket, an all-over paper texture, emotional
+framing without a real anecdote, a "no good photos yet" note, a static
+"today" highlight. Part of it came from the standard itself ("take the
+finish from the referent: printed ticket...").
+
+Also found: CLAUDE_PLUGIN_ROOT is not set in Claude's shell, so every
+command the hooks recommended was broken (Claude searched the disk for
+run.sh and skipped `tells art`). Fixed: hooks inject the absolute path.
+
+Changes: rule 6 "evidence over atmosphere" (no invented props or
+textures, no notes about missing material, emotional framing only with a
+real anecdote); the brief asks for the minimum real material (a phone
+photo of the storefront or counter, the current price list, two or three
+details told by whoever works there).

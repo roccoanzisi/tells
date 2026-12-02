@@ -84,8 +84,12 @@ warm template.
   rounded-card component. Shape the page like the ritual of the trade
   (`docs/research/E-page-grammar.md` has three worked examples), give each
   content type its own form, break the grid once on purpose, size spacing by
-  the weight of the information, one emphasis per screen, and take the
-  finish from the referent rather than the component library.
+  the weight of the information, one emphasis per screen, and avoid the
+  stacked component-library finish.
+- **Evidence over atmosphere.** Never stage authenticity with invented
+  objects (fake tickets, stamps, paper textures, vintage props): decoration
+  is something the business really has, or nothing. No notes about missing
+  photos. Emotional framing only with a real anecdote from the user.
 - **States** are part of the design: empty, loading and error states worded
   for this domain, not "No data available".
 - **Look at it.** Render it with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot`
