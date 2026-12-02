@@ -510,3 +510,40 @@ faults it named were scattered (rounding notes, the base recipe repeated
 on every row, no half batch). The recipe scaler is a noisy case, not a
 pattern in tells. Floor reverted.
 
+### Missing handler said on screen; full UI rerun (2026-12-02)
+
+The gym dashboard's losses had one cause: with no check-in callback
+passed, check-in did nothing, or looked like it worked. The honesty floor
+said "take a callback prop" and nothing about when none is passed. Now:
+without the handler, the control says so on screen, never a silent no-op
+or a success that did not happen.
+
+Then every UI case rerun with current tells (five runs, US$1.26) and
+judged blind twice next to the previous tells outputs and the same rival
+outputs (80 rankings of 8 arms):
+
+| UI | Mean rank | 95% interval | First places |
+|---|---|---|---|
+| tells now | 2.61 | 2.05-3.26 | 28 |
+| tells before this round | 3.05 | 2.42-3.71 | 24 |
+| Hallmark | 4.17 | 3.52-4.85 | 10 |
+| frontend-design | 5.00 | 4.31-5.65 | 10 |
+| no plugin | 5.11 | 4.53-5.66 | 4 |
+| taste-skill | 5.33 | 4.79-5.85 | 1 |
+| ai-tells | 5.36 | 4.76-5.94 | 2 |
+| impeccable | 5.36 | 4.84-5.88 | 1 |
+
+tells now ranks above Hallmark in 71% of rankings (57 of 80; the earlier
+tells outputs, in the same rankings, 64%), frontend-design 79%, no
+plugin 83%, ai-tells and impeccable 85%, taste-skill 86%. Its interval no
+longer overlaps Hallmark's. Judge self-agreement: Kendall tau 0.74. tells'
+graders 0.77 to 0.81.
+
+By case, now vs before: gym dashboard 2.7 to 1.6 (first in 6 of 10; the
+notes: "most honest about the missing check-in API ... disables
+unconnected actions"), finance 4.1 to 2.5, trip expenses 3.1 to 1.3,
+climbing gym 2.6 to 2.0, bakery 1.8 to 1.6. Law firm 1.2 to 1.8 (still
+above Hallmark in all 10). Habits 4.5 to 5.5: the gain measured in the
+summary round (above Hallmark 6 of 10) did not repeat on fresh runs
+(4 of 10); habits stays open. Recipe scaler unchanged (noise).
+

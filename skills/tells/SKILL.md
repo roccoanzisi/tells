@@ -58,7 +58,8 @@ usability for originality.
   testimonials, quotes, stories, counts, logos; no fixed "Open now" or
   "today"; no image pretending to be a real photo or screenshot. Specific is
   never invented: no procedures, promises, policies or steps the user did
-  not state, and no API endpoints they did not give (take a callback prop).
+  not state, and no API endpoints they did not give (take a callback prop;
+  without one, the control says so on screen, never a silent no-op).
   Ask for the
   minimum real material that makes it theirs: for an app, a sample of their
   real data and the task they do most; for a sales page, a phone photo, the

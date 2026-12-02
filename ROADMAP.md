@@ -64,8 +64,11 @@ one type family in apps; progressive disclosure. 328 tests.
 Next:
 - Apps: the compact summary fixed finance and habits (above Hallmark 8
   of 20 to 13 of 20). The recipe scaler is noise (a presets
-  floor moved nothing; the judge agrees with itself least there). Still
-  open: the gym dashboard (2-3 vs Hallmark).
+  floor moved nothing; the judge agrees with itself least there). The gym
+  dashboard is fixed (missing handler said on screen). Still open: the
+  habits app (gain did not repeat on fresh runs, 4 of 10 above Hallmark).
+  Current UI standing: tells 2.61, Hallmark 4.17 (of 8; 71% head to
+  head), intervals apart.
   Rerun the full UI set after the next change to update the overall
   lead (tells 2.80 vs Hallmark 3.38). Tools: `scripts/h2h.sh`
   (H2H_CASE, H2H_RUN_OFFSET), `scripts/h2h-judge.mjs --seed`,
