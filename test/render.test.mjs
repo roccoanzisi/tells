@@ -73,8 +73,10 @@ test('shot reports styles skipped on runtimes without global WebSocket', async t
   const original = globalThis.WebSocket;
   try {
     globalThis.WebSocket = undefined;
-    const result = await shot({ target: fixture('clean'), out: temp(t), sizes: parseSizes('390x844') });
+    const result = await shot({ target: fixture('clean'), out: temp(t), sizes: parseSizes('390x844'), motion: true });
     assert.match(result.notes.join(' '), /Computed styles were skipped/);
+    assert.match(result.notes.join(' '), /Motion was skipped/);
+    assert.equal(result.motion, undefined);
     assert.deepEqual(fs.readFileSync(result.screenshots[0]).subarray(0, 8), signature);
     assert.deepEqual(result.report, []);
   } finally { globalThis.WebSocket = original; }

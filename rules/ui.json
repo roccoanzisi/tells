@@ -393,59 +393,6 @@
     }
   },
   {
-    "id": "ui.class.transitionAll",
-    "domain": "ui",
-    "langs": [
-      "*"
-    ],
-    "scope": [
-      "class",
-      "css"
-    ],
-    "severity": "weak",
-    "match": {
-      "regex": "(?:\\btransition-all\\b|transition\\s*:\\s*all\\b)",
-      "flags": "i"
-    },
-    "message": "'transition-all' animates layout properties indiscriminately.",
-    "fix": "Animate only specific GPU-composited properties like transform or opacity.",
-    "fp": "Simple interactive prototypes with no layout shifts.",
-    "source": "https://raw.githubusercontent.com/nyrthoughts/anti-slop-design/main/scripts/lint-tells.sh",
-    "examples": {
-      "bad": [
-        "transition-all duration-300 hover:bg-stone-100"
-      ],
-      "good": [
-        "transition-colors duration-150 hover:bg-stone-100"
-      ]
-    }
-  },
-  {
-    "id": "ui.class.hoverScale",
-    "domain": "ui",
-    "langs": [
-      "*"
-    ],
-    "scope": "class",
-    "severity": "info",
-    "match": {
-      "regex": "\\bhover:(?:scale-10[2-9]|scale-110|-translate-y-[1-4])\\b",
-      "flags": ""
-    },
-    "message": "Hover lift or scale on static containers adds false interactive affordance.",
-    "fix": "Reserve hover transforms for clickable links and action cards.",
-    "fp": "Interactive gallery thumbnails or selectable item cards.",
-    "source": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
-    "examples": {
-      "bad": [
-        "p-6 rounded-xl hover:scale-105 hover:-translate-y-1"
-      ],
-      "good": [
-        "p-6 border border-stone-200"
-      ]
-    }
-  },
-  {
     "id": "ui.class.centeredFullscreenHero",
     "domain": "ui",
     "langs": [

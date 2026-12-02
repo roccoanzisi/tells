@@ -21,7 +21,9 @@ optional; nothing breaks without them.
 From the argument, or the work just finished in this session:
 
 - **A page or screen** (HTML file, local dev server URL, built app) → take
-  screenshots first: `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot <url-or-file> --out .tells/judge/`
+  screenshots first: `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot <url-or-file> --motion --out .tells/judge/`
+  (screenshots plus motion filmstrips of load and scroll; give the judges the
+  filmstrips too, so they judge the motion, not only a still)
   (desktop 1440×900 and mobile 390×844, full page). If that reports no browser,
   use any browser tool available in this session (Playwright, Chrome DevTools),
   and if there is none, judge the source files instead and say so.

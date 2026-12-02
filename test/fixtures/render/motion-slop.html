@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion overload</title>
+<style>
+  body { margin: 0; background: #fff; color: #202020; font: 18px/1.5 Arial, sans-serif; }
+  main { max-width: 760px; margin: auto; padding: 24px; }
+  .intro { animation: intro 300ms 900ms both; }
+  h1 { font-size: 32px; animation: pulse 1s infinite; }
+  section { min-height: 340px; padding: 24px 0; border-bottom: 1px solid #ccc; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: all .3s; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .card { padding: 16px; border: 1px solid #aaa; transition: all .3s; }
+  .card:hover { transform: scale(1.05); box-shadow: 0 12px 24px #0003; }
+  .metric { transition: all .3s; }
+  .caption { transition: all .3s; }
+  .footer { transition: all .3s; }
+  .action { display: inline-block; width: 140px; transition: all .3s; }
+  .action:hover { width: 170px; }
+  @keyframes intro { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .65; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="intro"><h1>Every idea comes alive</h1></header>
+  <a class="action" href="#details">Explore details</a>
+  <section class="reveal"><h2>Work that moves</h2><p>Read this only after the entrance finishes.</p><div class="card hover:scale-105">An informational card without an action</div></section>
+  <section class="reveal"><h2>Numbers in motion</h2><p class="metric">Projects completed: <span id="counter">0</span></p><div class="card hover:scale-105">Another informational card</div></section>
+  <section class="reveal" id="details"><h2>Room to grow</h2><p class="caption">The same entrance introduces an unrelated topic.</p><div class="card hover:scale-105">One more informational card</div></section>
+  <section class="reveal"><h2>Keep exploring</h2><p class="footer">A fourth section repeats the same choreography.</p></section>
+</main>
+<script>
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), entry.target === document.querySelector('section') ? 800 : 0);
+      observer.unobserve(entry.target);
+    }
+  });
+  document.querySelectorAll('.reveal').forEach(section => observer.observe(section));
+  let count = 0;
+  const ticking = setInterval(() => {
+    document.querySelector('#counter').textContent = String(count += 37);
+    if (count >= 1200) clearInterval(ticking);
+  }, 40);
+</script>
+</body>
+</html>

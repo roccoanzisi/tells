@@ -178,3 +178,24 @@ scaler; a total and "settle up" section in expenses). Reading: when the
 request carries real data and a concrete task, the model already avoids
 most slop on its own; tells' leverage is on vague requests and on getting
 and protecting real evidence. Next: vague app requests with no data.
+
+## Motion (2026-12-01)
+
+Owner: effects and animations are among the clearest giveaways; the
+agenda's page flip and ink are what good motion looks like.
+
+- Standard: every animation explains a change the user caused; motion from
+  the real object's physics; direct manipulation follows the finger;
+  durations by kind of change (no tween on typing, ~80-150 ms feedback,
+  ~140-200 ms menus, ~180-280 ms panels, ~220-350 ms view changes); no
+  blanket fade-up on scroll, hover lift on non-clickables, infinite
+  decorative loops, typewriters, counters, decorative parallax; reduced
+  motion honored. Research: docs/research/G-motion.md (94 sources).
+- Detector: rules/motion.json + six matchers (same entrance everywhere,
+  hover lift on non-interactive elements, infinite decor, content hidden
+  until animated, missing reduced-motion, one duration for everything).
+- `tells shot --motion`: CDP Animation domain list (duration, delay,
+  easing, iterations, layout vs transform), load and scroll filmstrips the
+  judges can see, content-delay and reduced-motion checks. Motion-slop
+  fixture: 3 strong + 3 weak; good-motion fixture: 0 findings.
+- Human false positives unchanged (0.035 strong per 10k words). Tests: 328.

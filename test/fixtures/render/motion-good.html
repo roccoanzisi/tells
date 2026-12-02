@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion with a purpose</title>
+<style>
+  body { margin: 0; padding: 24px; background: #fff; color: #1a1a1a; font: 18px/1.5 Arial, sans-serif; }
+  main { max-width: 720px; margin: auto; }
+  button { font: inherit; color: #fff; background: #202020; border: 0; padding: 12px 20px; transition: transform 120ms ease-out; }
+  button:hover, button:active { transform: scale(.98); }
+  button:focus-visible { outline: 3px solid #005fcc; outline-offset: 3px; }
+  .panel { padding: 24px; border-left: 2px solid #555; animation: panel-in 220ms ease-out; }
+  .drag { width: 160px; padding: 20px; background: #eee; cursor: grab; touch-action: pan-y; user-select: none; }
+  @keyframes panel-in { from { transform: translateX(16px); } to { transform: translateX(0); } }
+  @media (prefers-reduced-motion: reduce) {
+    .panel { animation: none; }
+    button { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Adjust the workspace</h1>
+  <p>Content is ready to read immediately.</p>
+  <button type="button" aria-expanded="true" aria-controls="panel">Toggle details</button>
+  <div class="panel" id="panel">This panel moves from the edge it belongs to.</div>
+  <p>Drag the tile horizontally, or use the arrow keys.</p>
+  <div class="drag" tabindex="0" role="slider" aria-label="Tile position" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0">Move this tile</div>
+</main>
+<script>
+  const button = document.querySelector('button'), panel = document.querySelector('#panel');
+  button.addEventListener('click', () => {
+    panel.hidden = !panel.hidden;
+    button.setAttribute('aria-expanded', String(!panel.hidden));
+  });
+  const tile = document.querySelector('.drag');
+  let start = null, origin = 0, position = 0;
+  const update = x => {
+    position = Math.max(-100, Math.min(100, x));
+    tile.style.transform = `translateX(${position}px)`;
+    tile.setAttribute('aria-valuenow', String(Math.round(position)));
+  };
+  tile.addEventListener('pointerdown', event => { start = event.clientX; origin = position; tile.setPointerCapture(event.pointerId); });
+  tile.addEventListener('pointermove', event => { if (start !== null) update(origin + event.clientX - start); });
+  const release = () => { start = null; };
+  tile.addEventListener('pointerup', release);
+  tile.addEventListener('pointercancel', release);
+  tile.addEventListener('lostpointercapture', release);
+  tile.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') { event.preventDefault(); update(position + (event.key === 'ArrowLeft' ? -10 : 10)); }
+  });
+</script>
+</body>
+</html>

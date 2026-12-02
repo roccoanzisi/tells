@@ -1,0 +1,725 @@
+[
+  {
+    "id": "ui.motion.sameEntranceEverywhere",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "code"
+    ],
+    "severity": "weak",
+    "match": {
+      "custom": "sameEntranceEverywhere"
+    },
+    "message": "At least three elements share the same entrance recipe (M01).",
+    "fix": "Keep reading content visible; reveal only a bounded sequence whose order explains the content, once, with a static fallback.",
+    "fp": "Editorial stories and related items entering a list can justify one shared recipe.",
+    "source": "https://github.com/michalsnik/aos",
+    "examples": {
+      "bad": [
+        "<section data-aos=\"fade-up\"></section><section data-aos=\"fade-up\"></section><section data-aos=\"fade-up\"></section>",
+        "<motion.section initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} /><motion.section initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} /><motion.section initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} />"
+      ],
+      "good": [
+        "<section data-aos=\"fade-up\"></section>",
+        "<section>Read this immediately.</section>"
+      ]
+    },
+    "catalog": "M01"
+  },
+  {
+    "id": "ui.motion.scrollChoreography",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:ScrollTrigger\\.batch\\s*\\(|gsap\\.utils\\.toArray\\s*\\(\\s*[\\\"\\']section[\\\"\\']|scrollTrigger\\s*:)",
+      "flags": ""
+    },
+    "message": "ScrollTrigger choreography is a candidate for repeated, unrelated reveals (M02).",
+    "fix": "Tie scroll stages to a specific explanation, preserve native navigation, and supply a static version.",
+    "fp": "Scrollytelling, data explanations and diagrams may need coordinated stages.",
+    "source": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+    "examples": {
+      "bad": [
+        "gsap.from(\"section\", { y: 40, scrollTrigger: \"section\" });"
+      ],
+      "good": [
+        "gsap.to(panel, { x: 0, duration: .22 });"
+      ]
+    },
+    "catalog": "M02"
+  },
+  {
+    "id": "ui.motion.entrancePreset",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": "class",
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:animate__(?:fadeIn\\w*|bounceIn\\w*|zoomIn\\w*|slideIn\\w*|delay-\\ds)|animated\\s+(?:fadeInUp|bounceIn|zoomIn))\\b",
+      "flags": ""
+    },
+    "message": "An entrance preset needs a reason beyond making content appear animated (M03).",
+    "fix": "Use a small transition tied to an object changing state; leave ordinary reading content present.",
+    "fp": "A single deliberate presentation or state transition may use a preset. Animate.css already supports reduced motion.",
+    "source": "https://animate.style/",
+    "examples": {
+      "bad": [
+        "animate__animated animate__fadeInUp"
+      ],
+      "good": [
+        "animate__animated",
+        "text-slate-900"
+      ]
+    },
+    "catalog": "M03"
+  },
+  {
+    "id": "ui.motion.hoverLiftNonInteractive",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": "html",
+    "severity": "weak",
+    "match": {
+      "custom": "hoverLiftNonInteractive"
+    },
+    "message": "A noninteractive surface lifts or scales on hover, implying an action (M04).",
+    "fix": "Keep informational cards still; put restrained feedback and visible focus on the actual control.",
+    "fp": "A draggable object or an action implemented by an external listener may be interactive.",
+    "source": "https://www.nngroup.com/articles/animation-purpose-ux/",
+    "examples": {
+      "bad": [
+        "<div class=\"hover:scale-105\">Read the report</div>",
+        "<div whileHover={{ scale: 1.05 }}>Read</div>"
+      ],
+      "good": [
+        "<button class=\"hover:scale-105\">Open report</button>",
+        "<a href=\"/report\" class=\"hover:-translate-y-1\">Report</a>"
+      ]
+    },
+    "catalog": "M04"
+  },
+  {
+    "id": "ui.motion.transitionAll",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\btransition-all\\b|\\btransition(?:-property)?\\s*:\\s*all\\b",
+      "flags": ""
+    },
+    "message": "Broad transitions can animate incidental layout changes (M05).",
+    "fix": "Name the changing properties and give each interaction an appropriate duration.",
+    "fp": "A tightly scoped control with a known, tested set of changing properties can use all.",
+    "source": "https://tailwindcss.com/docs/transition-property",
+    "examples": {
+      "bad": [
+        "transition-all duration-300",
+        "transition: all .3s;"
+      ],
+      "good": [
+        "transition-transform duration-150",
+        "transition: transform 120ms ease-out;"
+      ]
+    },
+    "catalog": "M05"
+  },
+  {
+    "id": "ui.motion.uniformDuration",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "css",
+      "code"
+    ],
+    "severity": "weak",
+    "match": {
+      "custom": "uniformDuration"
+    },
+    "message": "At least six motion recipes use one duration with default easing (M06).",
+    "fix": "Choose a short purpose-based timing scale: immediate repeated feedback, short presses, and longer distance-aware panel movement.",
+    "fp": "Several controls in the same family may intentionally share a token. 300ms alone is not a defect.",
+    "source": "https://www.w3.org/TR/css-transitions-1/",
+    "examples": {
+      "bad": [
+        ".c0 { transition: all .3s; }\n.c1 { transition: all .3s; }\n.c2 { transition: all .3s; }\n.c3 { transition: all .3s; }\n.c4 { transition: all .3s; }\n.c5 { transition: all .3s; }"
+      ],
+      "good": [
+        "button { transition: transform 120ms ease-out; }\n.panel { transition: transform 220ms ease-out; }"
+      ]
+    },
+    "catalog": "M06"
+  },
+  {
+    "id": "ui.motion.attentionLoop",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": "class",
+    "severity": "weak",
+    "match": {
+      "regex": "(?<![\\w-])(?:motion-safe:)?animate-(?:bounce|pulse|ping)\\b",
+      "flags": ""
+    },
+    "message": "Repeated bounce, pulse or ping demands attention without describing a change (M07).",
+    "fix": "Show status with stable text and color; animate briefly when the status actually changes.",
+    "fp": "A real loading skeleton or live monitoring indicator can justify repetition.",
+    "source": "https://tailwindcss.com/docs/animation",
+    "examples": {
+      "bad": [
+        "animate-bounce",
+        "motion-safe:animate-pulse"
+      ],
+      "good": [
+        "animate-spin",
+        "font-bold"
+      ]
+    },
+    "catalog": "M07"
+  },
+  {
+    "id": "ui.motion.infiniteDecor",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "css",
+      "code"
+    ],
+    "severity": "strong",
+    "match": {
+      "custom": "infiniteDecor"
+    },
+    "message": "Page text or a content container animates indefinitely without a loading role (M08).",
+    "fix": "End motion when its cause ends; keep reading surfaces still and pause nonessential work offscreen.",
+    "fp": "Live visualizations, clocks and genuinely pending loading indicators have ongoing work to represent.",
+    "source": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+    "examples": {
+      "bad": [
+        "<h1 class=\"animate-pulse\">Your next chapter</h1>",
+        "<style>h1 { animation: pulse 2s infinite; }</style><h1>Read this</h1>"
+      ],
+      "good": [
+        "<div class=\"spinner animate-pulse\" role=\"status\">Loading</div>",
+        "<h1>Your next chapter</h1>"
+      ]
+    },
+    "catalog": "M08"
+  },
+  {
+    "id": "ui.motion.shimmer",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "css",
+      "class"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\banimate-shimmer\\b|\\banimation\\s*:\\s*[^;{}]*\\b(?:shimmer|loading-sheen)\\b",
+      "flags": ""
+    },
+    "message": "Shimmer needs to correspond to actual pending work (M09).",
+    "fix": "Reserve stable space during real loading, replace it as soon as data arrives, and use a still reduced-motion placeholder.",
+    "fp": "A skeleton during an uncertain request is legitimate; a class name alone does not prove a permanent shimmer.",
+    "source": "https://www.nngroup.com/articles/animation-purpose-ux/",
+    "examples": {
+      "bad": [
+        "animation: shimmer 2s infinite;",
+        "animate-shimmer"
+      ],
+      "good": [
+        ".skeleton { background: #ddd; }"
+      ]
+    },
+    "catalog": "M09"
+  },
+  {
+    "id": "ui.motion.ambientGradient",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\banimate-(?:gradient|aurora|blob)\\b|\\banimation\\s*:[^;{}]*\\b(?:aurora|blob|gradient-shift)\\b",
+      "flags": ""
+    },
+    "message": "Ambient gradient or blob motion can substitute a generic mood for product identity (M10).",
+    "fix": "Keep backgrounds still or connect their change to a real state or variable.",
+    "fp": "A color editor, weather visualization or deliberate animated brand surface may need this.",
+    "source": "https://www.nngroup.com/articles/animation-purpose-ux/",
+    "examples": {
+      "bad": [
+        "animate-aurora",
+        "animation: blob 8s infinite;"
+      ],
+      "good": [
+        "background: #f3f1eb;",
+        "class=\"blob-diagram\""
+      ]
+    },
+    "catalog": "M10"
+  },
+  {
+    "id": "ui.motion.typewriter",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html",
+      "css"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:from\\s*|import\\s*|require\\s*\\(\\s*)[\\\"\\'](?:typed\\.js|react-type-animation|typewriter-effect)[\\\"\\']|\\bnew\\s+Typed\\s*\\(|<(?:Typewriter|TypeAnimation)\\b|animation\\s*:[^;{}]*\\b(?:typing|typewriter)\\b",
+      "flags": ""
+    },
+    "message": "Typewriter effects defer already available text (M11).",
+    "fix": "Show the complete message immediately; keep streaming text stable and offer a way to skip narrative effects.",
+    "fp": "Real streaming output, a teaching terminal or a user-controlled narrative may reveal text progressively.",
+    "source": "https://www.nngroup.com/articles/animation-purpose-ux/",
+    "examples": {
+      "bad": [
+        "import Typed from \"typed.js\";",
+        "new Typed(\"h1\", { strings: [\"Build better\"] });"
+      ],
+      "good": [
+        "const typing = input.value.length > 0;"
+      ]
+    },
+    "catalog": "M11"
+  },
+  {
+    "id": "ui.motion.parallax",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "css",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bbackground-attachment\\s*:\\s*fixed\\b|\\buseTransform\\s*\\(\\s*scrollY(?:Progress)?\\b|\\bscrollTrigger\\s*:\\s*\\{[^{}]*\\bscrub\\s*:",
+      "flags": ""
+    },
+    "message": "Parallax can disconnect reading from native scrolling (M12).",
+    "fix": "Use native scroll; reserve depth changes for a scene that communicates spatial information, with a static alternative.",
+    "fp": "Illustrated scenes or maps may use depth as information.",
+    "source": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html",
+    "examples": {
+      "bad": [
+        "background-attachment: fixed;",
+        "useTransform(scrollYProgress, [0,1], [0,100])"
+      ],
+      "good": [
+        "background-attachment: scroll;"
+      ]
+    },
+    "catalog": "M12"
+  },
+  {
+    "id": "ui.motion.countUp",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:from\\s*|import\\s*|require\\s*\\(\\s*)[\\\"\\'](?:countup\\.js|react-countup|react-count-to)[\\\"\\']|\\bnew\\s+CountUp\\s*\\(|<CountUp\\b",
+      "flags": ""
+    },
+    "message": "Counting from zero briefly presents numbers that were never the data (M13).",
+    "fix": "Render final values immediately with stable tabular digits; animate only changes between real observed values.",
+    "fp": "A real timer, score or progressive data stream may legitimately increase.",
+    "source": "https://www.nngroup.com/articles/animation-purpose-ux/",
+    "examples": {
+      "bad": [
+        "import CountUp from \"react-countup\";",
+        "new CountUp(\"total\", 1200);"
+      ],
+      "good": [
+        "const total = 1200;"
+      ]
+    },
+    "catalog": "M13"
+  },
+  {
+    "id": "ui.motion.customCursor",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "css",
+      "code",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bcursor\\s*:\\s*none\\b|(?:from\\s*|import\\s*|require\\s*\\(\\s*)[\\\"\\'](?:react-animated-cursor|react-custom-cursor|cursor-effects|mouse-follower|magic-mouse-js)[\\\"\\']|<(?:CustomCursor|CursorTrail)\\b",
+      "flags": ""
+    },
+    "message": "A hidden or trailing custom cursor can add latency to a precision tool (M14).",
+    "fix": "Keep the native cursor; show a functional brush or magnifier preview only within its editing surface.",
+    "fp": "Drawing tools and games may require a specialized cursor.",
+    "source": "https://rauno.me/craft/interaction-design",
+    "examples": {
+      "bad": [
+        "cursor: none;",
+        "import Cursor from \"react-animated-cursor\";"
+      ],
+      "good": [
+        "cursor: pointer;"
+      ]
+    },
+    "catalog": "M14"
+  },
+  {
+    "id": "ui.motion.magneticTarget",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bmagnetStrength\\s*[:=]|<(?:MagneticButton|Magnetic)\\b|\\bmagnetic\\s*:\\s*true\\b",
+      "flags": ""
+    },
+    "message": "A magnetic target can move away as the pointer approaches (M15).",
+    "fix": "Keep the hit area stable; use press feedback or move an inner decorative icon within that stable target.",
+    "fp": "An explicit aiming game or a small internal movement with a fixed wide hitbox can be appropriate.",
+    "source": "https://rauno.me/craft/interaction-design",
+    "examples": {
+      "bad": [
+        "<MagneticButton>Buy</MagneticButton>",
+        "magnetStrength: 0.5"
+      ],
+      "good": [
+        "<button>Buy</button>"
+      ]
+    },
+    "catalog": "M15"
+  },
+  {
+    "id": "ui.motion.particles",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "(?:from\\s*|import\\s*|require\\s*\\(\\s*)[\\\"\\'](?:@tsparticles/[\\w-]+|(?:react-)?tsparticles|particles\\.js|canvas-confetti)[\\\"\\']|\\bparticlesJS\\s*\\(|\\btsParticles\\.load\\s*\\(",
+      "flags": ""
+    },
+    "message": "Particles or confetti need a specific event or data source (M16).",
+    "fix": "Keep utility content still; use finite, event-born celebrations and disable them for reduced motion.",
+    "fp": "Particle simulations, games and rare opt-in celebrations may justify these libraries.",
+    "source": "https://www.nngroup.com/articles/animation-purpose-ux/",
+    "examples": {
+      "bad": [
+        "import particles from \"particles.js\";",
+        "tsParticles.load({ id: \"background\" });"
+      ],
+      "good": [
+        "const particles = simulation.positions;"
+      ]
+    },
+    "catalog": "M16"
+  },
+  {
+    "id": "ui.motion.animatedGlow",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "class",
+      "css"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:animate-(?:glow|beam|shine|spotlight)|border-beam)\\b|\\banimation\\s*:[^;{}]*\\b(?:glow|beam|shining|spotlight)\\b",
+      "flags": ""
+    },
+    "message": "Animated glow makes surfaces compete continuously for attention (M17).",
+    "fix": "Use a stable accessible border and focus ring; signal state changes briefly.",
+    "fp": "A justified active alert or lighting editor may need luminous motion.",
+    "source": "https://www.nngroup.com/articles/animation-purpose-ux/",
+    "examples": {
+      "bad": [
+        "animate-glow",
+        "animation: beam 3s infinite;"
+      ],
+      "good": [
+        "button:focus-visible { outline: 2px solid blue; }",
+        "box-shadow: 0 0 2px blue;"
+      ]
+    },
+    "catalog": "M17"
+  },
+  {
+    "id": "ui.motion.hiddenContent",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "css",
+      "code"
+    ],
+    "severity": "strong",
+    "match": {
+      "custom": "hiddenMotionContent"
+    },
+    "message": "Reading content starts invisible behind an entrance animation without a local reduced-motion fallback (M18).",
+    "fix": "Ship useful visible HTML from the start; animate a secondary piece and preserve complete content in reduced motion.",
+    "fp": "Essential resources may genuinely be pending; a shared policy may live outside this file. Confirm visibility in the browser.",
+    "source": "https://www.nngroup.com/articles/scroll-fading-101/",
+    "examples": {
+      "bad": [
+        "<motion.h1 initial={{ opacity: 0 }} animate={{ opacity: 1 }}>Read now</motion.h1>",
+        "<style>body { opacity: 0; animation: intro 2s forwards; }</style><body>Read this</body>"
+      ],
+      "good": [
+        "<h1>Read now</h1>",
+        "@media (prefers-reduced-motion: reduce) { body { opacity: 1; } }\nbody { opacity: 0; animation: intro 2s forwards; }"
+      ]
+    },
+    "catalog": "M18"
+  },
+  {
+    "id": "ui.motion.missingReducedMotion",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "code",
+      "css",
+      "class"
+    ],
+    "severity": "weak",
+    "match": {
+      "custom": "missingReducedMotion"
+    },
+    "message": "This file defines keyframes or motion over 150ms without a local reduced-motion policy (M19).",
+    "fix": "Apply a central preference policy and component exceptions; stop nonessential loops and keep all content visible and operable.",
+    "fp": "A provider or stylesheet outside this file may already implement the policy. Animate.css includes one; verify actual behavior.",
+    "source": "https://motion.dev/docs/react-accessibility",
+    "examples": {
+      "bad": [
+        ".panel { transition: transform 220ms ease-out; }",
+        "@keyframes enter { from { opacity: 0; } to { opacity: 1; } }"
+      ],
+      "good": [
+        "button { transition: transform 120ms ease-out; }",
+        "motion-safe:transition-transform duration-300"
+      ]
+    },
+    "catalog": "M19"
+  },
+  {
+    "id": "ui.motion.stagger",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html",
+      "css"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:staggerChildren|delayChildren)\\s*:|\\bdelay\\s*:\\s*(?:i|index)\\s*\\*|\\banimation-delay\\s*:\\s*calc\\([^;]*var\\(--i\\)",
+      "flags": ""
+    },
+    "message": "Stagger can make reading time grow with the number of letters or cards (M20).",
+    "fix": "Animate a small meaningful group in hierarchy order, cap total delay, and keep full text selectable and accessible.",
+    "fp": "A short ordered group can reveal a real relationship.",
+    "source": "https://motion.dev/docs/react-transitions",
+    "examples": {
+      "bad": [
+        "staggerChildren: 0.1",
+        "delay: index * 0.2"
+      ],
+      "good": [
+        "delay: 0",
+        "const index = 2;"
+      ]
+    },
+    "catalog": "M20"
+  },
+  {
+    "id": "ui.motion.bouncySpring",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bbounce\\s*:\\s*(?:0?\\.[5-9]\\d*|1(?:\\.0+)?)\\b|\\bscale\\s*:\\s*\\[\\s*0\\s*,\\s*1\\.2\\s*,\\s*0\\.9\\s*,\\s*1\\s*\\]",
+      "flags": ""
+    },
+    "message": "Large spring overshoot needs a physical or playful reason (M21).",
+    "fix": "Use damped springs where position and velocity matter, simple tweens for color/opacity, and immediate reading data.",
+    "fp": "A tactile game object may deliberately preserve energy and overshoot.",
+    "source": "https://motion.dev/docs/react-transitions",
+    "examples": {
+      "bad": [
+        "transition: { type: \"spring\", bounce: 0.8 }"
+      ],
+      "good": [
+        "transition: { type: \"spring\", damping: 28, stiffness: 300 }"
+      ]
+    },
+    "catalog": "M21"
+  },
+  {
+    "id": "ui.motion.layoutAnimation",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "css",
+      "code",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\btransition(?:-property)?\\s*:\\s*(?:width|height|top|left|margin(?:-[a-z]+)?)\\b|\\bmax-height\\s*:\\s*9999px\\b",
+      "flags": ""
+    },
+    "message": "Layout-property transitions can reflow or distort reading content (M22).",
+    "fix": "Measure geometry on state changes, separate the animated surface from text, and verify the resulting layout and paint cost.",
+    "fp": "An accordion that moves following content or a carefully bounded shared layout may need geometry animation.",
+    "source": "https://web.dev/articles/animations-guide",
+    "examples": {
+      "bad": [
+        "transition: height 300ms ease;",
+        "max-height: 9999px;"
+      ],
+      "good": [
+        "transition: transform 220ms ease-out;"
+      ]
+    },
+    "catalog": "M22"
+  },
+  {
+    "id": "ui.motion.scrollHijack",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "code",
+      "html"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\b(?:wheel|touchmove)[\\\"\\'][^;]{0,180}\\.preventDefault\\s*\\(|\\bpin\\s*:\\s*true\\b",
+      "flags": ""
+    },
+    "message": "Scroll interception or pinned scenes can obstruct direct access to content (M23).",
+    "fix": "Keep native navigation, direct anchors and an optional static path; verify keyboard and reduced-motion behavior.",
+    "fp": "Maps, editing timelines and educational scenes may deliberately capture navigation.",
+    "source": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+    "examples": {
+      "bad": [
+        "scrollTrigger: { pin: true }",
+        "addEventListener(\"wheel\", event => event.preventDefault());"
+      ],
+      "good": [
+        "new Lenis();",
+        "addEventListener(\"scroll\", updatePosition);"
+      ]
+    },
+    "catalog": "M23"
+  },
+  {
+    "id": "ui.motion.inputBlocked",
+    "domain": "ui",
+    "langs": [
+      "*"
+    ],
+    "scope": [
+      "html",
+      "code",
+      "css"
+    ],
+    "severity": "weak",
+    "match": {
+      "regex": "\\bdisabled\\s*=\\s*\\{\\s*isAnimating\\s*\\}|\\bpointerEvents\\s*:\\s*isAnimating\\s*\\?\\s*[\\\"\\']none[\\\"\\']|\\.is-animating\\s*\\{\\s*pointer-events\\s*:\\s*none",
+      "flags": ""
+    },
+    "message": "Animation state blocks input until choreography completes (M24).",
+    "fix": "Keep domain state independent of animation, allow cancellation and retargeting from the visible position, and handle failure without waiting for one finish event.",
+    "fp": "A real transaction may disable duplicate submission while it is pending.",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/motion.md",
+    "examples": {
+      "bad": [
+        "<button disabled={isAnimating}>Close</button>"
+      ],
+      "good": [
+        "<button disabled={isSubmitting}>Pay</button>"
+      ]
+    },
+    "catalog": "M24"
+  }
+]
