@@ -65,14 +65,17 @@ warm template.
 - **Attractive craft.** A palette drawn from the subject, clear hierarchy,
   rhythm between sections, generous spacing, readable contrast, one obvious
   action. Conventional devices are fine when they serve appeal (soft cards,
-  rounded corners, warm gradients, badges, custom SVG icons, a simple
-  illustration of the real product). Prefer custom SVG to emoji. Skip only
+  rounded corners, warm gradients, badges, illustrations). Never hand-draw
+  recognizable objects in SVG (they come out odd); use generated
+  illustrations or simple geometric icons. Skip only
   the most worn clichés: purple-to-blue gradients on non-AI products and
   gradient-filled headline text.
 - **Photos.** Ask for real ones; nothing sells food, places or products like
-  them. Without them the page must still look finished: color, type,
-  illustration and real content carry it, with at most one small note where
-  a photo will go.
+  them. Without them, generate a coherent sticker set of the real products
+  with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" art <subjects...> --style ... --palette ...`
+  (codex, agy or an image API key), check every PNG, and keep at most one
+  small note where a photo will go. With no generator, color, type and the
+  real content carry the page.
 - **States** are part of the design: empty, loading and error states worded
   for this domain, not "No data available".
 - **Look at it.** Render it with `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" shot`

@@ -37,19 +37,19 @@ async function main(args) {
   const [command, ...rest] = args;
   if (command === 'hook') { await hook(rest[0]); return; }
   if (!command || ['--help', '-h', 'help'].includes(command)) {
-    console.log('Usage: tells scan [paths...] [--json|--md] [--all] [--domain a,b] [--lang en] [--stdin --as file.ext] [--diff [ref]]\n       tells rules [--json] | explain <id> | brief init [--force]\n       tells registry add|list|check [--json] | judges [--json] | corpus <dir> [--json]\n       tells shot <url-or-file> [--out dir] [--sizes 1440x900,390x844] [--json] [--timeout 30]\n       tells crossjudge <blind|reader|code> <paths...> [--with codex|agy|gemini] [--out file] [--timeout 300] [--reader "one line"]');
+    console.log('Usage: tells scan [paths...] [--json|--md] [--all] [--domain a,b] [--lang en] [--stdin --as file.ext] [--diff [ref]]\n       tells rules [--json] | explain <id> | brief init [--force]\n       tells registry add|list|check [--json] | judges [--json] | corpus <dir> [--json]\n       tells shot <url-or-file> [--out dir] [--sizes 1440x900,390x844] [--json] [--timeout 30]\n       tells crossjudge <blind|reader|code> <paths...> [--with codex|agy|gemini] [--out file] [--timeout 300] [--reader "one line"]\n       tells art <subject> [<subject>...] [--style "one sentence"] [--palette "#hex,#hex,..."] [--out dir] [--with codex|agy|openai|gemini-api|together] [--json] [--timeout 600]\nArt providers: codex, agy, OPENAI_API_KEY, GEMINI_API_KEY, TOGETHER_API_KEY (first available).\nArt models: TELLS_OPENAI_IMAGE_MODEL (gpt-image-1), TELLS_GEMINI_IMAGE_MODEL (gemini-2.5-flash-image), TELLS_TOGETHER_IMAGE_MODEL (black-forest-labs/FLUX.2-dev). Default output: .tells/art/');
     return;
   }
-  if (command === 'shot' || command === 'crossjudge') {
+  if (command === 'shot' || command === 'crossjudge' || command === 'art') {
     const options = { paths: [] };
-    const values = new Set(command === 'shot' ? ['--out', '--sizes', '--timeout'] : ['--with', '--out', '--timeout', '--reader']);
+    const values = new Set(command === 'shot' ? ['--out', '--sizes', '--timeout'] : command === 'art' ? ['--style', '--palette', '--out', '--with', '--timeout'] : ['--with', '--out', '--timeout', '--reader']);
     for (let i = 0; i < rest.length; i++) {
       const arg = rest[i];
       if (arg === '--') { options.paths.push(...rest.slice(i + 1)); break; }
       if (values.has(arg)) {
         if (!rest[i + 1] || rest[i + 1].startsWith('--')) throw new Error(`Missing value for ${arg}`);
         options[arg.slice(2)] = rest[++i];
-      } else if (arg === '--json' && command === 'shot') options.json = true;
+      } else if (arg === '--json' && command !== 'crossjudge') options.json = true;
       else if (arg.startsWith('-')) throw new Error(`Unknown option: ${arg}`);
       else options.paths.push(arg);
     }
@@ -57,7 +57,11 @@ async function main(args) {
       options.timeout = Number(options.timeout);
       if (!Number.isFinite(options.timeout) || options.timeout <= 0 || options.timeout * 1000 > 2147483647) throw new Error('--timeout must be a positive number of seconds (at most 2147483)');
     }
-    if (command === 'shot') {
+    if (command === 'art') {
+      const { art, formatArt } = await import('../lib/art.mjs');
+      const result = await art({ ...options, subjects: options.paths });
+      console.log(options.json ? JSON.stringify(result, null, 2) : formatArt(result, options.out));
+    } else if (command === 'shot') {
       if (options.paths.length !== 1) throw new Error('Usage: tells shot <url-or-file> [--out dir] [--sizes 1440x900,390x844] [--json] [--timeout 30]');
       const { shot, parseSizes, formatShot } = await import('../lib/shot.mjs');
       const result = await shot({ ...options, target: options.paths[0], sizes: parseSizes(options.sizes) });
