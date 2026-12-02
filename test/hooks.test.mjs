@@ -82,9 +82,13 @@ test('stop conduct and disabled stop check', t => {
 
 test('prompt injects the standard per kind of work, full once then short, brief reminder once', t => {
   const { cwd, invoke } = fixture(t);
-  assert.equal(invoke('session-start'), undefined);
+  const start = invoke('session-start').hookSpecificOutput.additionalContext;
+  assert.ok(start.includes('tells CLI:') && /[\\/]bin[\\/]run\.sh"/.test(start));
   assert.equal(invoke('user-prompt', { prompt: 'Explain the queue.' }), undefined);
   const first = invoke('user-prompt', { prompt: 'Crear una página para el museo.' }).hookSpecificOutput.additionalContext;
+  // Claude's shell has no CLAUDE_PLUGIN_ROOT: injected commands must carry the real path.
+  assert.ok(!first.includes('${CLAUDE_PLUGIN_ROOT}'));
+  assert.ok(first.includes(path.join('bin', 'run.sh')));
   assert.ok(first.includes('tells — new interface'));
   assert.ok(first.includes('No .tells/brief.md'));
   const second = invoke('user-prompt', { prompt: 'Build a landing page.' }).hookSpecificOutput.additionalContext;
@@ -102,7 +106,7 @@ test('prompt injects the standard per kind of work, full once then short, brief 
   const output = invoke('session-start').hookSpecificOutput;
   assert.equal(output.hookEventName, 'SessionStart');
   assert.ok(output.additionalContext.includes('For the museum.'));
-  assert.ok(output.additionalContext.length < 2000);
+  assert.ok(output.additionalContext.length < 2300);
   const withBrief = invoke('user-prompt', { prompt: 'Build a landing page.', session_id: 'other' }).hookSpecificOutput.additionalContext;
   assert.ok(!withBrief.includes('No .tells/brief.md'));
 });
@@ -122,6 +126,7 @@ test('stop asks once for a self-review of substantial user-facing files', t => {
   assert.equal(out.decision, 'block');
   assert.ok(out.reason.includes('self-review'));
   assert.ok(out.reason.includes('index.html'));
+  assert.ok(!out.reason.includes('${CLAUDE_PLUGIN_ROOT}'));
   // Once per file per session.
   assert.equal(invoke('stop', { transcript_path: file, last_assistant_message: 'Done.' }), undefined);
   // Small edits and code-only files do not trigger it.
