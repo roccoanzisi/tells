@@ -167,3 +167,14 @@ textures, no notes about missing material, emotional framing only with a
 real anecdote); the brief asks for the minimum real material (a phone
 photo of the storefront or counter, the current price list, two or three
 details told by whoever works there).
+
+## Apps with real data: recipe scaler, trip expenses (2026-12-01)
+
+Haiku, 1 run per arm. All four runs scored 1.0 on every grader; screenshots
+confirm all four are useful, correct (trip settlement 13,375 / 61,375 /
+49,875 in both arms) and free of invented data or admin-template layout.
+tells added small touches (larger touch targets and a cooking note in the
+scaler; a total and "settle up" section in expenses). Reading: when the
+request carries real data and a concrete task, the model already avoids
+most slop on its own; tells' leverage is on vague requests and on getting
+and protecting real evidence. Next: vague app requests with no data.
