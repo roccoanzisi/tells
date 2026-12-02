@@ -50,12 +50,21 @@ Effect over comfort: defaults always on the side that removes more slop.
   conduct and commit hooks, test/reward-hacking rules, blind judges, es/pt,
   measured with/without via `claude plugin eval`. Credit it in the README.
 
-## Status
+## Status (end of 2026-12-01)
 
-Started 2026-12-01. Currently: R2 (rule packs, delegated to agy on branch r2-rules).
+Done: engine + 5 hooks, 7 skills/judges, ~190 rules + motion rules, `tells shot`
+(+ `--motion` filmstrips), `crossjudge`, `art` (generated stickers), registry
+running automatically, labeled corpora (Gemini tuning, Codex held out),
+13 eval cases (pages, apps with data, vague apps, honesty, pushback).
+Stance after owner reviews: honest + specific + attractive; evidence over
+atmosphere; structure from the real task; motion that explains a change;
+one type family in apps; progressive disclosure. 328 tests.
 
-Open items:
-- Held-out slop corpus from another model (Codex) to check the rules are not tuned to Gemini's habits.
-- `measure --render`: include `tells shot` findings for .html pieces.
-- Held-out slop corpus from Claude (generate from the eval baseline arm) and from Codex.
-- Binary files count as scanned files in `tells scan` output (no findings, just noise).
+Next:
+- README (en + es) and publish to GitHub (ask the owner first).
+- Full-experience run again (Sonnet, only tells loaded) now that the CLI path
+  is fixed: check `tells art` gets used and judge the result with the owner.
+- A run where Claude is GIVEN real material (a licensed counter photo, a
+  real price list, two insider details) to test "evidence over atmosphere".
+- R9: no-Node path (mod).
+- Soft magenta halo on some `tells art` sticker edges (unmatting).
