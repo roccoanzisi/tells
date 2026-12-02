@@ -418,3 +418,49 @@ a look at why the finance app can ship with empty totals.
 Cost: US$2.49 of Haiku for the eval runs; the judging ran on Codex.
 Evidence: docs/evidence/h2h-2026-12-02/ (rankings, notes, grader scores).
 
+### Five runs per case, judged twice (2026-12-02)
+
+Three more runs per arm (five per case, current tells), and every set of
+results judged under two letter shuffles to measure the judge itself
+(`scripts/h2h-report.mjs`: bootstrap 95% intervals over case and run).
+103 of 110 judgments; the last 7 of the second shuffle stopped at the
+Codex usage limit. Extra cost: US$2.81 of Haiku.
+
+| UI (73 rankings of 7) | Mean rank | 95% interval | First places | Graders |
+|---|---|---|---|---|
+| tells | 2.82 | 2.16-3.51 | 34 | 0.77 |
+| Hallmark | 3.36 | 2.81-3.92 | 14 | 0.76 |
+| no plugin | 4.12 | 3.60-4.62 | 8 | 0.63 |
+| frontend-design | 4.15 | 3.55-4.72 | 8 | 0.70 |
+| taste-skill | 4.42 | 3.99-4.86 | 2 | 0.70 |
+| impeccable | 4.53 | 4.01-5.07 | 3 | 0.67 |
+| ai-tells | 4.59 | 3.97-5.21 | 4 | 0.83 |
+
+| Text (30 rankings of 4) | Mean rank | 95% interval | First places | Graders |
+|---|---|---|---|---|
+| tells | 1.63 | 1.27-2.10 | 17 | 0.75 |
+| stop-slop | 2.47 | 1.93-3.00 | 8 | 0.65 |
+| ai-tells | 2.70 | 2.23-3.10 | 4 | 0.76 |
+| no plugin | 3.20 | 2.80-3.57 | 1 | 0.64 |
+
+tells ranks above each rival in this share of rankings: UI Hallmark 58%,
+impeccable 70%, no plugin 70%, taste-skill 71%, frontend-design 73%,
+ai-tells 77%; text stop-slop 67%, ai-tells 80%, no plugin 90%.
+
+The judge agrees with itself under new letters at Kendall tau 0.68 (UI)
+and 0.73 (text), with the same winner 82% and 80% of the time. The
+two-run result was mostly noise for the middle of the table (impeccable
+moved from 3.62 to 4.53); the top did not move.
+
+What this supports: tells is first on both grounds. Its lead over Hallmark
+in UI is real but small (intervals overlap; 58% head to head); over every
+other rival the intervals barely touch or do not.
+
+tells vs Hallmark by case: tells wins the landing pages (law firm 5-0,
+bakery 4-1, climbing gym 3-2, trip expenses 3-2) and loses the apps
+(recipe scaler 1-4, finance, gym dashboard and habits 2-3), on phone
+details: preset buttons wrapping to three rows, labels splitting, a
+crowded header, a summary missing. tells also still slips on its own
+floors now and then: an "Abierto ahora" with nothing behind it, a derived
+fact stated as given. Next round: apps on a phone.
+

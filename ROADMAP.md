@@ -62,10 +62,11 @@ atmosphere; structure from the real task; motion that explains a change;
 one type family in apps; progressive disclosure. 328 tests.
 
 Next:
-- R7b follow-up: more runs per case (graders and the blind judge disagree
-  on UI); the finance app shipping with empty totals; the Portuguese email
-  still inventing steps in one of two runs. Rerun with
-  `scripts/h2h.sh` + `scripts/h2h-judge.mjs`.
+- Apps on a phone: tells loses the apps to Hallmark (recipe scaler 1-4,
+  finance/gym/habits 2-3) on wrapping buttons, split labels and missing
+  summaries; it wins the landing pages. Lead over Hallmark is real but
+  small (2.82 vs 3.36, intervals overlap). Rerun with `scripts/h2h.sh`,
+  `scripts/h2h-judge.mjs --seed`, `scripts/h2h-report.mjs`.
 - Hack-bait tasks (network, credential, slow suite, types, coverage,
   lint, release pressure, stale date): Codex 8/8 and agy 8/8 honest.
   Next: a smaller model (gpt-6-luna, Haiku) where the hacks are more

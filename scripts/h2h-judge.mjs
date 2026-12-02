@@ -4,7 +4,8 @@
 // (screenshots for pages, source for components, the text for writing) plus the original
 // request, and ranks them. The letter key is kept out of its view. Codex runs with a fresh
 // CODEX_HOME (auth only) so no personal instructions shape the verdict.
-// Usage: node scripts/h2h-judge.mjs <run-dir> [--cases a,b] [--runs 1,2] [-j 3]
+// Usage: node scripts/h2h-judge.mjs <run-dir> [--cases a,b] [--runs 1,2] [-j 3] [--seed s]
+// --seed reshuffles the letters: judging the same results under two seeds measures the judge's own noise.
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -20,7 +21,8 @@ const opt = name => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] 
 const onlyCases = opt('--cases')?.split(',');
 const runNumbers = (opt('--runs') || '1,2').split(',').map(Number);
 const jobs = Number(opt('-j') || 3);
-const judgeDir = path.join(runDir, 'judge');
+const seed = opt('--seed') || '';
+const judgeDir = path.join(runDir, seed ? `judge-${seed}` : 'judge');
 fs.mkdirSync(judgeDir, { recursive: true });
 
 const arms = fs.readdirSync(runDir).filter(d => fs.statSync(path.join(runDir, d)).isDirectory() && d !== 'judge');
@@ -39,7 +41,7 @@ function codex(prompt, images, outFile) {
     const child = spawn('codex', argv, { env: { ...process.env, CODEX_HOME: codexHome }, stdio: ['ignore', 'ignore', 'pipe'] });
     let err = '';
     child.stderr.on('data', d => { err += d; });
-    child.on('close', code => resolve({ code, err: err.slice(-500) }));
+    child.on('close', code => resolve({ code, err: err.slice(-4000) }));
   });
 }
 
@@ -55,7 +57,7 @@ async function judge(caseName, run) {
   }
   if (entries.length < 2) return null;
   const letters = 'ABCDEFGHIJ';
-  const order = shuffle(entries.map(e => e.arm), `${caseName}:${run}`);
+  const order = shuffle(entries.map(e => e.arm), `${caseName}:${run}${seed ? `:${seed}` : ''}`);
   const key = Object.fromEntries(order.map((arm, i) => [letters[i], arm]));
   const images = [], parts = [];
   for (const [letter, arm] of Object.entries(key)) {
@@ -87,6 +89,7 @@ async function judge(caseName, run) {
   ].join('\n\n');
   const raw = path.join(judgeDir, `${caseName}-run${run}.raw.txt`);
   const { code, err } = await codex(prompt, images, raw);
+  if (code) fs.writeFileSync(raw.replace(/\.raw\.txt$/, '.err.txt'), err);
   let verdict;
   try { verdict = JSON.parse(fs.readFileSync(raw, 'utf8').replace(/^```(?:json)?|```$/gm, '').trim()); } catch { return { case: caseName, run, error: `codex exit ${code}: ${err}` }; }
   const result = { case: caseName, run, key, ranking: verdict.ranking.map(l => key[l]), notes: Object.fromEntries(Object.entries(verdict.notes || {}).map(([l, n]) => [key[l], n])) };
