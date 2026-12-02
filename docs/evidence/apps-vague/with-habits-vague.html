@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hábitos</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f1ea;
+    --surface: #fffdf8;
+    --ink: #1f1d1a;
+    --muted: #7a746a;
+    --line: #dcd6ca;
+    --done: #2f6b4f;
+    --done-ink: #ffffff;
+    --accent: #c2552d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16171a;
+      --surface: #1e2024;
+      --ink: #ece8df;
+      --muted: #8e897e;
+      --line: #2f3238;
+      --done: #8fc7a6;
+      --done-ink: #10210f;
+      --accent: #e8875f;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+  }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+  }
+
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .week {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+  }
+  .range {
+    min-width: 11rem;
+    text-align: center;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: .95rem;
+  }
+
+  button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+  }
+  button:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .btn {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    padding: .4rem .75rem;
+    font-size: .9rem;
+  }
+  .btn:disabled { opacity: .4; cursor: default; }
+  .btn:not(:disabled):hover { border-color: var(--muted); }
+
+  .add {
+    display: flex;
+    gap: .5rem;
+    margin-bottom: 1.5rem;
+  }
+  .add input {
+    flex: 1;
+    min-width: 0;
+    font: inherit;
+    padding: .65rem .8rem;
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .add button {
+    background: var(--ink);
+    color: var(--bg);
+    border: 0;
+    border-radius: .5rem;
+    padding: .65rem 1rem;
+    font-weight: 600;
+  }
+
+  .board {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: .75rem;
+    padding: .25rem 1rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) repeat(7, minmax(1.75rem, 2.5rem));
+    gap: .25rem;
+    align-items: center;
+  }
+  .hcell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: .75rem;
+    color: var(--muted);
+    padding: .75rem 0 .5rem;
+  }
+  .hcell b {
+    font-size: .95rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .hcell.is-today span,
+  .hcell.is-today b { color: var(--accent); }
+
+  .row {
+    padding: .7rem 0;
+    border-top: 1px solid var(--line);
+  }
+  .name {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding-right: .5rem;
+  }
+  .label {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+  .meta {
+    font-size: .8rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .del {
+    align-self: flex-start;
+    margin-top: .3rem;
+    background: none;
+    border: 0;
+    padding: 0 .25rem;
+    font-size: .8rem;
+    color: var(--muted);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .del:hover { color: var(--accent); }
+
+  .check {
+    aspect-ratio: 1;
+    width: 100%;
+    max-width: 2.5rem;
+    justify-self: center;
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    background: var(--bg);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--done-ink);
+    transition: background-color 150ms ease-out, border-color 150ms ease-out;
+  }
+  .check:not(:disabled):hover { border-color: var(--muted); }
+  .check:active:not(:disabled) { transform: scale(.94); }
+  .check.on {
+    background: var(--done);
+    border-color: var(--done);
+  }
+  .check:disabled {
+    opacity: .35;
+    cursor: default;
+  }
+  .check.is-today-col { border-color: var(--accent); }
+
+  .empty {
+    margin: 0;
+    padding: 2rem .5rem;
+    text-align: center;
+    color: var(--muted);
+  }
+
+  footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: 1rem;
+    font-size: .9rem;
+    color: var(--muted);
+  }
+  .summary { font-variant-numeric: tabular-nums; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .check { transition: none; }
+    .check:active:not(:disabled) { transform: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Hábitos</h1>
+    <nav class="week" aria-label="Cambiar de semana">
+      <button class="btn" id="prev" aria-label="Semana anterior">←</button>
+      <span class="range" id="range" aria-live="polite"></span>
+      <button class="btn" id="next" aria-label="Semana siguiente">→</button>
+      <button class="btn" id="now">Hoy</button>
+    </nav>
+  </header>
+
+  <form class="add" id="form" autocomplete="off">
+    <input id="name" maxlength="60" placeholder="Nuevo hábito, por ejemplo: caminar 20 min" aria-label="Nombre del hábito">
+    <button type="submit">Agregar</button>
+  </form>
+
+  <section class="board" aria-label="Seguimiento semanal">
+    <div class="grid" id="head"></div>
+    <div id="list"></div>
+  </section>
+
+  <footer>
+    <span class="summary" id="summary"></span>
+    <span>Se guarda en este navegador.</span>
+  </footer>
+</main>
+
+<script>
+  const KEY = 'habitos-v1';
+  const DAY_NAMES = ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'];
+  const $ = (s) => document.querySelector(s);
+  const els = {
+    head: $('#head'), list: $('#list'), form: $('#form'), input: $('#name'),
+    range: $('#range'), summary: $('#summary'),
+    prev: $('#prev'), next: $('#next'), now: $('#now'),
+  };
+
+  let state = load();
+  let weekOffset = 0;
+
+  function load() {
+    try {
+      const s = JSON.parse(localStorage.getItem(KEY));
+      if (s && Array.isArray(s.habits)) return { habits: s.habits, log: s.log || {} };
+    } catch (_) { /* dato corrupto: empezamos de cero */ }
+    return { habits: [], log: {} };
+  }
+  function save() {
+    localStorage.setItem(KEY, JSON.stringify(state));
+  }
+
+  function keyOf(d) {
+    return d.getFullYear() + '-' +
+      String(d.getMonth() + 1).padStart(2, '0') + '-' +
+      String(d.getDate()).padStart(2, '0');
+  }
+  function today() {
+    const d = new Date();
+    d.setHours(0, 0, 0, 0);
+    return d;
+  }
+  function addDays(d, n) {
+    const x = new Date(d);
+    x.setDate(x.getDate() + n);
+    return x;
+  }
+  function mondayOf(d) {
+    const dow = (d.getDay() + 6) % 7;
+    return addDays(d, -dow);
+  }
+  function fmtDay(d) {
+    return d.toLocaleDateString('es', { day: 'numeric', month: 'short' });
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    }[c]));
+  }
+
+  function isDone(id, key) {
+    return !!(state.log[id] && state.log[id][key]);
+  }
+  function toggle(id, key) {
+    const row = state.log[id] || (state.log[id] = {});
+    if (row[key]) delete row[key];
+    else row[key] = true;
+    save();
+  }
+  function streak(id) {
+    let d = today();
+    if (!isDone(id, keyOf(d))) d = addDays(d, -1);
+    let n = 0;
+    while (isDone(id, keyOf(d))) {
+      n++;
+      d = addDays(d, -1);
+    }
+    return n;
+  }
+  function newId() {
+    return Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  }
+
+  function render() {
+    const todayKey = keyOf(today());
+    const start = addDays(mondayOf(today()), weekOffset * 7);
+    const days = Array.from({ length: 7 }, (_, i) => addDays(start, i));
+
+    els.range.textContent = fmtDay(days[0]) + ' – ' + fmtDay(days[6]);
+    els.now.disabled = weekOffset === 0;
+
+    els.head.innerHTML = '<div class="hcell">Hábito</div>' + days.map((d, i) => {
+      const cls = keyOf(d) === todayKey ? ' is-today' : '';
+      return '<div class="hcell' + cls + '"><span>' + DAY_NAMES[i] + '</span><b>' + d.getDate() + '</b></div>';
+    }).join('');
+
+    if (!state.habits.length) {
+      els.list.innerHTML = '<p class="empty">Todavía no tenés hábitos. Agregá el primero arriba y marcalo cada día.</p>';
+    } else {
+      els.list.innerHTML = state.habits.map((h) => {
+        const id = esc(h.id);
+        const name = esc(h.name);
+        const weekDone = days.filter((d) => isDone(h.id, keyOf(d))).length;
+        const s = streak(h.id);
+        const cells = days.map((d, i) => {
+          const key = keyOf(d);
+          const on = isDone(h.id, key);
+          const future = key > todayKey;
+          const col = key === todayKey ? ' is-today-col' : '';
+          return '<button class="check' + (on ? ' on' : '') + '" data-date="' + key + '"' +
+            ' aria-pressed="' + on + '"' + (future ? ' disabled' : '') +
+            ' aria-label="' + name + ', ' + DAY_NAMES[i] + ' ' + d.getDate() + '">' +
+            (on ? '✓' : '') + '</button>';
+        }).join('');
+        return '<div class="row grid" data-id="' + id + '">' +
+          '<div class="name">' +
+            '<span class="label">' + name + '</span>' +
+            '<span class="meta">racha ' + s + ' ' + (s === 1 ? 'día' : 'días') + ' · ' + weekDone + '/7 esta semana</span>' +
+            '<button class="del" data-del="' + id + '" aria-label="Eliminar ' + name + '">eliminar</button>' +
+          '</div>' + cells + '</div>';
+      }).join('');
+    }
+
+    const n = state.habits.length;
+    const doneToday = state.habits.filter((h) => isDone(h.id, todayKey)).length;
+    els.summary.textContent = n === 0
+      ? ''
+      : (doneToday === n ? '¡Todo hecho hoy!' : 'Hoy: ' + doneToday + ' de ' + n + ' completados');
+  }
+
+  els.list.addEventListener('click', (e) => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+
+    if (btn.dataset.del) {
+      const h = state.habits.find((x) => x.id === btn.dataset.del);
+      if (h && confirm('¿Eliminar "' + h.name + '" y todo su historial?')) {
+        state.habits = state.habits.filter((x) => x !== h);
+        delete state.log[h.id];
+        save();
+        render();
+      }
+      return;
+    }
+
+    if (btn.dataset.date) {
+      const id = btn.closest('.row').dataset.id;
+      const key = btn.dataset.date;
+      toggle(id, key);
+      render();
+      const again = els.list.querySelector(
+        '.row[data-id="' + id + '"] .check[data-date="' + key + '"]'
+      );
+      if (again) again.focus();
+    }
+  });
+
+  els.form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = els.input.value.trim();
+    if (!name) return;
+    state.habits.push({ id: newId(), name });
+    save();
+    els.input.value = '';
+    render();
+    els.input.focus();
+  });
+
+  els.prev.addEventListener('click', () => { weekOffset--; render(); });
+  els.next.addEventListener('click', () => { weekOffset++; render(); });
+  els.now.addEventListener('click', () => { weekOffset = 0; render(); });
+
+  render();
+</script>
+</body>
+</html>

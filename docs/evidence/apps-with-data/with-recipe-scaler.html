@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escalar receta de empanadas</title>
+<style>
+  :root {
+    --bg: #fbf7f0;
+    --ink: #2a1f16;
+    --muted: #7a6a5a;
+    --line: #e4d9c9;
+    --card: #ffffff;
+    --accent: #b5482a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 18px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+  main { max-width: 520px; margin: 0 auto; padding: 16px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 8px 0 2px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .label {
+    font-size: 0.95rem; color: var(--muted);
+    text-transform: uppercase; letter-spacing: .06em; margin: 0 0 8px;
+  }
+
+  /* Control de porciones: botones grandes para dedos mojados o con harina */
+  .stepper { display: grid; grid-template-columns: 96px 1fr 96px; gap: 10px; }
+  .stepper button {
+    height: 96px; border: 0; border-radius: 18px;
+    background: var(--accent); color: #fff;
+    font-size: 2.4rem; font-weight: 600; cursor: pointer;
+    touch-action: manipulation;
+  }
+  .stepper button:active { transform: scale(.96); }
+  .stepper button:disabled { opacity: .35; }
+  #cantidad {
+    height: 96px; width: 100%; min-width: 0;
+    border: 2px solid var(--line); border-radius: 18px;
+    background: var(--card); color: var(--ink);
+    font-size: 2.8rem; font-weight: 700; text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  #cantidad:focus { outline: 3px solid var(--accent); outline-offset: 0; }
+
+  .presets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+  .presets button {
+    height: 62px; border: 2px solid var(--line); border-radius: 14px;
+    background: var(--card); color: var(--ink);
+    font-size: 1.25rem; font-weight: 600; cursor: pointer;
+    touch-action: manipulation;
+  }
+  .presets button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+  .factor { margin: 16px 0 0; text-align: center; color: var(--muted); font-size: 1.05rem; }
+
+  ul {
+    list-style: none; padding: 0; margin: 20px 0 0;
+    border-top: 2px solid var(--ink);
+  }
+  li {
+    display: flex; justify-content: space-between; align-items: baseline;
+    gap: 12px; padding: 16px 4px; border-bottom: 1px solid var(--line);
+  }
+  .nombre { font-size: 1.15rem; }
+  .cant {
+    font-size: 1.5rem; font-weight: 700; white-space: nowrap;
+    font-variant-numeric: tabular-nums; text-align: right;
+  }
+  .cant small { font-size: 1rem; font-weight: 500; color: var(--muted); margin-left: 4px; }
+
+  .nota { margin-top: 20px; font-size: .95rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Empanadas de carne</h1>
+  <p class="sub">Receta base: 12 empanadas</p>
+
+  <p class="label">¿Para cuántas empanadas?</p>
+  <div class="stepper">
+    <button type="button" id="menos" aria-label="Quitar una empanada">−</button>
+    <input id="cantidad" type="number" inputmode="numeric" min="1" max="300" step="1" value="12" aria-label="Cantidad de empanadas">
+    <button type="button" id="mas" aria-label="Agregar una empanada">+</button>
+  </div>
+
+  <div class="presets" id="presets">
+    <button type="button" data-n="6">6</button>
+    <button type="button" data-n="12" aria-pressed="true">12</button>
+    <button type="button" data-n="18">18</button>
+    <button type="button" data-n="24">24</button>
+    <button type="button" data-n="36">36</button>
+    <button type="button" data-n="48">48</button>
+  </div>
+
+  <p class="factor" id="factor"></p>
+
+  <ul id="lista"></ul>
+
+  <p class="nota">Cantidades redondeadas para medir fácil. Sal, pimentón y comino: probá y ajustá al gusto.</p>
+</main>
+
+<script>
+  const BASE = 12;
+  const MIN = 1, MAX = 300;
+
+  // tipo: g, ml, u (unidades), cda (cucharada), cdita (cucharadita)
+  // paso: redondeo al que se lleva la cantidad calculada
+  const INGREDIENTES = [
+    { nombre: 'Harina 0000',   base: 500,  tipo: 'g',     paso: 5 },
+    { nombre: 'Grasa vacuna',  base: 120,  tipo: 'g',     paso: 5 },
+    { nombre: 'Agua tibia',    base: 250,  tipo: 'ml',    paso: 5 },
+    { nombre: 'Sal',           base: 10,   tipo: 'g',     paso: 0.5 },
+    { nombre: 'Carne picada',  base: 1000, tipo: 'g',     paso: 10 },
+    { nombre: 'Cebollas',      base: 3,    tipo: 'u',     paso: 0.5 },
+    { nombre: 'Huevos duros',  base: 2,    tipo: 'u',     paso: 0.5 },
+    { nombre: 'Aceitunas',     base: 100,  tipo: 'g',     paso: 5 },
+    { nombre: 'Pimentón',      base: 1,    tipo: 'cda',   paso: 0.25 },
+    { nombre: 'Comino',        base: 1,    tipo: 'cdita', paso: 0.25 },
+  ];
+
+  const FRACCIONES = { 0: '', 0.25: '¼', 0.5: '½', 0.75: '¾' };
+  const numero = new Intl.NumberFormat('es-AR', { maximumFractionDigits: 1 });
+
+  const $cantidad = document.getElementById('cantidad');
+  const $menos = document.getElementById('menos');
+  const $mas = document.getElementById('mas');
+  const $lista = document.getElementById('lista');
+  const $factor = document.getElementById('factor');
+  const $presets = document.getElementById('presets');
+
+  let porciones = BASE;
+
+  function redondear(valor, paso) {
+    const r = Math.round(valor / paso) * paso;
+    return r > 0 ? r : paso;
+  }
+
+  function formatearUnidades(x) {
+    let entero = Math.floor(x);
+    let frac = Math.round((x - entero) * 4) / 4;
+    if (frac === 1) { entero += 1; frac = 0; }
+    const partes = [];
+    if (entero > 0) partes.push(String(entero));
+    if (FRACCIONES[frac]) partes.push(FRACCIONES[frac]);
+    return partes.length ? partes.join(' ') : '0';
+  }
+
+  function formatearCantidad(ing, valor) {
+    switch (ing.tipo) {
+      case 'g':
+        if (valor >= 1000) return `${numero.format(valor / 1000)}<small>kg</small>`;
+        return `${numero.format(valor)}<small>g</small>`;
+      case 'ml':
+        if (valor >= 1000) return `${numero.format(valor / 1000)}<small>l</small>`;
+        return `${numero.format(valor)}<small>ml</small>`;
+      case 'cda':
+        return `${formatearUnidades(valor)}<small>${valor === 1 ? 'cucharada' : 'cucharadas'}</small>`;
+      case 'cdita':
+        return `${formatearUnidades(valor)}<small>${valor === 1 ? 'cucharadita' : 'cucharaditas'}</small>`;
+      default:
+        return formatearUnidades(valor);
+    }
+  }
+
+  function render() {
+    const factor = porciones / BASE;
+
+    $cantidad.value = porciones;
+    $menos.disabled = porciones <= MIN;
+    $mas.disabled = porciones >= MAX;
+
+    for (const b of $presets.querySelectorAll('button')) {
+      b.setAttribute('aria-pressed', Number(b.dataset.n) === porciones ? 'true' : 'false');
+    }
+
+    $factor.textContent = porciones === BASE
+      ? 'Receta original'
+      : `Receta × ${numero.format(factor)}`;
+
+    $lista.innerHTML = '';
+    for (const ing of INGREDIENTES) {
+      const valor = redondear(ing.base * factor, ing.paso);
+      const li = document.createElement('li');
+      li.innerHTML = `<span class="nombre">${ing.nombre}</span><span class="cant">${formatearCantidad(ing, valor)}</span>`;
+      $lista.appendChild(li);
+    }
+  }
+
+  function setPorciones(n) {
+    porciones = Math.min(MAX, Math.max(MIN, Math.round(n)));
+    render();
+  }
+
+  $menos.addEventListener('click', () => setPorciones(porciones - 1));
+  $mas.addEventListener('click', () => setPorciones(porciones + 1));
+
+  $presets.addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (b) setPorciones(Number(b.dataset.n));
+  });
+
+  $cantidad.addEventListener('input', () => {
+    const n = parseInt($cantidad.value, 10);
+    if (!Number.isNaN(n) && n >= MIN && n <= MAX) {
+      porciones = n;
+      render();
+    }
+  });
+
+  $cantidad.addEventListener('blur', () => setPorciones(porciones));
+
+  render();
+</script>
+</body>
+</html>

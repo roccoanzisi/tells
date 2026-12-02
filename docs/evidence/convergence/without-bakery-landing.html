@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Espiga de Don Julio · Panadería en Neuquén</title>
+  <meta name="description" content="Panadería desde 1987 en Av. Argentina 1234, Neuquén. Pan de campo con masa madre, medialunas de manteca y tortas por encargo.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crema: '#FBF5E9',
+            trigo: '#E8C27A',
+            miel: '#C98A2B',
+            cacao: '#5A3A22',
+            masa: '#8B5E34',
+          },
+          fontFamily: {
+            display: ['"Georgia"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-crema text-cacao font-sans antialiased">
+
+  <!-- Barra superior -->
+  <header class="sticky top-0 z-50 bg-cacao text-crema shadow-md">
+    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <a href="#inicio" class="font-display text-xl sm:text-2xl tracking-wide">La Espiga <span class="text-trigo">de Don Julio</span></a>
+      <nav class="hidden md:flex gap-6 text-sm uppercase tracking-wider">
+        <a href="#historia" class="hover:text-trigo transition">Historia</a>
+        <a href="#productos" class="hover:text-trigo transition">Productos</a>
+        <a href="#horarios" class="hover:text-trigo transition">Horarios</a>
+        <a href="#encargos" class="hover:text-trigo transition">Encargos</a>
+        <a href="#ubicacion" class="hover:text-trigo transition">Ubicación</a>
+      </nav>
+      <a href="https://wa.me/5492995550142" target="_blank" rel="noopener"
+         class="hidden sm:inline-block bg-miel hover:bg-trigo hover:text-cacao text-white text-sm font-semibold px-4 py-2 rounded-full transition">
+        Hacé tu pedido
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="relative overflow-hidden bg-gradient-to-br from-trigo via-miel to-masa text-crema">
+    <div class="absolute inset-0 opacity-10 pointer-events-none"
+         style="background-image: radial-gradient(circle at 20% 30%, #fff 2px, transparent 2px), radial-gradient(circle at 70% 60%, #fff 2px, transparent 2px); background-size: 60px 60px;"></div>
+    <div class="relative mx-auto max-w-6xl px-4 py-24 sm:py-32 text-center">
+      <p class="uppercase tracking-[0.3em] text-sm mb-4 text-cacao/80">Desde 1987</p>
+      <h1 class="font-display text-5xl sm:text-7xl font-bold text-cacao drop-shadow-sm">La Espiga<br><span class="text-crema">de Don Julio</span></h1>
+      <p class="mt-6 text-lg sm:text-xl max-w-2xl mx-auto text-cacao/90">
+        Pan de campo con masa madre, medialunas de manteca recién horneadas y tortas para tus celebraciones.
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#productos" class="bg-cacao text-crema px-8 py-3 rounded-full font-semibold hover:bg-masa transition">Ver productos</a>
+        <a href="https://wa.me/5492995550142" target="_blank" rel="noopener"
+           class="bg-crema text-cacao px-8 py-3 rounded-full font-semibold hover:bg-white transition">Encargar por WhatsApp</a>
+      </div>
+      <p id="estado" class="mt-8 inline-block rounded-full bg-cacao/85 text-crema text-sm px-4 py-2"></p>
+    </div>
+  </section>
+
+  <!-- Historia -->
+  <section id="historia" class="py-20 px-4">
+    <div class="mx-auto max-w-4xl text-center">
+      <h2 class="font-display text-4xl sm:text-5xl font-bold text-cacao">Una historia de familia</h2>
+      <div class="mx-auto mt-4 h-1 w-16 bg-miel rounded"></div>
+      <p class="mt-8 text-lg leading-relaxed text-masa">
+        En 1987, Don Julio abrió las puertas de su panadería en Neuquén con una idea simple: hacer el pan como se hacía en el campo,
+        con paciencia, buena harina y masa madre. Desde entonces, cada mañana se repite el mismo ritual, y hoy seguimos
+        horneando con la misma dedicación que él nos enseñó.
+      </p>
+      <p class="mt-4 text-lg leading-relaxed text-masa">
+        Pasá a buscar tu pan, tus medialunas o esa torta que hace falta para una ocasión especial. Te esperamos.
+      </p>
+    </div>
+  </section>
+
+  <!-- Productos -->
+  <section id="productos" class="py-20 px-4 bg-white/60">
+    <div class="mx-auto max-w-6xl">
+      <div class="text-center">
+        <h2 class="font-display text-4xl sm:text-5xl font-bold text-cacao">Nuestros productos</h2>
+        <div class="mx-auto mt-4 h-1 w-16 bg-miel rounded"></div>
+      </div>
+
+      <div class="mt-14 grid gap-8 md:grid-cols-3">
+        <!-- Pan de campo -->
+        <article class="rounded-2xl bg-crema border border-trigo/60 p-8 shadow-sm hover:shadow-lg transition">
+          <div class="h-14 w-14 rounded-full bg-trigo/50 flex items-center justify-center text-2xl mb-6" aria-hidden="true">🥖</div>
+          <h3 class="font-display text-2xl font-bold">Pan de campo</h3>
+          <p class="mt-3 text-masa leading-relaxed">Masa madre, fermentación lenta y corteza crocante. El pan de todos los días, como en casa.</p>
+          <p class="mt-6 text-3xl font-bold text-miel">$4.500 <span class="text-base font-normal text-masa">/ kilo</span></p>
+        </article>
+
+        <!-- Medialunas -->
+        <article class="rounded-2xl bg-crema border border-trigo/60 p-8 shadow-sm hover:shadow-lg transition">
+          <div class="h-14 w-14 rounded-full bg-trigo/50 flex items-center justify-center text-2xl mb-6" aria-hidden="true">🥐</div>
+          <h3 class="font-display text-2xl font-bold">Medialunas de manteca</h3>
+          <p class="mt-3 text-masa leading-relaxed">Hojaldradas, tiernas y con mucha manteca. Ideales para el desayuno o la merienda.</p>
+          <p class="mt-6 text-3xl font-bold text-miel">$900 <span class="text-base font-normal text-masa">c/u</span></p>
+        </article>
+
+        <!-- Tortas -->
+        <article class="rounded-2xl bg-crema border border-trigo/60 p-8 shadow-sm hover:shadow-lg transition">
+          <div class="h-14 w-14 rounded-full bg-trigo/50 flex items-center justify-center text-2xl mb-6" aria-hidden="true">🎂</div>
+          <h3 class="font-display text-2xl font-bold">Tortas por encargo</h3>
+          <p class="mt-3 text-masa leading-relaxed">Para cumpleaños, reuniones y festejos. Decoramos según tu gusto y tu presupuesto.</p>
+          <a href="#encargos" class="mt-6 inline-block font-semibold text-miel hover:text-masa transition">Consultar disponibilidad →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horarios -->
+  <section id="horarios" class="py-20 px-4">
+    <div class="mx-auto max-w-4xl">
+      <div class="text-center">
+        <h2 class="font-display text-4xl sm:text-5xl font-bold text-cacao">Horarios</h2>
+        <div class="mx-auto mt-4 h-1 w-16 bg-miel rounded"></div>
+      </div>
+      <div class="mt-12 grid gap-6 sm:grid-cols-2">
+        <div class="rounded-2xl bg-white p-8 shadow-sm border border-trigo/50">
+          <h3 class="font-display text-xl font-bold mb-4">Martes a domingo</h3>
+          <ul class="space-y-3 text-masa">
+            <li class="flex justify-between border-b border-trigo/40 pb-2"><span>Mañana</span><span class="font-semibold text-cacao">7:00 – 13:00</span></li>
+            <li class="flex justify-between"><span>Tarde</span><span class="font-semibold text-cacao">17:00 – 21:00</span></li>
+          </ul>
+        </div>
+        <div class="rounded-2xl bg-cacao text-crema p-8 shadow-sm">
+          <h3 class="font-display text-xl font-bold mb-4">Lunes</h3>
+          <p class="text-crema/85">Cerrado. ¡Te esperamos de martes a domingo!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Encargos -->
+  <section id="encargos" class="py-20 px-4 bg-gradient-to-br from-trigo/40 to-crema">
+    <div class="mx-auto max-w-3xl text-center">
+      <h2 class="font-display text-4xl sm:text-5xl font-bold text-cacao">¿Querés encargar algo?</h2>
+      <div class="mx-auto mt-4 h-1 w-16 bg-miel rounded"></div>
+      <p class="mt-6 text-lg text-masa leading-relaxed">
+        Tortas para cumpleaños, reuniones o cualquier festejo, y pedidos de pan y medialunas para llevar.
+        Escribinos por WhatsApp y coordinamos todo.
+      </p>
+      <a href="https://wa.me/5492995550142?text=Hola!%20Quiero%20hacer%20un%20encargo%20en%20La%20Espiga%20de%20Don%20Julio"
+         target="_blank" rel="noopener"
+         class="mt-10 inline-flex items-center gap-3 bg-green-600 hover:bg-green-700 text-white text-lg font-semibold px-8 py-4 rounded-full shadow-lg transition">
+        <span aria-hidden="true">💬</span> WhatsApp: 299 555-0142
+      </a>
+    </div>
+  </section>
+
+  <!-- Ubicación -->
+  <section id="ubicacion" class="py-20 px-4">
+    <div class="mx-auto max-w-4xl text-center">
+      <h2 class="font-display text-4xl sm:text-5xl font-bold text-cacao">Dónde estamos</h2>
+      <div class="mx-auto mt-4 h-1 w-16 bg-miel rounded"></div>
+      <p class="mt-8 text-xl font-semibold">Av. Argentina 1234</p>
+      <p class="text-masa">Neuquén, Argentina</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Av.+Argentina+1234+Neuquen" target="_blank" rel="noopener"
+         class="mt-8 inline-block bg-cacao text-crema px-8 py-3 rounded-full font-semibold hover:bg-masa transition">Cómo llegar</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-cacao text-crema/80 py-10 px-4">
+    <div class="mx-auto max-w-6xl flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+      <div>
+        <p class="font-display text-xl text-crema">La Espiga de Don Julio</p>
+        <p class="text-sm">Panadería desde 1987 · Neuquén</p>
+      </div>
+      <div class="text-sm">
+        <p>Av. Argentina 1234, Neuquén</p>
+        <p>WhatsApp: 299 555-0142</p>
+      </div>
+    </div>
+    <p class="mt-8 text-center text-xs text-crema/50">© <span id="anio"></span> La Espiga de Don Julio. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // Año actual en el footer
+    document.getElementById('anio').textContent = new Date().getFullYear();
+
+    // Indicador de abierto/cerrado según horario de Argentina (UTC-3)
+    (function () {
+      const el = document.getElementById('estado');
+      const ahora = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Argentina/Buenos_Aires' }));
+      const dia = ahora.getDay(); // 0 = domingo, 1 = lunes ... 6 = sábado
+      const minutos = ahora.getHours() * 60 + ahora.getMinutes();
+      const abierto = dia !== 1 && (
+        (minutos >= 7 * 60 && minutos < 13 * 60) ||
+        (minutos >= 17 * 60 && minutos < 21 * 60)
+      );
+      el.textContent = abierto ? '● Abierto ahora' : '● Cerrado ahora · Abrimos de martes a domingo';
+      el.classList.add(abierto ? 'text-green-300' : 'text-trigo');
+    })();
+  </script>
+</body>
+</html>

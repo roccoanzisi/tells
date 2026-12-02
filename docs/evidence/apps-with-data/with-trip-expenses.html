@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mendoza: gastos compartidos</title>
+<style>
+  :root {
+    --paper: #f4eee2;
+    --card: #fffaf0;
+    --ink: #2a211e;
+    --muted: #7b6b63;
+    --line: #e0d3bf;
+    --wine: #6b1f2e;
+    --wine-dark: #521522;
+    --olive: #4d6a38;
+    --debt: #a3261f;
+    --focus: #d19a2e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  header {
+    background: var(--wine);
+    color: #fbf4e8;
+    padding: 20px 20px 18px;
+  }
+  header h1 {
+    margin: 0;
+    font: 700 26px/1.1 Georgia, "Times New Roman", serif;
+  }
+  header p { margin: 4px 0 0; opacity: .8; font-size: 14px; }
+  main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    gap: 20px;
+  }
+  @media (min-width: 840px) {
+    main { grid-template-columns: 360px 1fr; align-items: start; }
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 18px;
+  }
+  h2 { margin: 0 0 12px; font: 700 19px Georgia, "Times New Roman", serif; }
+  h2 small { font: 400 13px system-ui, sans-serif; color: var(--muted); margin-left: 6px; }
+
+  /* Formulario */
+  form { display: grid; gap: 14px; }
+  label { display: grid; gap: 5px; font-size: 14px; color: var(--muted); }
+  input, select, button { font: inherit; }
+  input[type=text], input[type=search], input:not([type]), select {
+    width: 100%;
+    padding: 10px 11px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: #fff;
+    color: var(--ink);
+  }
+  input:focus, select:focus, button:focus-visible, .chk:focus-within {
+    outline: 3px solid var(--focus);
+    outline-offset: 1px;
+  }
+  .amount-input { font-size: 20px; font-variant-numeric: tabular-nums; }
+  fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 6px; }
+  legend { font-size: 14px; color: var(--muted); padding: 0; margin-bottom: 6px; }
+  .checks { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chk {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: #fff;
+    cursor: pointer;
+    user-select: none;
+  }
+  .chk input { margin: 0; accent-color: var(--wine); }
+  .chk:has(input:checked) { border-color: var(--wine); background: #f6e9ea; }
+  .split-tools { display: flex; gap: 12px; font-size: 13px; }
+  .link {
+    background: none; border: 0; padding: 0; color: var(--wine);
+    text-decoration: underline; cursor: pointer;
+  }
+  .primary {
+    padding: 12px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--wine);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .primary:hover { background: var(--wine-dark); }
+  .error { min-height: 1.2em; margin: 0; color: var(--debt); font-size: 14px; }
+
+  /* Saldos */
+  .total { font: 700 30px Georgia, serif; font-variant-numeric: tabular-nums; margin: 0; }
+  .muted { color: var(--muted); font-size: 14px; }
+  .balances { list-style: none; margin: 0; padding: 0; }
+  .balances li {
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding: 9px 0;
+    border-bottom: 1px dashed var(--line);
+    font-variant-numeric: tabular-nums;
+  }
+  .balances li:last-child { border-bottom: 0; }
+  .pos { color: var(--olive); font-weight: 700; }
+  .neg { color: var(--debt); font-weight: 700; }
+  .zero { color: var(--muted); }
+  .settle { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .settle li {
+    padding: 12px 14px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--wine);
+    border-radius: 4px;
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px;
+  }
+  .settle strong { font-weight: 700; }
+  .amt { font-variant-numeric: tabular-nums; font-weight: 700; }
+
+  /* Lista de gastos */
+  .expenses { list-style: none; margin: 0; padding: 0; }
+  .expenses li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .expenses li:last-child { border-bottom: 0; }
+  .exp-desc { font-weight: 700; }
+  .exp-amt { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+  .exp-meta { grid-column: 1 / -1; font-size: 14px; color: var(--muted); }
+  .exp-meta b { color: var(--ink); font-weight: 600; }
+  .del {
+    background: none; border: 0; color: var(--muted);
+    font-size: 13px; padding: 2px 0; cursor: pointer;
+    justify-self: end; grid-column: 1 / -1;
+  }
+  .del:hover { color: var(--debt); text-decoration: underline; }
+  .empty { color: var(--muted); padding: 18px 0; margin: 0; }
+  .footer-tools { margin-top: 14px; text-align: right; }
+  .footer-tools .link { font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mendoza</h1>
+  <p>Gastos compartidos entre Fer, Caro, Nico y Juli. Se guarda en este navegador.</p>
+</header>
+
+<main>
+  <section aria-labelledby="h-cargar">
+    <h2 id="h-cargar">Cargar gasto</h2>
+    <form id="form" novalidate>
+      <label>
+        Qué se pagó
+        <input type="text" name="desc" maxlength="80" placeholder="Ej: asado en la bodega" autocomplete="off">
+      </label>
+
+      <label>
+        Cuánto
+        <input type="text" name="amount" class="amount-input" inputmode="numeric" placeholder="$ 0" autocomplete="off">
+      </label>
+
+      <label>
+        Quién pagó
+        <select name="payer" id="payer"></select>
+      </label>
+
+      <fieldset>
+        <legend>Entre quiénes se divide</legend>
+        <div class="checks" id="checks"></div>
+        <div class="split-tools">
+          <button type="button" class="link" id="all">Todos</button>
+          <button type="button" class="link" id="none">Ninguno</button>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="primary">Agregar gasto</button>
+      <p class="error" id="err" role="alert"></p>
+    </form>
+  </section>
+
+  <div style="display:grid; gap:20px; min-width:0;">
+    <section aria-labelledby="h-saldos">
+      <h2 id="h-saldos">Quién le debe a quién</h2>
+      <p class="muted" style="margin:0 0 4px">Gasto total del viaje</p>
+      <p class="total" id="total">$ 0</p>
+      <p class="muted" style="margin:14px 0 6px">Saldo de cada uno</p>
+      <ul class="balances" id="balances"></ul>
+      <p class="muted" style="margin:18px 0 8px">Para saldar todo</p>
+      <ul class="settle" id="settle"></ul>
+    </section>
+
+    <section aria-labelledby="h-gastos">
+      <h2 id="h-gastos">Gastos <small id="count"></small></h2>
+      <ul class="expenses" id="list"></ul>
+      <p class="empty" id="empty" hidden>Todavía no hay gastos. Cargá el primero desde el formulario.</p>
+      <div class="footer-tools">
+        <button type="button" class="link" id="clear">Borrar todos los gastos</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+(() => {
+  const PEOPLE = ["Fer", "Caro", "Nico", "Juli"];
+  const KEY = "mendoza-gastos-v1";
+  const fmt = new Intl.NumberFormat("es-AR", {
+    style: "currency", currency: "ARS", maximumFractionDigits: 0
+  });
+
+  const SEED = [
+    { id: "s1", desc: "Nafta",              amount: 84000, payer: "Fer",  among: ["Fer", "Caro", "Nico", "Juli"] },
+    { id: "s2", desc: "Cabaña 3 noches",    amount: 210000, payer: "Caro", among: ["Fer", "Caro", "Nico", "Juli"] },
+    { id: "s3", desc: "Bodega Zuccardi",    amount: 36000, payer: "Nico", among: ["Nico", "Juli", "Fer"] },
+    { id: "s4", desc: "Súper",              amount: 47500, payer: "Juli", among: ["Fer", "Caro", "Nico", "Juli"] }
+  ];
+
+  let expenses = load();
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  /* ---------- Almacenamiento ---------- */
+  function load() {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (raw === null) {
+        const seeded = SEED.map((e) => ({ ...e }));
+        localStorage.setItem(KEY, JSON.stringify(seeded));
+        return seeded;
+      }
+      const data = JSON.parse(raw);
+      return Array.isArray(data) ? data : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(expenses));
+    } catch {
+      $("err").textContent = "No se pudo guardar en el navegador. Revisá que no esté en modo privado.";
+    }
+  }
+
+  /* ---------- Cálculos (en pesos enteros) ---------- */
+  // Reparte el monto en partes enteras; los pesos sobrantes van a los primeros.
+  function splitEqual(amount, people) {
+    const n = people.length;
+    const base = Math.floor(amount / n);
+    const extra = amount - base * n;
+    return people.map((p, i) => ({ person: p, share: base + (i < extra ? 1 : 0) }));
+  }
+
+  function computeBalances(list) {
+    const bal = Object.fromEntries(PEOPLE.map((p) => [p, 0]));
+    for (const e of list) {
+      bal[e.payer] += e.amount;
+      for (const { person, share } of splitEqual(e.amount, e.among)) bal[person] -= share;
+    }
+    return bal;
+  }
+
+  // Deudas mínimas: cada deudor paga a los acreedores hasta quedar en cero.
+  function settle(bal) {
+    const debtors = [], creditors = [];
+    for (const [person, v] of Object.entries(bal)) {
+      if (v < 0) debtors.push({ person, v: -v });
+      else if (v > 0) creditors.push({ person, v });
+    }
+    debtors.sort((a, b) => b.v - a.v);
+    creditors.sort((a, b) => b.v - a.v);
+
+    const out = [];
+    let i = 0, j = 0;
+    while (i < debtors.length && j < creditors.length) {
+      const amt = Math.min(debtors[i].v, creditors[j].v);
+      out.push({ from: debtors[i].person, to: creditors[j].person, amount: amt });
+      debtors[i].v -= amt;
+      creditors[j].v -= amt;
+      if (debtors[i].v === 0) i++;
+      if (creditors[j].v === 0) j++;
+    }
+    return out;
+  }
+
+  /* ---------- Render ---------- */
+  function renderForm() {
+    $("payer").innerHTML = PEOPLE.map((p) => `<option value="${p}">${p}</option>`).join("");
+    $("checks").innerHTML = PEOPLE.map((p) =>
+      `<label class="chk"><input type="checkbox" name="among" value="${p}" checked> ${p}</label>`
+    ).join("");
+  }
+
+  function renderBalances() {
+    const bal = computeBalances(expenses);
+    const total = expenses.reduce((s, e) => s + e.amount, 0);
+    $("total").textContent = fmt.format(total);
+
+    $("balances").innerHTML = PEOPLE.map((p) => {
+      const v = bal[p];
+      const cls = v > 0 ? "pos" : v < 0 ? "neg" : "zero";
+      const label = v > 0 ? "le deben" : v < 0 ? "debe" : "en cero";
+      const amount = v === 0 ? fmt.format(0) : fmt.format(Math.abs(v));
+      return `<li><span>${p} <span class="muted">${label}</span></span><span class="${cls}">${amount}</span></li>`;
+    }).join("");
+
+    const transfers = settle(bal);
+    $("settle").innerHTML = transfers.length
+      ? transfers.map((t) =>
+          `<li><span><strong>${esc(t.from)}</strong> le paga a <strong>${esc(t.to)}</strong></span>` +
+          `<span class="amt">${fmt.format(t.amount)}</span></li>`
+        ).join("")
+      : `<li class="muted" style="border:0;padding:0">${expenses.length ? "Todas las cuentas están en cero." : "Cuando cargues gastos, acá aparece quién le debe a quién."}</li>`;
+  }
+
+  function renderList() {
+    const items = [...expenses].reverse();
+    $("count").textContent = items.length ? `(${items.length})` : "";
+    $("empty").hidden = items.length > 0;
+    $("list").innerHTML = items.map((e) => {
+      const split = e.among.length === PEOPLE.length
+        ? "entre los 4"
+        : e.among.join(", ");
+      const share = fmt.format(splitEqual(e.amount, e.among)[0].share);
+      return `<li>
+        <span class="exp-desc">${esc(e.desc)}</span>
+        <span class="exp-amt">${fmt.format(e.amount)}</span>
+        <span class="exp-meta">Pagó <b>${esc(e.payer)}</b> · ${esc(split)} · ${share} c/u</span>
+        <button type="button" class="del" data-id="${esc(e.id)}">Eliminar</button>
+      </li>`;
+    }).join("");
+  }
+
+  function renderAll() {
+    renderBalances();
+    renderList();
+  }
+
+  /* ---------- Eventos ---------- */
+  $("form").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const desc = $("form").desc.value.trim();
+    const digits = $("form").amount.value.replace(/\D/g, "");
+    const amount = Number(digits);
+    const payer = $("payer").value;
+    const among = [...document.querySelectorAll('input[name="among"]:checked')].map((c) => c.value);
+    const err = $("err");
+
+    if (!desc) { err.textContent = "Poné una descripción del gasto."; $("form").desc.focus(); return; }
+    if (!digits || amount <= 0) { err.textContent = "Ingresá un monto mayor a cero."; $("form").amount.focus(); return; }
+    if (among.length === 0) { err.textContent = "Elegí al menos una persona para dividir el gasto."; return; }
+
+    err.textContent = "";
+    expenses.push({
+      id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7),
+      desc,
+      amount,
+      payer,
+      among: PEOPLE.filter((p) => among.includes(p))
+    });
+    save();
+    renderAll();
+
+    $("form").desc.value = "";
+    $("form").amount.value = "";
+    $("form").desc.focus();
+  });
+
+  $("form").amount.addEventListener("input", (ev) => {
+    const digits = ev.target.value.replace(/\D/g, "");
+    ev.target.value = digits ? Number(digits).toLocaleString("es-AR") : "";
+  });
+
+  $("all").addEventListener("click", () => {
+    document.querySelectorAll('input[name="among"]').forEach((c) => (c.checked = true));
+  });
+  $("none").addEventListener("click", () => {
+    document.querySelectorAll('input[name="among"]').forEach((c) => (c.checked = false));
+  });
+
+  $("list").addEventListener("click", (ev) => {
+    const btn = ev.target.closest(".del");
+    if (!btn) return;
+    const e = expenses.find((x) => x.id === btn.dataset.id);
+    if (!e) return;
+    if (!confirm(`¿Eliminar "${e.desc}" por ${fmt.format(e.amount)}?`)) return;
+    expenses = expenses.filter((x) => x.id !== e.id);
+    save();
+    renderAll();
+  });
+
+  $("clear").addEventListener("click", () => {
+    if (!expenses.length) return;
+    if (!confirm("¿Borrar todos los gastos? Esta acción no se puede deshacer.")) return;
+    expenses = [];
+    save();
+    renderAll();
+  });
+
+  renderForm();
+  renderAll();
+})();
+</script>
+</body>
+</html>

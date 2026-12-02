@@ -1,0 +1,30 @@
+{
+  "provider": "codex",
+  "prompt": "Flat digital illustration: a sheet of 3 stickers in a 2x2 grid, all in one consistent style. warm bakery illustration with soft brown outlines and simple appetizing shapes. Palette: #D9A05B, #8B5E3C, #FFF1D6. Each sticker is die-cut with a thick white border, all well separated with generous space and away from the edges, on a pure flat magenta #FF00FF background, completely uniform, no shadows on the background, no text, no letters, square format. The stickers, in reading order: 1) pan de campo 2) medialuna 3) torta de cumpleaños.",
+  "style": "warm bakery illustration with soft brown outlines and simple appetizing shapes",
+  "palette": [
+    "#D9A05B",
+    "#8B5E3C",
+    "#FFF1D6"
+  ],
+  "files": [
+    {
+      "subject": "pan de campo",
+      "file": "pan-de-campo.png",
+      "width": 553,
+      "height": 470
+    },
+    {
+      "subject": "medialuna",
+      "file": "medialuna.png",
+      "width": 550,
+      "height": 421
+    },
+    {
+      "subject": "torta de cumpleaños",
+      "file": "torta-de-cumpleanos.png",
+      "width": 554,
+      "height": 530
+    }
+  ]
+}

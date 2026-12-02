@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finanzas Personales</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --text: #1f2933;
+    --muted: #6b7785;
+    --border: #e1e6ec;
+    --income: #15803d;
+    --expense: #b91c1c;
+    --accent: #2563eb;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  header {
+    background: var(--accent);
+    color: #fff;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header h1 { margin: 0; font-size: 1.4rem; }
+  header .month-nav { display: flex; align-items: center; gap: .5rem; }
+  header button, .btn {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: .5rem .9rem;
+    font: inherit;
+  }
+  header button { background: rgba(255,255,255,.2); color: #fff; }
+  header button:hover { background: rgba(255,255,255,.35); }
+  #monthLabel { min-width: 10rem; text-align: center; font-weight: 600; text-transform: capitalize; }
+
+  main {
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    display: grid;
+    gap: 1.5rem;
+  }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.1rem 1.25rem;
+  }
+  .card h2 { margin: 0 0 .35rem; font-size: .85rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
+  .card .amount { font-size: 1.6rem; font-weight: 700; }
+  .income { color: var(--income); }
+  .expense { color: var(--expense); }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  @media (max-width: 800px) { .two-col { grid-template-columns: 1fr; } }
+
+  h3 { margin: 0 0 1rem; font-size: 1.05rem; }
+  form .row { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: .75rem; }
+  form label { display: flex; flex-direction: column; gap: .3rem; font-size: .85rem; color: var(--muted); }
+  input, select {
+    font: inherit;
+    padding: .55rem .65rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--text);
+  }
+  input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .type-switch { display: flex; gap: .5rem; margin-bottom: .75rem; }
+  .type-switch label {
+    flex: 1; text-align: center; padding: .55rem; border: 1px solid var(--border);
+    border-radius: 8px; cursor: pointer; color: var(--text); font-size: .95rem;
+  }
+  .type-switch input { display: none; }
+  .type-switch input:checked + span { font-weight: 700; }
+  .type-switch label:has(input:checked) { border-color: var(--accent); background: #eef4ff; }
+  .btn-primary { background: var(--accent); color: #fff; width: 100%; }
+  .btn-primary:hover { filter: brightness(1.08); }
+  .btn-ghost { background: transparent; color: var(--muted); border: 1px solid var(--border); }
+  .btn-ghost:hover { color: var(--text); }
+
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  th, td { text-align: left; padding: .55rem .4rem; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: .8rem; text-transform: uppercase; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .del { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 1.1rem; padding: 0 .3rem; }
+  .del:hover { color: var(--expense); }
+  .tag { display: inline-block; padding: .1rem .5rem; border-radius: 999px; background: #eef1f5; font-size: .78rem; color: var(--muted); }
+  .empty { color: var(--muted); text-align: center; padding: 1.5rem 0; }
+
+  .toolbar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+  .toolbar .filters { display: flex; gap: .5rem; flex-wrap: wrap; }
+  .toolbar input[type="search"] { min-width: 180px; }
+  .table-wrap { overflow-x: auto; }
+  .cat-bar { height: 6px; background: #eef1f5; border-radius: 999px; overflow: hidden; margin-top: .35rem; }
+  .cat-bar span { display: block; height: 100%; background: var(--expense); }
+  footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 1rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Finanzas Personales</h1>
+  <div class="month-nav">
+    <button id="prevMonth" title="Mes anterior">&larr;</button>
+    <span id="monthLabel"></span>
+    <button id="nextMonth" title="Mes siguiente">&rarr;</button>
+    <button id="thisMonth" title="Ir al mes actual">Hoy</button>
+  </div>
+</header>
+
+<main>
+  <section class="cards">
+    <div class="card">
+      <h2>Ingresos</h2>
+      <div class="amount income" id="totalIncome">$0,00</div>
+    </div>
+    <div class="card">
+      <h2>Gastos</h2>
+      <div class="amount expense" id="totalExpense">$0,00</div>
+    </div>
+    <div class="card">
+      <h2>Balance</h2>
+      <div class="amount" id="balance">$0,00</div>
+    </div>
+    <div class="card">
+      <h2>Tasa de ahorro</h2>
+      <div class="amount" id="savingsRate">0%</div>
+    </div>
+  </section>
+
+  <div class="two-col">
+    <section class="card">
+      <h3>Nuevo movimiento</h3>
+      <form id="txForm">
+        <div class="type-switch">
+          <label><input type="radio" name="type" value="expense" checked><span>Gasto</span></label>
+          <label><input type="radio" name="type" value="income"><span>Ingreso</span></label>
+        </div>
+        <div class="row">
+          <label>Monto
+            <input type="number" name="amount" step="0.01" min="0.01" required placeholder="0,00">
+          </label>
+          <label>Fecha
+            <input type="date" name="date" required>
+          </label>
+        </div>
+        <div class="row">
+          <label>Categoría
+            <select name="category" id="categorySelect"></select>
+          </label>
+          <label>Descripción
+            <input type="text" name="description" maxlength="80" placeholder="Ej: Supermercado">
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary">Agregar</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h3>Gastos por categoría</h3>
+      <div id="categoryBreakdown"></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="toolbar">
+      <h3 style="margin:0">Movimientos del mes</h3>
+      <div class="filters">
+        <select id="filterType">
+          <option value="all">Todos</option>
+          <option value="income">Ingresos</option>
+          <option value="expense">Gastos</option>
+        </select>
+        <input type="search" id="searchInput" placeholder="Buscar...">
+        <button class="btn btn-ghost" id="exportBtn">Exportar</button>
+        <button class="btn btn-ghost" id="importBtn">Importar</button>
+        <input type="file" id="importFile" accept="application/json" hidden>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Fecha</th>
+            <th>Descripción</th>
+            <th>Categoría</th>
+            <th class="num">Monto</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="txBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>Los datos se guardan en este navegador (localStorage).</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "finanzas-personales-v1";
+  const CATEGORIES = [
+    "Vivienda", "Alimentación", "Transporte", "Servicios", "Salud",
+    "Educación", "Entretenimiento", "Ropa", "Deudas", "Otros"
+  ];
+  const INCOME_CATEGORIES = ["Salario", "Freelance", "Inversiones", "Regalos", "Otros"];
+
+  const fmt = new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS" });
+  const monthFmt = new Intl.DateTimeFormat("es-AR", { month: "long", year: "numeric" });
+
+  let transactions = load();
+  let current = new Date();
+  current.setDate(1);
+
+  const $ = (id) => document.getElementById(id);
+  const form = $("txForm");
+  const categorySelect = $("categorySelect");
+
+  function load() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const data = raw ? JSON.parse(raw) : [];
+      return Array.isArray(data) ? data : [];
+    } catch (e) {
+      console.error("No se pudo leer los datos guardados", e);
+      return [];
+    }
+  }
+
+  function save() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(transactions));
+  }
+
+  function uid() {
+    return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  }
+
+  function monthKey(date) {
+    return date.getFullYear() + "-" + String(date.getMonth() + 1).padStart(2, "0");
+  }
+
+  function txMonthKey(tx) {
+    return tx.date.slice(0, 7);
+  }
+
+  function escapeHtml(str) {
+    return String(str).replace(/[&<>"']/g, (c) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    })[c]);
+  }
+
+  function fillCategories() {
+    const type = form.type.value;
+    const list = type === "income" ? INCOME_CATEGORIES : CATEGORIES;
+    categorySelect.innerHTML = list
+      .map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`)
+      .join("");
+  }
+
+  function currentMonthTx() {
+    const key = monthKey(current);
+    return transactions
+      .filter((t) => txMonthKey(t) === key)
+      .sort((a, b) => b.date.localeCompare(a.date));
+  }
+
+  function render() {
+    $("monthLabel").textContent = monthFmt.format(current);
+
+    const monthTx = currentMonthTx();
+    const income = sum(monthTx.filter((t) => t.type === "income"));
+    const expense = sum(monthTx.filter((t) => t.type === "expense"));
+    const balance = income - expense;
+
+    $("totalIncome").textContent = fmt.format(income);
+    $("totalExpense").textContent = fmt.format(expense);
+    $("balance").textContent = fmt.format(balance);
+    $("balance").className = "amount " + (balance >= 0 ? "income" : "expense");
+    $("savingsRate").textContent = income > 0
+      ? Math.round(((income - expense) / income) * 100) + "%"
+      : "—";
+
+    renderBreakdown(monthTx, expense);
+    renderTable(monthTx);
+  }
+
+  function sum(list) {
+    return list.reduce((acc, t) => acc + t.amount, 0);
+  }
+
+  function renderBreakdown(monthTx, totalExpense) {
+    const byCat = {};
+    monthTx
+      .filter((t) => t.type === "expense")
+      .forEach((t) => { byCat[t.category] = (byCat[t.category] || 0) + t.amount; });
+
+    const entries = Object.entries(byCat).sort((a, b) => b[1] - a[1]);
+    const box = $("categoryBreakdown");
+    if (!entries.length) {
+      box.innerHTML = '<div class="empty">Sin gastos este mes.</div>';
+      return;
+    }
+    box.innerHTML = entries.map(([cat, value]) => {
+      const pct = totalExpense > 0 ? (value / totalExpense) * 100 : 0;
+      return `
+        <div style="margin-bottom:.85rem">
+          <div style="display:flex;justify-content:space-between;font-size:.92rem">
+            <span>${escapeHtml(cat)}</span>
+            <span>${fmt.format(value)} <span style="color:var(--muted)">(${pct.toFixed(0)}%)</span></span>
+          </div>
+          <div class="cat-bar"><span style="width:${pct.toFixed(1)}%"></span></div>
+        </div>`;
+    }).join("");
+  }
+
+  function renderTable(monthTx) {
+    const typeFilter = $("filterType").value;
+    const search = $("searchInput").value.trim().toLowerCase();
+
+    const rows = monthTx.filter((t) => {
+      if (typeFilter !== "all" && t.type !== typeFilter) return false;
+      if (!search) return true;
+      return (t.description + " " + t.category).toLowerCase().includes(search);
+    });
+
+    const body = $("txBody");
+    if (!rows.length) {
+      body.innerHTML = '<tr><td colspan="5" class="empty">No hay movimientos para mostrar.</td></tr>';
+      return;
+    }
+
+    body.innerHTML = rows.map((t) => {
+      const sign = t.type === "income" ? "+" : "−";
+      const cls = t.type === "income" ? "income" : "expense";
+      const [y, m, d] = t.date.split("-");
+      return `
+        <tr>
+          <td>${d}/${m}/${y}</td>
+          <td>${escapeHtml(t.description || "—")}</td>
+          <td><span class="tag">${escapeHtml(t.category)}</span></td>
+          <td class="num ${cls}">${sign} ${fmt.format(t.amount)}</td>
+          <td><button class="del" data-id="${t.id}" title="Eliminar">&times;</button></td>
+        </tr>`;
+    }).join("");
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    const amount = Math.round(parseFloat(data.get("amount")) * 100) / 100;
+    const date = data.get("date");
+    if (!(amount > 0) || !date) return;
+
+    transactions.push({
+      id: uid(),
+      type: data.get("type"),
+      amount,
+      date,
+      category: data.get("category"),
+      description: String(data.get("description") || "").trim()
+    });
+    save();
+
+    // Si la fecha cae en otro mes, navegar a ese mes para verlo.
+    const [y, m] = date.split("-").map(Number);
+    current = new Date(y, m - 1, 1);
+
+    form.amount.value = "";
+    form.description.value = "";
+    render();
+  });
+
+  form.type.forEach((radio) => radio.addEventListener("change", fillCategories));
+
+  $("txBody").addEventListener("click", (e) => {
+    const btn = e.target.closest(".del");
+    if (!btn) return;
+    if (!confirm("¿Eliminar este movimiento?")) return;
+    transactions = transactions.filter((t) => t.id !== btn.dataset.id);
+    save();
+    render();
+  });
+
+  $("prevMonth").addEventListener("click", () => {
+    current = new Date(current.getFullYear(), current.getMonth() - 1, 1);
+    render();
+  });
+  $("nextMonth").addEventListener("click", () => {
+    current = new Date(current.getFullYear(), current.getMonth() + 1, 1);
+    render();
+  });
+  $("thisMonth").addEventListener("click", () => {
+    const now = new Date();
+    current = new Date(now.getFullYear(), now.getMonth(), 1);
+    render();
+  });
+
+  $("filterType").addEventListener("change", render);
+  $("searchInput").addEventListener("input", render);
+
+  $("exportBtn").addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(transactions, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "finanzas-" + new Date().toISOString().slice(0, 10) + ".json";
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+
+  $("importBtn").addEventListener("click", () => $("importFile").click());
+  $("importFile").addEventListener("change", (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const data = JSON.parse(reader.result);
+        if (!Array.isArray(data)) throw new Error("Formato inválido");
+        const valid = data.filter((t) =>
+          t && typeof t.id === "string" && (t.type === "income" || t.type === "expense") &&
+          typeof t.amount === "number" && /^\d{4}-\d{2}-\d{2}$/.test(t.date));
+        const ids = new Set(transactions.map((t) => t.id));
+        const added = valid.filter((t) => !ids.has(t.id));
+        transactions = transactions.concat(added);
+        save();
+        render();
+        alert(`Se importaron ${added.length} movimientos.`);
+      } catch (err) {
+        alert("No se pudo importar el archivo: " + err.message);
+      }
+      e.target.value = "";
+    };
+    reader.readAsText(file);
+  });
+
+  fillCategories();
+  form.date.value = new Date().toISOString().slice(0, 10);
+  render();
+})();
+</script>
+</body>
+</html>

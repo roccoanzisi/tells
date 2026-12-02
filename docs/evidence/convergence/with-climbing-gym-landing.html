@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloque Sur · Boulder en Bariloche</title>
+  <meta name="description" content="Bloque Sur: gimnasio de boulder en Belgrano 455, Bariloche. 140 m² de pared, problemas nuevos cada dos semanas.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            chalk: '#F4F1EA',
+            basalt: '#1D1C1A',
+            hold: '#E4572E',
+            mustard: '#EDB13B',
+            lichen: '#7A8F6B',
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-chalk text-basalt font-body antialiased">
+
+  <!-- Navegación -->
+  <header class="sticky top-0 z-50 bg-chalk/90 backdrop-blur border-b border-basalt/10">
+    <nav class="mx-auto max-w-6xl flex items-center justify-between px-5 py-4">
+      <a href="#inicio" class="font-display font-extrabold text-xl tracking-tight flex items-center gap-2">
+        <span class="inline-block h-4 w-4 rounded-full bg-hold"></span>
+        Bloque Sur
+      </a>
+      <ul class="hidden md:flex items-center gap-7 text-sm font-medium">
+        <li><a href="#horarios" class="hover:text-hold transition">Horarios</a></li>
+        <li><a href="#precios" class="hover:text-hold transition">Precios</a></li>
+        <li><a href="#clases" class="hover:text-hold transition">Clases</a></li>
+        <li><a href="#sobre" class="hover:text-hold transition">Sobre nosotros</a></li>
+        <li><a href="#ubicacion" class="hover:text-hold transition">Ubicación</a></li>
+      </ul>
+      <a href="https://instagram.com/bloquesur" target="_blank" rel="noopener"
+         class="rounded-full bg-basalt text-chalk px-4 py-2 text-sm font-semibold hover:bg-hold transition">
+        @bloquesur
+      </a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="mx-auto max-w-6xl grid md:grid-cols-2 gap-12 items-center px-5 pt-16 pb-20 md:pt-24 md:pb-28">
+        <div>
+          <p class="inline-block rounded-full border border-basalt/20 px-3 py-1 text-xs font-semibold uppercase tracking-widest mb-6">
+            Solo boulder · Bariloche
+          </p>
+          <h1 class="font-display font-extrabold text-5xl md:text-7xl leading-[0.95] tracking-tight">
+            Boulder sin cuerdas, <span class="text-hold">en Belgrano 455.</span>
+          </h1>
+          <p class="mt-6 text-lg text-basalt/80 max-w-md">
+            140 m² de pared para boulder. Los problemas se cambian cada dos semanas, así que siempre hay algo nuevo para intentar.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="#precios" class="rounded-full bg-hold text-chalk px-6 py-3 font-semibold hover:bg-basalt transition">Ver precios</a>
+            <a href="#clases" class="rounded-full border-2 border-basalt px-6 py-3 font-semibold hover:bg-basalt hover:text-chalk transition">Clases de iniciación</a>
+          </div>
+        </div>
+
+        <!-- Pared abstracta con presas (formas geométricas, no ilustración realista) -->
+        <div aria-hidden="true" class="relative">
+          <div class="aspect-[4/5] rounded-[2rem] bg-basalt p-6 md:p-8 shadow-xl">
+            <div class="grid grid-cols-5 grid-rows-6 gap-4 h-full">
+              <span class="rounded-full bg-hold"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-mustard"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-lichen"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-hold"></span>
+
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-mustard"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+
+              <span class="rounded-full bg-mustard"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-lichen"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-hold"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-mustard"></span>
+
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-lichen"></span>
+              <span class="rounded-full bg-chalk/15"></span>
+              <span class="rounded-full bg-hold"></span>
+            </div>
+          </div>
+          <div class="absolute -bottom-5 -left-5 rounded-2xl bg-mustard px-5 py-4 font-display font-extrabold text-basalt shadow-lg">
+            Problemas nuevos cada 2 semanas
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horarios -->
+    <section id="horarios" class="bg-basalt text-chalk">
+      <div class="mx-auto max-w-6xl px-5 py-20">
+        <p class="text-sm font-semibold uppercase tracking-widest text-mustard">Horarios</p>
+        <h2 class="font-display font-extrabold text-4xl md:text-5xl mt-3">Cuándo podés venir</h2>
+
+        <div class="mt-12 grid md:grid-cols-2 gap-6">
+          <div class="rounded-3xl border border-chalk/15 p-8">
+            <h3 class="font-display font-bold text-2xl">Lunes a viernes</h3>
+            <p class="mt-3 font-display text-4xl font-extrabold text-hold">10 a 23 hs</p>
+          </div>
+          <div class="rounded-3xl border border-chalk/15 p-8">
+            <h3 class="font-display font-bold text-2xl">Sábados y domingos</h3>
+            <p class="mt-3 font-display text-4xl font-extrabold text-hold">10 a 20 hs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Precios -->
+    <section id="precios" class="mx-auto max-w-6xl px-5 py-20">
+      <p class="text-sm font-semibold uppercase tracking-widest text-hold">Precios</p>
+      <h2 class="font-display font-extrabold text-4xl md:text-5xl mt-3">Elegí cómo entrenar</h2>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <article class="rounded-3xl bg-white p-8 shadow-sm border border-basalt/10 flex flex-col">
+          <h3 class="font-display font-bold text-xl">Pase diario</h3>
+          <p class="mt-6 font-display text-5xl font-extrabold">$8.000</p>
+          <p class="mt-3 text-basalt/70">Para una sesión de un día.</p>
+        </article>
+
+        <article class="rounded-3xl bg-basalt text-chalk p-8 shadow-xl flex flex-col relative">
+          <span class="absolute -top-3 right-6 rounded-full bg-mustard text-basalt text-xs font-bold px-3 py-1 uppercase tracking-wide">Te conviene desde el 6° día</span>
+          <h3 class="font-display font-bold text-xl">Mensual libre</h3>
+          <p class="mt-6 font-display text-5xl font-extrabold text-mustard">$45.000</p>
+          <p class="mt-3 text-chalk/75">Entrás todas las veces que quieras durante el mes. Seis pases diarios cuestan $48.000.</p>
+        </article>
+
+        <article class="rounded-3xl bg-white p-8 shadow-sm border border-basalt/10 flex flex-col">
+          <h3 class="font-display font-bold text-xl">Alquiler de zapatillas</h3>
+          <p class="mt-6 font-display text-5xl font-extrabold">$2.500</p>
+          <p class="mt-3 text-basalt/70">Si no tenés las tuyas, las alquilás acá.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Clases -->
+    <section id="clases" class="bg-hold text-basalt">
+      <div class="mx-auto max-w-6xl px-5 py-20 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-widest">Clases de iniciación</p>
+          <h2 class="font-display font-extrabold text-4xl md:text-5xl mt-3 leading-tight">Primera vez en la pared</h2>
+          <p class="mt-6 text-lg max-w-md">
+            Clases de iniciación los martes y jueves a las 19 hs. Son para quienes recién empiezan, con cupo para 8 personas.
+          </p>
+          <p class="mt-6 text-base">
+            Para reservar, escribinos por Instagram:
+            <a href="https://instagram.com/bloquesur" target="_blank" rel="noopener" class="font-bold underline underline-offset-4 decoration-2 hover:text-chalk">@bloquesur</a>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 text-center font-display font-extrabold">
+          <div class="rounded-3xl bg-chalk p-8">
+            <p class="text-sm font-semibold uppercase tracking-wide font-body">Martes</p>
+            <p class="text-4xl mt-2">19 hs</p>
+          </div>
+          <div class="rounded-3xl bg-chalk p-8">
+            <p class="text-sm font-semibold uppercase tracking-wide font-body">Jueves</p>
+            <p class="text-4xl mt-2">19 hs</p>
+          </div>
+          <div class="col-span-2 rounded-3xl bg-basalt text-chalk p-8">
+            <p class="text-sm font-semibold uppercase tracking-wide font-body text-mustard">Cupo</p>
+            <p class="text-4xl mt-2">8 personas por clase</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre nosotros -->
+    <section id="sobre" class="mx-auto max-w-6xl px-5 py-20 grid md:grid-cols-5 gap-12">
+      <div class="md:col-span-2">
+        <p class="text-sm font-semibold uppercase tracking-widest text-hold">Sobre nosotros</p>
+        <h2 class="font-display font-extrabold text-4xl md:text-5xl mt-3 leading-tight">Lo abrimos Caro y yo, en 2021</h2>
+      </div>
+      <div class="md:col-span-3 text-lg text-basalt/85 space-y-5">
+        <p>
+          Bloque Sur arrancó en 2021. Caro, mi hermana, es instructora. Las clases de iniciación son los martes y jueves a las 19.
+        </p>
+        <p>
+          Cada dos semanas cambiamos los problemas. Si venís seguido, siempre vas a encontrar recorridos nuevos.
+        </p>
+      </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section id="ubicacion" class="bg-basalt text-chalk">
+      <div class="mx-auto max-w-6xl px-5 py-20 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-widest text-mustard">Ubicación</p>
+          <h2 class="font-display font-extrabold text-4xl md:text-5xl mt-3">Belgrano 455</h2>
+          <p class="mt-4 text-lg text-chalk/80">Bariloche, Río Negro.</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Belgrano+455+Bariloche"
+             target="_blank" rel="noopener"
+             class="mt-8 inline-block rounded-full bg-hold text-chalk px-6 py-3 font-semibold hover:bg-chalk hover:text-basalt transition">
+            Cómo llegar
+          </a>
+        </div>
+        <ul class="space-y-3 text-chalk/85 text-lg">
+          <li class="flex justify-between border-b border-chalk/15 pb-3"><span>Lunes a viernes</span><span>10 a 23 hs</span></li>
+          <li class="flex justify-between border-b border-chalk/15 pb-3"><span>Sábados y domingos</span><span>10 a 20 hs</span></li>
+          <li class="flex justify-between border-b border-chalk/15 pb-3"><span>Clases de iniciación</span><span>Mar y jue 19 hs</span></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie -->
+  <footer class="bg-chalk">
+    <div class="mx-auto max-w-6xl px-5 py-10 flex flex-col md:flex-row justify-between gap-4 text-sm text-basalt/70">
+      <p class="font-display font-bold text-basalt text-base">Bloque Sur · Boulder en Bariloche</p>
+      <p>Belgrano 455, Bariloche · <a href="https://instagram.com/bloquesur" target="_blank" rel="noopener" class="underline hover:text-hold">@bloquesur</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

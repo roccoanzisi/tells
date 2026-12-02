@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Espiga de Don Julio · Panadería en Neuquén</title>
+  <meta name="description" content="Pan de campo con masa madre, medialunas de manteca y tortas por encargo. Av. Argentina 1234, Neuquén. Desde 1987.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crust: '#8A4B1E',   // corteza
+            crumb: '#FBF3E3',   // miga
+            flour: '#FFFDF7',   // harina
+            butter: '#F3C453', // manteca
+            wheat: '#C48A2C',  // espiga
+            ink: '#3B2716'     // tinta
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Nunito', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .paper {
+      background-color: #FBF3E3;
+      background-image: radial-gradient(rgba(138,75,30,.07) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+  </style>
+</head>
+<body class="font-sans text-ink bg-crumb antialiased">
+
+  <!-- Encabezado -->
+  <header class="sticky top-0 z-20 bg-crumb/90 backdrop-blur border-b border-crust/10">
+    <div class="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-2.5 text-crust">
+        <svg class="w-7 h-9" viewBox="0 0 64 120" aria-hidden="true" fill="currentColor">
+          <path d="M32 118V14" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <ellipse cx="22" cy="26" rx="6" ry="12" transform="rotate(-24 22 26)"/>
+          <ellipse cx="42" cy="26" rx="6" ry="12" transform="rotate(24 42 26)"/>
+          <ellipse cx="21" cy="50" rx="6" ry="12" transform="rotate(-24 21 50)"/>
+          <ellipse cx="43" cy="50" rx="6" ry="12" transform="rotate(24 43 50)"/>
+          <ellipse cx="22" cy="74" rx="6" ry="11" transform="rotate(-24 22 74)"/>
+          <ellipse cx="42" cy="74" rx="6" ry="11" transform="rotate(24 42 74)"/>
+        </svg>
+        <span class="font-serif font-bold text-lg leading-tight">La Espiga<br class="sm:hidden"> <span class="font-semibold text-wheat sm:text-crust">de Don Julio</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold">
+        <a href="#productos" class="hover:text-crust">Productos</a>
+        <a href="#encargos" class="hover:text-crust">Encargos</a>
+        <a href="#horarios" class="hover:text-crust">Horarios</a>
+        <a href="#ubicacion" class="hover:text-crust">Ubicación</a>
+      </nav>
+      <a href="https://wa.me/5492995550142" target="_blank" rel="noopener"
+         class="shrink-0 rounded-full bg-crust px-4 py-2 text-sm font-bold text-flour hover:bg-ink transition">
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- Portada -->
+    <section class="paper">
+      <div class="mx-auto max-w-6xl px-5 py-16 md:py-24 grid gap-12 md:grid-cols-2 items-center">
+        <div>
+          <p class="inline-block rounded-full bg-butter/40 px-3.5 py-1 text-sm font-bold text-crust">Desde 1987 · Neuquén</p>
+          <h1 class="mt-5 font-serif font-extrabold text-5xl md:text-6xl leading-[1.05] text-ink">
+            Pan de campo con <span class="text-crust">masa madre.</span>
+          </h1>
+          <p class="mt-6 text-lg leading-relaxed text-ink/80 max-w-md">
+            Pan de campo, medialunas de manteca y tortas por encargo. Pasá por el mostrador de Av. Argentina 1234 o pedilo por WhatsApp.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="https://wa.me/5492995550142" target="_blank" rel="noopener"
+               class="rounded-full bg-crust px-6 py-3.5 font-bold text-flour shadow-lg shadow-crust/20 hover:bg-ink transition">
+              Hacé tu encargo
+            </a>
+            <a href="#productos"
+               class="rounded-full border-2 border-crust/30 px-6 py-3 font-bold text-crust hover:border-crust transition">
+              Ver la carta
+            </a>
+          </div>
+        </div>
+
+        <!-- Carta -->
+        <aside class="relative mx-auto w-full max-w-md">
+          <div class="absolute -top-4 -left-4 h-full w-full rounded-[2rem] bg-butter/50 rotate-2"></div>
+          <div class="relative rounded-[2rem] bg-flour p-8 shadow-xl shadow-crust/10 border border-crust/10">
+            <p class="font-serif text-2xl font-bold text-crust">La carta</p>
+            <p class="text-sm text-ink/60">Precios vigentes al día de hoy</p>
+
+            <ul class="mt-6 divide-y divide-crust/10">
+              <li class="flex items-baseline justify-between gap-4 py-4">
+                <div>
+                  <p class="font-bold text-lg">Pan de campo</p>
+                  <p class="text-sm text-ink/60">Masa madre, al peso</p>
+                </div>
+                <p class="font-serif text-xl font-bold text-crust whitespace-nowrap">$4.500 <span class="text-sm font-sans font-semibold text-ink/60">el kilo</span></p>
+              </li>
+              <li class="flex items-baseline justify-between gap-4 py-4">
+                <div>
+                  <p class="font-bold text-lg">Medialunas de manteca</p>
+                  <p class="text-sm text-ink/60">Hojaldradas, con manteca</p>
+                </div>
+                <p class="font-serif text-xl font-bold text-crust whitespace-nowrap">$900 <span class="text-sm font-sans font-semibold text-ink/60">c/u</span></p>
+              </li>
+              <li class="flex items-baseline justify-between gap-4 py-4">
+                <div>
+                  <p class="font-bold text-lg">Tortas</p>
+                  <p class="text-sm text-ink/60">Por encargo, a medida</p>
+                </div>
+                <p class="font-semibold text-sm text-crust whitespace-nowrap">Consultar</p>
+              </li>
+            </ul>
+
+            <!-- Medialuna decorativa -->
+            <svg class="absolute -bottom-7 -right-6 w-28 rotate-[-12deg] drop-shadow" viewBox="0 0 140 70" aria-hidden="true">
+              <path d="M8 58 Q70 -12 132 58 Q70 26 8 58Z" fill="#F3C453" stroke="#8A4B1E" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M30 50 Q70 20 110 50" fill="none" stroke="#C48A2C" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="mx-auto max-w-6xl px-5 py-20 scroll-mt-20">
+      <div class="max-w-2xl">
+        <p class="font-bold text-wheat uppercase tracking-widest text-sm">Lo que hacemos</p>
+        <h2 class="mt-2 font-serif text-4xl md:text-5xl font-extrabold leading-tight">Lo de todos los días, y lo de las fechas.</h2>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        <article class="rounded-3xl bg-flour p-8 border border-crust/10 shadow-sm">
+          <svg class="w-12 h-12 text-crust" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M6 24c0-7 6-12 14-12h8c8 0 14 5 14 12v12H6V24z"/>
+            <path d="M14 22v12M24 22v12M34 22v12" opacity=".5"/>
+          </svg>
+          <h3 class="mt-6 font-serif text-2xl font-bold">Pan de campo</h3>
+          <p class="mt-3 text-ink/75 leading-relaxed">Con masa madre y corteza bien marcada. Se vende al peso.</p>
+          <p class="mt-6 font-serif text-3xl font-bold text-crust">$4.500 <span class="font-sans text-base font-semibold text-ink/60">el kilo</span></p>
+        </article>
+
+        <article class="rounded-3xl bg-butter/25 p-8 border border-butter/50 shadow-sm">
+          <svg class="w-12 h-12 text-crust" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M5 30C9 14 39 14 43 30c-6-4-10-4-14 0-4-4-8-4-14 0-4-0-7 0-10 0z" fill="#F3C453" stroke="#8A4B1E"/>
+          </svg>
+          <h3 class="mt-6 font-serif text-2xl font-bold">Medialunas de manteca</h3>
+          <p class="mt-3 text-ink/75 leading-relaxed">Hechas con manteca, para el café de la mañana o para llevar.</p>
+          <p class="mt-6 font-serif text-3xl font-bold text-crust">$900 <span class="font-sans text-base font-semibold text-ink/60">c/u</span></p>
+        </article>
+
+        <article class="rounded-3xl bg-flour p-8 border border-crust/10 shadow-sm">
+          <svg class="w-12 h-12 text-crust" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+            <rect x="8" y="26" width="32" height="14" rx="2"/>
+            <rect x="11" y="18" width="26" height="8" rx="2"/>
+            <path d="M24 10v8"/>
+            <path d="M24 6c1.5 1.2 1.5 2.8 0 4-1.5-1.2-1.5-2.8 0-4z" fill="currentColor"/>
+          </svg>
+          <h3 class="mt-6 font-serif text-2xl font-bold">Tortas por encargo</h3>
+          <p class="mt-3 text-ink/75 leading-relaxed">Para cumpleaños, mesas dulces y celebraciones. Nos contás qué necesitás y lo armamos.</p>
+          <p class="mt-6 font-semibold text-crust">Consultanos por WhatsApp</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Historia -->
+    <section class="bg-ink text-crumb">
+      <div class="mx-auto max-w-6xl px-5 py-20 grid gap-10 md:grid-cols-[1fr_2fr] items-start">
+        <p class="font-serif text-7xl md:text-8xl font-extrabold text-butter leading-none">1987</p>
+        <div>
+          <h2 class="font-serif text-3xl md:text-4xl font-bold leading-tight">La fundó mi viejo, Julio.</h2>
+          <p class="mt-5 text-lg leading-relaxed text-crumb/80 max-w-2xl">
+            La Espiga de Don Julio abrió sus puertas en 1987 y lleva su nombre desde entonces. Venimos a comprar el pan de todos los días, una medialuna con el café o una torta para una fecha especial.
+          </p>
+          <p class="mt-6 text-sm italic text-crumb/60">Fotos del pan, las medialunas y el local: próximamente.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Encargos -->
+    <section id="encargos" class="mx-auto max-w-6xl px-5 py-20 scroll-mt-20">
+      <div class="rounded-[2rem] bg-crust text-flour p-10 md:p-14 grid gap-8 md:grid-cols-[2fr_1fr] items-center">
+        <div>
+          <h2 class="font-serif text-3xl md:text-4xl font-extrabold leading-tight">Las tortas se hacen por encargo.</h2>
+          <p class="mt-4 text-flour/85 text-lg leading-relaxed">
+            Los encargos se toman por WhatsApp. Escribinos con la fecha, la cantidad de personas y lo que tenés en mente.
+          </p>
+        </div>
+        <div class="md:text-right">
+          <a href="https://wa.me/5492995550142" target="_blank" rel="noopener"
+             class="inline-block rounded-full bg-butter px-7 py-4 font-extrabold text-ink hover:bg-flour transition">
+            Escribir por WhatsApp
+          </a>
+          <p class="mt-3 text-sm text-flour/75">299 555-0142</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horarios y ubicación -->
+    <section class="mx-auto max-w-6xl px-5 pb-20 grid gap-6 md:grid-cols-2">
+      <div id="horarios" class="scroll-mt-20 rounded-3xl bg-flour p-8 border border-crust/10 shadow-sm">
+        <h2 class="font-serif text-2xl font-bold">Horarios</h2>
+        <dl class="mt-6 space-y-5">
+          <div>
+            <dt class="font-bold">Martes a domingo</dt>
+            <dd class="mt-1 text-ink/75 text-lg">7:00 a 13:00 · 17:00 a 21:00</dd>
+          </div>
+          <div>
+            <dt class="font-bold">Lunes</dt>
+            <dd class="mt-1 text-ink/75 text-lg">Cerrado</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div id="ubicacion" class="scroll-mt-20 rounded-3xl bg-flour p-8 border border-crust/10 shadow-sm">
+        <h2 class="font-serif text-2xl font-bold">Dónde estamos</h2>
+        <p class="mt-6 text-lg leading-relaxed text-ink/80">
+          Av. Argentina 1234<br>
+          Neuquén, Argentina
+        </p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Argentina+1234,+Neuquen"
+           target="_blank" rel="noopener"
+           class="mt-6 inline-block font-bold text-crust underline underline-offset-4 decoration-2 hover:text-ink">
+          Abrir en Google Maps →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie -->
+  <footer class="border-t border-crust/10 bg-flour">
+    <div class="mx-auto max-w-6xl px-5 py-10 flex flex-col md:flex-row gap-4 items-center justify-between text-sm text-ink/70">
+      <p class="font-serif text-base font-bold text-crust">La Espiga de Don Julio</p>
+      <p>Av. Argentina 1234 · Neuquén · WhatsApp 299 555-0142</p>
+      <p>© Desde 1987</p>
+    </div>
+  </footer>
+
+</body>
+</html>

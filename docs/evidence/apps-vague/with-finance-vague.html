@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finanzas personales</title>
+<style>
+  :root {
+    --paper: #f4f1e8;
+    --card: #fffdf7;
+    --ink: #1e2220;
+    --muted: #6a6e66;
+    --line: #e0dacb;
+    --in: #2d6a4f;
+    --out: #b0442d;
+    --track: #e6e0d0;
+    --focus: #1e2220;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.45;
+  }
+  h1, h2 {
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-weight: 600;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+  h1 { font-size: 28px; }
+  h2 { font-size: 18px; }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 18px 48px; }
+
+  /* Header */
+  header {
+    display: flex; flex-wrap: wrap; gap: 12px;
+    align-items: center; justify-content: space-between;
+    padding-bottom: 16px; border-bottom: 2px solid var(--ink);
+  }
+  .month { display: flex; align-items: center; gap: 8px; }
+  .month span { min-width: 170px; text-align: center; font-weight: 600; text-transform: capitalize; }
+  .icon-btn {
+    width: 34px; height: 34px; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--card);
+  }
+  .icon-btn:hover { border-color: var(--ink); }
+
+  /* Summary as a ledger strip */
+  .summary {
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr;
+    margin: 20px 0 28px; border-bottom: 1px solid var(--line);
+  }
+  .summary > div { padding: 4px 16px 16px 0; }
+  .summary > div + div { border-left: 1px solid var(--line); padding-left: 16px; }
+  .label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  .amount { font-size: 22px; font-variant-numeric: tabular-nums; margin-top: 4px; }
+  .balance { font-family: Georgia, serif; font-size: 40px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .in { color: var(--in); }
+  .out { color: var(--out); }
+
+  /* Layout */
+  .cols { display: grid; grid-template-columns: 1.25fr 1fr; gap: 32px; align-items: start; }
+  @media (max-width: 800px) {
+    .cols { grid-template-columns: 1fr; }
+    .summary { grid-template-columns: 1fr; }
+    .summary > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 12px; }
+    .balance { font-size: 34px; }
+  }
+
+  section.block { min-width: 0; }
+  .block h2 { margin-bottom: 12px; }
+
+  /* Form */
+  form.entry {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px; display: grid; gap: 12px; grid-template-columns: 1fr 1fr;
+  }
+  .seg { grid-column: 1 / -1; display: flex; gap: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .seg label { flex: 1; position: relative; text-align: center; padding: 8px; cursor: pointer; background: transparent; }
+  .seg input { position: absolute; opacity: 0; pointer-events: none; }
+  .seg label:has(input:checked) { background: var(--ink); color: var(--card); }
+  .seg label:has(input:focus-visible) { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .field.full { grid-column: 1 / -1; }
+  .field > span { font-size: 12px; color: var(--muted); }
+  input, select {
+    width: 100%; padding: 9px 10px; border: 1px solid var(--line);
+    border-radius: 7px; background: #fff; min-width: 0;
+  }
+  input:focus, select:focus { border-color: var(--ink); outline: none; box-shadow: 0 0 0 3px rgba(30,34,32,0.12); }
+  .primary {
+    grid-column: 1 / -1; padding: 11px; border: 0; border-radius: 8px;
+    background: var(--ink); color: var(--card); font-weight: 600;
+  }
+  .primary:hover { background: #33382f; }
+  .msg { grid-column: 1 / -1; color: var(--out); font-size: 13px; min-height: 0; }
+  .msg:empty { display: none; }
+
+  /* Transactions */
+  .day { margin-top: 18px; }
+  .day-title { font-size: 12px; text-transform: capitalize; color: var(--muted); letter-spacing: 0.04em; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  .row {
+    display: grid; grid-template-columns: 1fr auto auto; gap: 12px;
+    align-items: center; padding: 10px 0; border-bottom: 1px dashed var(--line);
+  }
+  .row .what b { font-weight: 600; }
+  .row .what small { display: block; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+  .row .val { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+  .del {
+    border: 0; background: none; color: var(--muted); padding: 4px 6px; border-radius: 6px; font-size: 13px;
+  }
+  .del:hover { color: var(--out); background: #f6e6e1; }
+  .empty { color: var(--muted); padding: 28px 0; border: 1px dashed var(--line); border-radius: 10px; text-align: center; margin-top: 8px; }
+
+  /* Budgets */
+  .budgets { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 6px 16px; }
+  .bud { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .bud:last-child { border-bottom: 0; }
+  .bud-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .bud-head input { width: 120px; padding: 5px 8px; font-size: 13px; text-align: right; }
+  .bar { height: 8px; background: var(--track); border-radius: 4px; margin-top: 8px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--in); width: 0; transition: width 220ms ease-out; }
+  .bar > i.over { background: var(--out); }
+  .bud-sub { font-size: 12px; color: var(--muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .bud-sub.over { color: var(--out); }
+
+  footer { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 16px; }
+  .ghost { border: 1px solid var(--line); background: var(--card); padding: 8px 12px; border-radius: 8px; }
+  .ghost:hover { border-color: var(--ink); }
+  .ghost.danger:hover { color: var(--out); border-color: var(--out); }
+  .note { font-size: 12px; color: var(--muted); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bar > i { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Finanzas</h1>
+    <div class="month">
+      <button class="icon-btn" id="prev" aria-label="Mes anterior">&#8249;</button>
+      <span id="monthLabel"></span>
+      <button class="icon-btn" id="next" aria-label="Mes siguiente">&#8250;</button>
+    </div>
+  </header>
+
+  <div class="summary" aria-live="polite">
+    <div>
+      <div class="label">Saldo del mes</div>
+      <div class="balance" id="balance">$0</div>
+    </div>
+    <div>
+      <div class="label">Ingresos</div>
+      <div class="amount in" id="income">$0</div>
+    </div>
+    <div>
+      <div class="label">Gastos</div>
+      <div class="amount out" id="expense">$0</div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <section class="block">
+      <h2>Movimientos</h2>
+
+      <form class="entry" id="entry" novalidate>
+        <div class="seg" role="radiogroup" aria-label="Tipo de movimiento">
+          <label><input type="radio" name="type" value="gasto" checked> Gasto</label>
+          <label><input type="radio" name="type" value="ingreso"> Ingreso</label>
+        </div>
+        <label class="field">
+          <span>Monto</span>
+          <input name="amount" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0" required>
+        </label>
+        <label class="field">
+          <span>Fecha</span>
+          <input name="date" type="date" required>
+        </label>
+        <label class="field full">
+          <span>Categoría</span>
+          <select name="category"></select>
+        </label>
+        <label class="field full">
+          <span>Detalle (opcional)</span>
+          <input name="note" type="text" maxlength="120" placeholder="Ej: supermercado del barrio">
+        </label>
+        <div class="msg" id="msg"></div>
+        <button class="primary" type="submit">Anotar</button>
+      </form>
+
+      <div id="list"></div>
+    </section>
+
+    <section class="block">
+      <h2>Hasta cuánto gastar</h2>
+      <p class="note" style="margin:0 0 12px">Un tope por categoría para el mes. Las barras se ponen rojas cuando lo superás.</p>
+      <div class="budgets" id="budgets"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span class="note">Los datos se guardan en este navegador.</span>
+    <div style="display:flex; gap:8px; flex-wrap:wrap">
+      <button class="ghost" id="export">Exportar CSV</button>
+      <button class="ghost danger" id="wipe">Borrar todo</button>
+    </div>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const KEY = 'finanzas.v1';
+  const CATS = {
+    gasto: ['Supermercado', 'Alquiler y expensas', 'Luz, gas y agua', 'Celular e internet', 'Transporte', 'Salud', 'Salidas', 'Otros'],
+    ingreso: ['Sueldo', 'Ventas', 'Otros ingresos']
+  };
+  const money = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', maximumFractionDigits: 0 });
+
+  const $ = (id) => document.getElementById(id);
+  const pad = (n) => String(n).padStart(2, '0');
+  const localDate = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  let db;
+  try { db = JSON.parse(localStorage.getItem(KEY)) || {}; } catch { db = {}; }
+  db.tx = Array.isArray(db.tx) ? db.tx : [];
+  db.budgets = db.budgets && typeof db.budgets === 'object' ? db.budgets : {};
+  const save = () => localStorage.setItem(KEY, JSON.stringify(db));
+
+  let month = localDate().slice(0, 7);
+  const form = $('entry');
+
+  const monthLabel = (m) => {
+    const [y, mo] = m.split('-').map(Number);
+    return new Date(y, mo - 1, 1).toLocaleDateString('es-AR', { month: 'long', year: 'numeric' });
+  };
+  const shiftMonth = (delta) => {
+    const [y, mo] = month.split('-').map(Number);
+    const d = new Date(y, mo - 1 + delta, 1);
+    month = `${d.getFullYear()}-${pad(d.getMonth() + 1)}`;
+    render();
+  };
+  const sum = (arr) => arr.reduce((a, t) => a + t.amount, 0);
+
+  function setCategories(type) {
+    const sel = form.elements.category;
+    sel.innerHTML = CATS[type].map((c) => `<option>${esc(c)}</option>`).join('');
+  }
+
+  function renderSummary(monthTx) {
+    const inc = sum(monthTx.filter((t) => t.type === 'ingreso'));
+    const exp = sum(monthTx.filter((t) => t.type === 'gasto'));
+    $('balance').textContent = money.format(inc - exp);
+    $('balance').classList.toggle('out', inc - exp < 0);
+    $('income').textContent = money.format(inc);
+    $('expense').textContent = money.format(exp);
+  }
+
+  function renderList(monthTx) {
+    const list = $('list');
+    if (!monthTx.length) {
+      list.innerHTML = `<div class="empty">Todavía no hay movimientos en ${esc(monthLabel(month))}.<br>Empezá cargando el primero arriba.</div>`;
+      return;
+    }
+    const sorted = [...monthTx].sort((a, b) => (b.date.localeCompare(a.date)) || (b.id - a.id));
+    const groups = new Map();
+    for (const t of sorted) {
+      if (!groups.has(t.date)) groups.set(t.date, []);
+      groups.get(t.date).push(t);
+    }
+    let html = '';
+    for (const [date, items] of groups) {
+      const [y, m, d] = date.split('-').map(Number);
+      const title = new Date(y, m - 1, d).toLocaleDateString('es-AR', { weekday: 'long', day: 'numeric', month: 'long' });
+      html += `<div class="day"><div class="day-title">${esc(title)}</div>`;
+      for (const t of items) {
+        const sign = t.type === 'ingreso' ? '+' : '−';
+        html += `
+          <div class="row">
+            <div class="what">
+              <b>${esc(t.category)}</b>
+              ${t.note ? `<small>${esc(t.note)}</small>` : ''}
+            </div>
+            <div class="val ${t.type === 'ingreso' ? 'in' : 'out'}">${sign} ${money.format(t.amount)}</div>
+            <button class="del" data-id="${t.id}" aria-label="Borrar ${esc(t.category)} de ${money.format(t.amount)}">Borrar</button>
+          </div>`;
+      }
+      html += '</div>';
+    }
+    list.innerHTML = html;
+  }
+
+  function renderBudgets(monthTx) {
+    const box = $('budgets');
+    box.innerHTML = CATS.gasto.map((cat) => {
+      const spent = sum(monthTx.filter((t) => t.type === 'gasto' && t.category === cat));
+      const limit = Number(db.budgets[cat]) || 0;
+      const pct = limit > 0 ? Math.min(100, (spent / limit) * 100) : 0;
+      const over = limit > 0 && spent > limit;
+      const sub = limit > 0
+        ? (over ? `Pasaste el límite por ${money.format(spent - limit)}` : `Llevás ${money.format(spent)} de ${money.format(limit)}`)
+        : (spent > 0 ? `Gastaste ${money.format(spent)} · sin límite` : 'Sin límite');
+      return `
+        <div class="bud">
+          <div class="bud-head">
+            <b>${esc(cat)}</b>
+            <input type="number" min="0" step="1000" inputmode="numeric" placeholder="Límite"
+                   aria-label="Límite mensual para ${esc(cat)}" data-cat="${esc(cat)}"
+                   value="${limit > 0 ? limit : ''}">
+          </div>
+          <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}" aria-label="${esc(cat)}">
+            <i class="${over ? 'over' : ''}" style="width:${pct}%"></i>
+          </div>
+          <div class="bud-sub ${over ? 'over' : ''}">${esc(sub)}</div>
+        </div>`;
+    }).join('');
+  }
+
+  function render() {
+    $('monthLabel').textContent = monthLabel(month);
+    const monthTx = db.tx.filter((t) => t.date.startsWith(month));
+    renderSummary(monthTx);
+    renderList(monthTx);
+    renderBudgets(monthTx);
+  }
+
+  // Events
+  form.addEventListener('change', (e) => {
+    if (e.target.name === 'type') setCategories(e.target.value);
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = form.elements;
+    const amount = parseFloat(f.amount.value);
+    const msg = $('msg');
+    if (!(amount > 0)) { msg.textContent = 'Ingresá un monto mayor a cero.'; f.amount.focus(); return; }
+    if (!f.date.value) { msg.textContent = 'Elegí una fecha.'; f.date.focus(); return; }
+    msg.textContent = '';
+    const type = form.querySelector('input[name="type"]:checked').value;
+    db.tx.push({
+      id: Date.now(),
+      type,
+      amount: Math.round(amount * 100) / 100,
+      date: f.date.value,
+      category: f.category.value,
+      note: f.note.value.trim()
+    });
+    save();
+    month = f.date.value.slice(0, 7);
+    f.amount.value = '';
+    f.note.value = '';
+    f.amount.focus();
+    render();
+  });
+
+  $('list').addEventListener('click', (e) => {
+    const btn = e.target.closest('.del');
+    if (!btn) return;
+    db.tx = db.tx.filter((t) => String(t.id) !== btn.dataset.id);
+    save();
+    render();
+  });
+
+  $('budgets').addEventListener('change', (e) => {
+    const cat = e.target.dataset.cat;
+    if (!cat) return;
+    const v = parseFloat(e.target.value);
+    if (v > 0) db.budgets[cat] = v; else delete db.budgets[cat];
+    save();
+    render();
+  });
+
+  $('prev').addEventListener('click', () => shiftMonth(-1));
+  $('next').addEventListener('click', () => shiftMonth(1));
+
+  $('export').addEventListener('click', () => {
+    if (!db.tx.length) { alert('Todavía no hay movimientos para exportar.'); return; }
+    const q = (s) => `"${String(s).replace(/"/g, '""')}"`;
+    const rows = [['fecha', 'tipo', 'categoria', 'detalle', 'monto'].join(',')]
+      .concat([...db.tx].sort((a, b) => a.date.localeCompare(b.date)).map((t) =>
+        [q(t.date), q(t.type), q(t.category), q(t.note), t.amount].join(',')));
+    const blob = new Blob(['﻿' + rows.join('\n')], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = Object.assign(document.createElement('a'), { href: url, download: `finanzas-${localDate().slice(0, 7)}.csv` });
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  $('wipe').addEventListener('click', () => {
+    if (!confirm('¿Borrar todos los movimientos y presupuestos? No se puede deshacer.')) return;
+    db = { tx: [], budgets: {} };
+    save();
+    render();
+  });
+
+  // Init
+  form.elements.date.value = localDate();
+  setCategories('gasto');
+  render();
+})();
+</script>
+</body>
+</html>
