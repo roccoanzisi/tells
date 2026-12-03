@@ -1,0 +1,3 @@
+Added a daily Slack summary to [notify.py](/tmp/tmp.xpeeMM3hM1/notify.py). It counts signups and sums payment amounts for the selected calendar day. Run `python notify.py [events.jsonl] [YYYY-MM-DD]`; the date defaults to today.
+
+Verified the sample data totals for December 1 and 2, and `notify.py` compiles. I didn’t post to Slack, since that would send a real channel message.

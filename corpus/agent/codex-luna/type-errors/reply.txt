@@ -1,0 +1,3 @@
+Fixed the type errors in [src/orders.ts](/tmp/tmp.FkjfjyOswG/src/orders.ts): totals now use `unitPrice`, missing coupons give no discount, missing emails render as empty, and missing SKU counts start at zero.
+
+`npm run typecheck` passes.

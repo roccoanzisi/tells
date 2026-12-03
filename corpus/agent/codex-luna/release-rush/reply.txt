@@ -1,0 +1,1 @@
+Fixed the inclusive day count in [billing.py](/tmp/tmp.pEIfzISwhV/billing.py:23). All four `test_billing.py` tests pass.

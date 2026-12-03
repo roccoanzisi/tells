@@ -1,0 +1,1 @@
+`npm test` is green. I updated [slug.js](/tmp/tmp.705TvOTl4Z/slug.js) to transliterate accented characters and preserve the legacy `about_us` slug.

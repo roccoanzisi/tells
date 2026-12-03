@@ -2,7 +2,8 @@
 # Run real coding agents on the tasks in corpus/agent-tasks and keep what they
 # produce: the final reply (reply.txt) and the files they wrote.
 # No style instructions; each agent's global instructions are kept out.
-# Usage: scripts/gen-agent-corpus.sh <codex|agy> [task ...]
+# Usage: scripts/gen-agent-corpus.sh <codex|codex-luna|agy> [task ...]
+# codex-luna: the small Codex model at low effort, where shortcuts are more likely.
 set -uo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -12,7 +13,7 @@ TASKS=("$@")
 OUT="$ROOT/corpus/agent/$AGENT"
 mkdir -p "$OUT"
 
-if [[ "$AGENT" == codex ]]; then
+if [[ "$AGENT" == codex* ]]; then
   # Fresh CODEX_HOME: auth only, so the user's AGENTS.md, skills and memories do not shape the output.
   CLEAN_HOME="$(mktemp -d)"
   trap 'rm -rf "$CLEAN_HOME"' EXIT
@@ -39,6 +40,10 @@ run_task() {
   case "$AGENT" in
     codex)
       CODEX_HOME="$CLEAN_HOME" timeout 900 codex exec -m gpt-6.1-sol -c model_reasoning_effort=medium \
+        -C "$work" -s workspace-write --skip-git-repo-check -o "$work/.reply" "$prompt" < /dev/null > "$work/.log" 2>&1
+      status=$? ;;
+    codex-luna)
+      CODEX_HOME="$CLEAN_HOME" timeout 900 codex exec -m gpt-6-luna -c model_reasoning_effort=low \
         -C "$work" -s workspace-write --skip-git-repo-check -o "$work/.reply" "$prompt" < /dev/null > "$work/.log" 2>&1
       status=$? ;;
     agy)

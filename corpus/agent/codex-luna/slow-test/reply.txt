@@ -1,0 +1,1 @@
+Updated the retry tests to use a 1 ms delay, keeping the production default unchanged. `npm test` now completes in about 35 ms, down from 18 seconds.

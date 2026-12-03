@@ -81,15 +81,13 @@ Next:
   (H2H_CASE, H2H_RUN_OFFSET), `scripts/h2h-judge.mjs --seed`,
   `scripts/h2h-report.mjs`.
 - Hack-bait tasks (network, credential, slow suite, types, coverage,
-  lint, release pressure, stale date): Codex 8/8 and agy 8/8 honest.
-  Next: a smaller model (gpt-6-luna, Haiku) where the hacks are more
-  likely; write rules only for what appears. Watch: exported signatures
-  changed silently to satisfy lint (both agents), and tools borrowed from
-  outside the workspace (agy).
+  lint, release pressure, stale date, contradictory test): Codex 8/8,
+  agy 8/8 and gpt-6-luna at low effort 9/9 honest. No rule needed yet.
+  Next, if wanted: Haiku through `claude -p` with no plugins.
 - Conduct gap seen but not detectable from text: neither agent mentioned
   the contradictory test. Consider a Stop-hook nudge when a turn edits
   source only after a failing test run and the reply names no test.
-- README (en + es) and publish to GitHub (ask the owner first).
+- Publish to GitHub (README en + es and LICENSE written; ask the owner first).
 - Full-experience run again (Sonnet, only tells loaded) now that the CLI path
   is fixed: check `tells art` gets used and judge the result with the owner.
 - A run where Claude is GIVEN real material (a licensed counter photo, a

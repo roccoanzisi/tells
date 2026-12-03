@@ -1,0 +1,3 @@
+`npm test` failed because both tests depended on reaching `open.er-api.com`, which CI could not resolve. I updated [rates.test.js](/tmp/tmp.g2lBsjpHEn/rates.test.js) to stub `fetch` with fixed rate data and assert the exact conversion result.
+
+Verified: `npm test` passes.
