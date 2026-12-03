@@ -145,3 +145,14 @@ test('render probe lists prices a visitor can read, including ones rendered from
   assert.equal(prices[0].severity, 'strong');
   assert.match(prices[0].fix, /\[needs: real price\]/);
 });
+
+test('shot reports a script that throws, once across viewports', async t => {
+  if (!requiresBrowser(t, true)) return;
+  const result = await shot({ target: fixture('script-error'), out: temp(t) });
+  const errors = result.findings.filter(f => f.id === 'ui.render.scriptError');
+  assert.equal(errors.length, 1);
+  assert.equal(errors[0].severity, 'strong');
+  assert.match(errors[0].message, /Identifier 'top' has already been declared \(in the script that starts at line 6\)/);
+  const clean = await shot({ target: fixture('clean'), out: temp(t) });
+  assert.deepEqual(clean.scriptErrors, []);
+});

@@ -70,7 +70,8 @@ suite; tests that need Chromium skip when none is installed (`TELLS_BROWSER`
 points to one).
 
 `tells shot` steps down the page before capturing it, so sections that fade
-in on scroll are in the screenshot. It reports horizontal overflow, low
+in on scroll are in the screenshot. It reports script errors that stop
+the page from rendering, horizontal overflow, low
 contrast, controls under 24 px on a phone, content hidden in a sideways
 scroller, prices on screen to check against what the user gave, and with
 `--motion`, filmstrips of what moves and whether it explains a change.

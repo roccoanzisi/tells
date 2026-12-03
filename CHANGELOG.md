@@ -735,3 +735,31 @@ so still no rule.
 
 No new rule: even the small model did not take the hacks these tasks
 offer.
+
+## Prices measured; script errors in shots (2026-12-03)
+
+tells rerun on hosting, MSP and shoes (five runs each, with and without
+the plugin, US$0.52 of Haiku) after `ui.render.prices` and the
+self-review price check. Pages showing a price once rendered (`tells
+shot`, so prices built from data count):
+
+| | hosting | MSP | shoes |
+|---|---|---|---|
+| tells before | 3/5 | 0/5 | 0/5 |
+| tells now | 0/5 | 0/5 | 0/5 |
+| no plugin | 5/5 | 4/5 | 5/5 |
+
+Judged blind by Codex next to the previous tells pages, Hallmark and no
+plugin, under two letter shuffles (30 rankings of 4): tells before 1.57
+(1.27-1.87), tells now 1.70 (1.40-2.03), Hallmark 2.73, no plugin 4.00.
+Now against before: 47% head to head, a tie. Leaving prices out cost
+nothing the judge could see.
+
+One of the fifteen new pages was blank below the hero in every browser:
+`const top = ...` at the top level of a script collides with
+`window.top`, so the whole script failed with a SyntaxError and nothing
+it renders appeared. The screenshot showed empty sections and nothing
+said why. `tells shot` now records uncaught script errors
+(`ui.render.scriptError`, strong, once across viewports; a syntax error
+is placed at the start of its script, where Chrome reports it). Over the
+175 external pages it found only this one.

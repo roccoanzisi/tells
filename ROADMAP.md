@@ -71,9 +71,9 @@ Next:
 - External prompts (`evals/ext-*`, real users via LMArena): tells first
   (1.82 of 4, above Hallmark 66%), 33% less judge-listed slop than no
   plugin, judged under two letter shuffles on fixed screenshots (the
-  "vast empty sections" were shot not scrolling). Next: rerun tells on
-  hosting, MSP and shoes to measure `ui.render.prices` and the
-  self-review price check (2 of 20 pages still invent prices).
+  "vast empty sections" were shot not scrolling). Invented prices on
+  rendered pages 3/15 to 0/15 after the price check, quality tied
+  (`ui.render.prices`); `shot` reports script errors.
   Current UI standing: tells 2.61, Hallmark 4.17 (of 8; 71% head to
   head), intervals apart.
   Rerun the full UI set after the next change to update the overall
