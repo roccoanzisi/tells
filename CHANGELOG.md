@@ -698,7 +698,7 @@ the rest, `shot` lists every money amount a visitor can read, including
 ones rendered from data (`ui.render.prices`, strong at two or more), and
 the self-review step asks to check every price, figure, plan and count on
 screen against what the user gave and show the rest as `[needs: …]`.
-Not yet measured on new runs.
+Not yet measured on new runs. (Correction, later the same day: the eval shell could not start the browser, so `shot` never ran in these runs; see "What is left of the slop".)
 
 ## Sticker edges without a pink halo (2026-12-03)
 
@@ -740,8 +740,10 @@ offer.
 
 tells rerun on hosting, MSP and shoes (five runs each, with and without
 the plugin, US$0.52 of Haiku) after `ui.render.prices` and the
-self-review price check. Pages showing a price once rendered (`tells
-shot`, so prices built from data count):
+self-review price check (correction: the eval shell could not start the
+browser, so only the price check's wording acted; see "What is left of
+the slop"). Pages showing a price once rendered afterwards (`tells shot`,
+so prices built from data count):
 
 | | hosting | MSP | shoes |
 |---|---|---|---|
@@ -814,3 +816,80 @@ thousands (`1 000 €`) were cut in two. Left as known limits: a light pink
 outline drawn at a sticker's edge is indistinguishable from a white and
 magenta blend, and a covering layer with `pointer-events: none` is not
 seen.
+
+## What is left of the slop; the self-review now sees the page (2026-12-03)
+
+Every slop item the blind judge listed in the last two days (2,006 items,
+external, final UI, prices and given-prices rounds) was sorted by Codex
+into 18 categories (`docs/evidence/h2h-2026-12-03/slop-taxonomy.json`).
+Per 100 judgments, tells against no plugin:
+
+| Category | tells | no plugin |
+|---|---|---|
+| visible placeholders | 62 | 8 |
+| notes to the editor left on the page | 38 | 8 |
+| empty space | 27 | 12 |
+| small tracked uppercase labels, legibility | 25 | 11 |
+| mixed languages | 11 | 1 |
+| invented offers | 6 | 64 |
+| invented social proof | 1 | 91 |
+
+tells had traded invented facts for pages that read unfinished, mostly on
+the prompts that give nothing (hosting, shoes, MSP).
+
+**The render step never ran in the evals.** Under `claude plugin eval`
+the shell cannot write anywhere, so Chromium could not start and
+`tells shot` failed in 40 of 40 runs checked today (older traces are
+gone; most likely always). The price result above ("3/15 to 0/15") came
+from the self-review's wording, not from `ui.render.prices`, and no
+render detector acted in any eval run. A user with Claude Code's sandbox
+on can hit the same. The Stop hook, which runs outside the sandbox, now
+renders the pages the turn wrote (`.html`, at most two, one shared 60 s
+budget, one screenshot folder per page) and hands Claude the findings
+and the screenshot paths. In the eval it rendered in 25 of 25 runs and
+Haiku opened both screenshots. Stop hook timeout raised to 90 s.
+
+**Mixed languages were the measurement.** This machine runs `es_AR` and
+Chromium followed it, so English pages showed Spanish dates and a
+Spanish file picker. `shot` now renders in the page's `<html lang>`
+(`LANGUAGE`, `--lang`, `--accept-lang`); fixtures in English and Spanish
+fail without it.
+
+**Missing facts.** The no-brief notice said "if the user said not to ask,
+proceed with visible placeholders", and every external prompt says not
+to ask. Now: leave out what has no material, say plainly what it offers
+and how to reach it with no claims the user did not make, keep a short
+`[needs: …]` only where the thing cannot work without the fact, and list
+the rest in the reply, never as notes on the page. Empty states take the
+size their shape needs. Same wording in the skill, the prose floor and
+the self-review.
+
+**Tracked caps.** `ui.render.trackedCaps` (weak) at five or more small
+tracked uppercase labels outside links, buttons and navigation. Per page:
+no plugin median 7, tells 4, Hallmark 0; 16 of 17 human sites have none
+(The Verge has 150).
+
+Haiku, five runs per case, judged blind by Codex under two letter
+shuffles; "tells before" is the previous commit's pages:
+
+| Round | Cases | tells | tells before | Hallmark | no plugin | Slop vs no plugin |
+|---|---|---|---|---|---|---|
+| v1 (skill wording only) | 5 | 1.80 | 2.06 | 2.64 | 3.50 | 42% fewer (before 41%) |
+| v3 (+ no-brief notice, render in hook) | 5 | 1.58 | 2.08 | 2.74 | 3.60 | 48% fewer (before 38%) |
+| v4 (+ no product claims) | hosting, shoes | 1.35 | 2.30 | v3: 2.35 | 4.00 | 50% fewer (before 38%) |
+
+v1 left the judged placeholders where they were (44 against 43). v3 cut
+them from 25 to 10 under the same letters and empty space from 10 to 4,
+but "write what is true of any such business" read as leave to claim
+resoling and cushioning: unsupported claims 30 against 10 before, on
+hosting and shoes. v4 forbids claims the user did not make: 14, with 12
+placeholder items against 33 before. v4 beats the previous pages in 80%
+of rankings, v3 in 85%. Rendered prices on hosting, MSP and shoes: 0 of
+15 in v3 and 0 of 10 in v4 (one page in v1 showed three). v4 was run
+only on hosting and shoes; its change is one sentence of the no-brief
+notice. US$3.23 of Haiku, including a stopped run and a one-run probe.
+
+Codex review found three bugs in the hook render, each fixed: two pages
+could exceed the hook's limit without CDP (per-viewport timeouts), two
+`index.html` files overwrote each other's screenshots, and a failed
+render still told Claude the page had been rendered.

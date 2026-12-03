@@ -7,7 +7,8 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { parseTranscript } from '../lib/transcript.mjs';
 import { isVerificationCommand, messageTexts } from '../lib/hooks/shell.mjs';
-import { unverifiedClaim } from '../lib/hooks/stop.mjs';
+import { unverifiedClaim, renderForReview } from '../lib/hooks/stop.mjs';
+import { findBrowser } from '../lib/browser.mjs';
 
 const cli = fileURLToPath(new URL('../bin/tells.mjs', import.meta.url));
 function fixture(t) {
@@ -136,6 +137,48 @@ test('stop asks once for a self-review of substantial user-facing files', t => {
   configure({ selfReview: false });
   fs.writeFileSync(file, lines.map(l => JSON.stringify(l)).join('\n'));
   assert.equal(invoke('stop', { transcript_path: file, last_assistant_message: 'Done.', session_id: 's3' }), undefined);
+});
+
+test('stop renders a written page itself, so the review sees it even when the shell cannot start a browser', t => {
+  if (!findBrowser()) return t.skip('no Chromium');
+  const { cwd, invoke } = fixture(t);
+  const file = path.join(cwd, 't.jsonl'), page = path.join(cwd, 'index.html');
+  const html = '<!doctype html><html lang="en"><body><h1>Plans</h1>' + Array.from({ length: 40 }, (_, i) => `<p>Plan ${i} costs $${i + 5} a month</p>`).join('\n') + '</body></html>';
+  fs.writeFileSync(page, html);
+  const lines = [
+    { type: 'user', message: { content: 'Make the page.' } },
+    { type: 'assistant', message: { content: [{ type: 'tool_use', id: 'w1', name: 'Write', input: { file_path: page, content: html.split('</p>').join('</p>\n') } }] } },
+    { type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 'w1', content: 'ok' }] } },
+  ];
+  fs.writeFileSync(file, lines.map(l => JSON.stringify(l)).join('\n'));
+  const out = invoke('stop', { transcript_path: file, last_assistant_message: 'Done: index.html.' });
+  assert.equal(out.decision, 'block');
+  assert.match(out.reason, /tells rendered the page for you/);
+  assert.match(out.reason, /ui\.render\.prices/);
+  const shots = out.reason.match(/\S+\.png/g) || [];
+  assert.equal(shots.length, 2);
+  for (const png of shots) assert.ok(fs.existsSync(png), png);
+});
+
+test('review renders keep each page in its own folder and report pages that did not render', async t => {
+  if (!findBrowser()) return t.skip('no Chromium');
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), 'tells-render-'));
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }));
+  const pages = ['en', 'es'].map(dir => {
+    fs.mkdirSync(path.join(cwd, dir));
+    const file = path.join(cwd, dir, 'index.html');
+    fs.writeFileSync(file, `<!doctype html><html lang="${dir}"><body><h1>${dir}</h1></body></html>`);
+    return file;
+  });
+  const ok = await renderForReview(pages, cwd);
+  assert.deepEqual(ok.failed, []);
+  const shots = ok.rendered.match(/\S+\.png/g);
+  assert.equal(new Set(shots).size, 4);
+  assert.ok(shots.some(f => f.includes(`${path.sep}en${path.sep}`)) && shots.some(f => f.includes(`${path.sep}es${path.sep}`)));
+  const broken = await renderForReview(pages.slice(0, 1), cwd, { browser: process.execPath });
+  assert.equal(broken.rendered, '');
+  assert.equal(broken.failed.length, 1);
+  assert.match(broken.failed[0], /index\.html: could not render/);
 });
 
 test('all hooks fail open with malformed stdin and internal errors', t => {

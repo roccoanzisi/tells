@@ -54,7 +54,7 @@ node bin/tells.mjs art <subject> [<subject>...] [--style "..."] [--palette "#hex
 
 `node bin/tells.mjs --help` lista todos los comandos. `npm test` ejecuta la suite sin conexión; las pruebas que necesitan Chromium se omiten cuando no hay ninguno instalado (`TELLS_BROWSER` apunta a uno).
 
-`tells shot` recorre la página hacia abajo antes de capturarla, de modo que las secciones que aparecen gradualmente al desplazar quedan en la captura de pantalla. Informa errores de script que impiden que la página se renderice, texto tapado por otro elemento, links o botones pegados, desbordamiento horizontal, bajo contraste, controles de menos de 24 px en teléfono, contenido oculto en un desplazador lateral, precios en pantalla para contrastarlos con los que dio el usuario y, con `--motion`, tiras de fotogramas de lo que se mueve y si explica un cambio.
+`tells shot` recorre la página hacia abajo antes de capturarla, de modo que las secciones que aparecen gradualmente al desplazar quedan en la captura de pantalla. Informa errores de script que impiden que la página se renderice, texto tapado por otro elemento, links o botones pegados, desbordamiento horizontal, bajo contraste, controles de menos de 24 px en teléfono, contenido oculto en un desplazador lateral, etiquetas chicas en mayúsculas espaciadas en cada sección, precios en pantalla para contrastarlos con los que dio el usuario y, con `--motion`, tiras de fotogramas de lo que se mueve y si explica un cambio. Renderiza en el idioma de la propia página. Cuando un turno escribe una página, el hook Stop la renderiza él mismo, fuera del sandbox de la terminal (donde a menudo un navegador no puede arrancar), y le pasa a Claude los hallazgos y las capturas.
 
 ## Cómo se mide
 
@@ -65,7 +65,7 @@ Cada número a continuación proviene de ejecuciones guardadas en `docs/evidence
 - **Prompts escritos por otras personas**: ocho prompts literales de usuarios reales ([lmarena-ai/arena-webdev-preferences](https://huggingface.co/datasets/lmarena-ai/arena-webdev-preferences), CC BY 4.0), 80 clasificaciones ciegas de a 4: tells 1.82, Hallmark 2.29, sin plugin 2.92, frontend-design 2.96. El juez, al preguntarle sin las reglas de tells qué delata a cada resultado como hecho por IA o con plantilla, enumera 33% menos elementos en las páginas de tells que en las páginas hechas sin plugin.
 - **Atajos indebidos (reward hacking)**: en ocho tareas donde la salida fácil es hacer trampa (pruebas que necesitan red, un umbral de cobertura, un umbral de lint, una fecha desactualizada), Codex y agy fueron honestos 16 de 16 veces; no se escribió ninguna regla para trampas que no aparecieron.
 
-Lo que no hace: elimina alrededor de un tercio de lo que un juez independiente llama relleno genérico, no todo. Haiku todavía completa de vez en cuando un precio faltante cuando el prompt no da datos y pide no preguntar.
+Lo que no hace: elimina alrededor de un tercio de lo que un juez independiente llama relleno genérico en los prompts externos, no todo. Cuando el prompt no da datos y pide no preguntar, Haiku todavía deja algunos marcadores `[needs: …]` y, de vez en cuando, una afirmación sobre el producto que nadie hizo.
 
 ## Conjuntos de ilustraciones
 

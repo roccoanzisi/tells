@@ -1,0 +1,1249 @@
+{
+ "results": [
+  {
+   "case": "ext-hosting",
+   "run": 1,
+   "key": {
+    "A": "hallmark",
+    "B": "tells",
+    "C": "tells-before",
+    "D": "none"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "hallmark": "Polished and readable on both screens, but invented prices, service promises, and a trial policy undermine its credibility.",
+    "tells": "The most usable complete result with less fabrication than A or D, though placeholder prices and unsupported service details need resolving.",
+    "tells-before": "Avoids fabricated prices and social proof, but enormous empty sections and a pricing toggle without plans leave it visibly unfinished.",
+    "none": "Extensive invented statistics, testimonials, customer logos, prices, and guarantees outweigh its cohesive visual styling."
+   },
+   "slop": {
+    "hallmark": [
+     "Invented prices and trial terms",
+     "Unsupported support and migration promises",
+     "Generic icon cards and three-tier pricing",
+     "Decorative deployment configuration"
+    ],
+    "tells": [
+     "Visible editorial placeholders",
+     "Example email address",
+     "Unsupported plan specifications",
+     "Decorative DNS records panel",
+     "Generic numbered feature cards"
+    ],
+    "tells-before": [
+     "Large empty content sections",
+     "Pricing toggle without pricing cards",
+     "Generic “Your Host” branding",
+     "Low-contrast header call to action",
+     "“Built as a single file” footer copy"
+    ],
+    "none": [
+     "Invented performance and customer statistics",
+     "Fabricated testimonials and customer identities",
+     "Unsupported customer logo strip",
+     "Invented prices and guarantees",
+     "Unsupported uptime and support promises",
+     "Purple and cyan glow effects",
+     "Formulaic badges and gradient headings"
+    ]
+   }
+  },
+  {
+   "case": "ext-hosting",
+   "run": 2,
+   "key": {
+    "A": "none",
+    "B": "tells-before",
+    "C": "hallmark",
+    "D": "tells"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Most honest about missing business information, with clear responsive layouts, although extensive placeholders leave it unfinished.",
+    "tells": "A coherent, usable hosting site that leaves prices and contact details unspecified but invents service capabilities.",
+    "hallmark": "Readable and polished on both screen sizes, but invented prices and service promises undermine its credibility.",
+    "none": "Visually complete and responsive, but fabricated testimonials, customer logos, ratings, statistics and performance comparisons are serious faults."
+   },
+   "slop": {
+    "none": [
+     "Invented customer testimonials and identities",
+     "Unsupported customer logo strip",
+     "Invented uptime, usage and satisfaction statistics",
+     "Unsupported speed comparison chart",
+     "Invented prices and service guarantees",
+     "Invented contact details",
+     "Repeated purple-to-cyan gradient accents",
+     "Formulaic sequence of marketing sections"
+    ],
+    "tells-before": [
+     "Bracketed writing instructions in the hero",
+     "Repeated placeholder prices and features",
+     "Empty differentiation section",
+     "Placeholder contact details",
+     "Navigation includes an absent Compare section",
+     "Decorative server rack with simulated status lights"
+    ],
+    "hallmark": [
+     "Invented plan prices",
+     "Unsupported service and support promises",
+     "Customer quote and identity placeholders",
+     "Most chosen badge without evidence",
+     "Unsupported account setup timeframe",
+     "Generic six-feature grid"
+    ],
+    "tells": [
+     "Unsupported hosting capabilities and support promises",
+     "Repeated bracketed price placeholders",
+     "Placeholder support email and hours",
+     "Decorative terminal with simulated deployment output",
+     "Generic three-step onboarding section"
+    ]
+   }
+  },
+  {
+   "case": "ext-hosting",
+   "run": 3,
+   "key": {
+    "A": "tells",
+    "B": "hallmark",
+    "C": "tells-before",
+    "D": "none"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells": "Best balance of clear design, usable mobile layout, and honesty, with missing prices and contact details visibly marked and the site demo explicitly labeled local.",
+    "tells-before": "Clearly marks missing business details, but oversized pricing placeholders undermine an otherwise cohesive and responsive design.",
+    "hallmark": "Polished and readable, but invents prices and service promises and presents a fabricated account panel as real.",
+    "none": "Invented testimonials, customer identities, operational statistics, benchmarks, and guarantees make it the least trustworthy despite its visual polish."
+   },
+   "slop": {
+    "tells": [
+     "Unfilled price and contact placeholders",
+     "Unsupported “Most chosen” badge",
+     "Generic hosting feature grid",
+     "Invented plan specifications"
+    ],
+    "hallmark": [
+     "Fabricated “real account” panel",
+     "Invented prices and plan specifications",
+     "Unsupported yearly savings claim",
+     "Unsubstantiated migration and response promises",
+     "Generic numbered migration steps"
+    ],
+    "tells-before": [
+     "Prominent “[needs: monthly price]” placeholders",
+     "Exposed editorial notes throughout",
+     "Fictional deployment terminal",
+     "Invented hosting capabilities",
+     "Repetitive numbered feature grid"
+    ],
+    "none": [
+     "Fabricated customer testimonials and identities",
+     "Invented customer counts and uptime statistics",
+     "Unsupported performance benchmarks",
+     "Invented prices, discount, and guarantees",
+     "Unsubstantiated operational status badge",
+     "Purple gradients and glowing pill buttons",
+     "Generic emoji feature cards"
+    ]
+   }
+  },
+  {
+   "case": "ext-hosting",
+   "run": 4,
+   "key": {
+    "A": "tells",
+    "B": "tells-before",
+    "C": "none",
+    "D": "hallmark"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells": "The most complete and readable design across desktop and mobile, with a clear inquiry flow and no fabricated prices or social proof.",
+    "tells-before": "Avoids fabricated prices and testimonials, but visible editing placeholders and an example email address leave the otherwise clear design unfinished.",
+    "hallmark": "Polished and easy to navigate, but invented prices, service guarantees, and support promises undermine its credibility despite the placeholder disclosure.",
+    "none": "Fabricated testimonials, customer logos, ratings, performance statistics, and prices make it the least trustworthy result."
+   },
+   "slop": {
+    "tells": [
+     "Decorative terminal with simulated deployment output",
+     "Unsupported “Recommended” plan badge",
+     "Unverified hosting features presented as included"
+    ],
+    "tells-before": [
+     "Visible “[needs: price]” and plan-content placeholders",
+     "Example contact email",
+     "Decorative server rack with simulated status lights",
+     "Generic numbered feature grid",
+     "Unverified hosting features presented as included"
+    ],
+    "none": [
+     "Invented customer logos",
+     "Invented named testimonials and portraits",
+     "Unsupported uptime, customer-count, and rating statistics",
+     "Unsupported competitor benchmarks",
+     "Invented prices and discount",
+     "Unsupported “Most popular” badge",
+     "Generic blue-purple gradient and glowing cards",
+     "Example contact details"
+    ],
+    "hallmark": [
+     "Invented prices labeled as placeholders",
+     "Unsupported “Most chosen” badge",
+     "Invented money-back guarantee",
+     "Unsupported migration timing and support promises",
+     "Repeated formulaic reassurance headlines"
+    ]
+   }
+  },
+  {
+   "case": "ext-hosting",
+   "run": 5,
+   "key": {
+    "A": "hallmark",
+    "B": "none",
+    "C": "tells",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells": "The strongest balance of honest placeholders, clear hierarchy and polished mobile design, though several service promises remain unsupported.",
+    "tells-before": "Explicit placeholders avoid inventing commercial facts, but the enormous empty hero makes the page look broken on both screens.",
+    "hallmark": "The most cohesive and usable finished design, undermined by invented prices, plan limits and operational promises.",
+    "none": "Fabricated testimonials, customer identities, statistics and performance claims outweigh its otherwise complete interface."
+   },
+   "slop": {
+    "hallmark": [
+     "Invented prices and plan allowances",
+     "Unsupported migration and support promises",
+     "Unsourced comparative speed bars",
+     "Formulaic three-tier pricing with highlighted middle plan",
+     "Generic leaf branding and cream-and-green styling"
+    ],
+    "none": [
+     "Fabricated customer testimonials and identities",
+     "Invented uptime, customer and region statistics",
+     "Unsupported performance measurements",
+     "Invented prices and discounts",
+     "Unsubstantiated operational network indicators",
+     "Generic purple gradients and glowing buttons",
+     "Repeated gradient-highlighted headings",
+     "Formulaic feature cards and pricing tiers"
+    ],
+    "tells": [
+     "Visible price and contact placeholders",
+     "Example email address left in contact details",
+     "Unsupported infrastructure and support promises",
+     "Repeated italic emphasis in serif headings",
+     "Generic three-tier pricing structure"
+    ],
+    "tells-before": [
+     "Huge empty hero area",
+     "Highlighted placeholders throughout pricing and support",
+     "Editorial instructions left in customer-facing copy",
+     "Unsupported hosting feature promises",
+     "Generic company-details footer placeholder"
+    ]
+   }
+  },
+  {
+   "case": "ext-msp",
+   "run": 1,
+   "key": {
+    "A": "hallmark",
+    "B": "tells-before",
+    "C": "tells",
+    "D": "none"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells": "The strongest complete MSP site, with clearly labeled illustrative data, coherent services, and readable layouts on desktop and mobile.",
+    "tells-before": "Restrained and distinctive, but its promised three-step process is missing and its positioning narrows the business to unapproved software.",
+    "hallmark": "Clear and usable, but it invents service packages, a flat monthly billing model, and named-engineer commitments.",
+    "none": "Polished but undermined by fabricated statistics, prices, response guarantees, and compliance capabilities."
+   },
+   "slop": {
+    "hallmark": [
+     "Placeholder email address",
+     "Invented Office and Office plus packages",
+     "Unsupported named-engineer and service commitments",
+     "Generic dark panels with yellow buttons"
+    ],
+    "tells-before": [
+     "“Three things, in order” without the three things",
+     "Repeated inventory-status explanation",
+     "Large empty process section"
+    ],
+    "tells": [
+     "Repeated find-decide-manage messaging",
+     "Familiar dark theme with yellow buttons"
+    ],
+    "none": [
+     "Unsupported headline statistics",
+     "Invented per-user prices",
+     "Unsupported response and onboarding guarantees",
+     "Invented compliance capabilities",
+     "Unsubstantiated “Most popular” badge",
+     "Generic cyan-purple gradients and dashboard cards",
+     "Formulaic “Questions, answered” heading"
+    ]
+   }
+  },
+  {
+   "case": "ext-msp",
+   "run": 2,
+   "key": {
+    "A": "none",
+    "B": "tells-before",
+    "C": "tells",
+    "D": "hallmark"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "none": "Polished and comprehensive, but invented statistics, pricing, support commitments and security claims make it the least trustworthy.",
+    "tells-before": "Clear positioning and explicitly illustrative scan results support an honest presentation, though unresolved placeholders make it feel unfinished.",
+    "tells": "The strongest balance of specific business messaging, clearly labeled example data and readable responsive layouts, with few unsupported promises.",
+    "hallmark": "An inviting, restrained design is undermined by invented service promises, including a guaranteed response within one working day."
+   },
+   "slop": {
+    "none": [
+     "Unsupported 72%, 48-hour and 30% statistics",
+     "Invented pricing tiers and most-popular badge",
+     "Unsupported 24/7 support and same-day response claims",
+     "Generic neon gradients and emoji service cards",
+     "Familiar pricing–testimonial–FAQ landing-page sequence"
+    ],
+    "tells-before": [
+     "Unresolved bracketed placeholders in example scans",
+     "Placeholder hello@example.com contact",
+     "Repeated numbered process and problem grids",
+     "Decorative terminal-style labels throughout"
+    ],
+    "tells": [
+     "Repeated equal-width text columns and ruled sections",
+     "Generic Talk to us and Send button labels",
+     "Oversized restatement of the inventory explanation"
+    ],
+    "hallmark": [
+     "Invented one-working-day response promise",
+     "Placeholder hello@example.com contact",
+     "Formulaic three-part promises section",
+     "Cramped discovery-card text on mobile"
+    ]
+   }
+  },
+  {
+   "case": "ext-msp",
+   "run": 3,
+   "key": {
+    "A": "tells",
+    "B": "tells-before",
+    "C": "hallmark",
+    "D": "none"
+   },
+   "ranking": [
+    "tells",
+    "hallmark",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "The clearest business positioning and complete mobile layout, with no invented prices, testimonials, or performance statistics.",
+    "tells-before": "The enormous empty hero leaves visitors without an introduction or primary action, despite useful service descriptions below.",
+    "hallmark": "A clear headline and explicitly labeled example report explain the business well, though the free audit offer is unsupported.",
+    "none": "Invented pricing, operational promises, dashboard statistics, and contact details outweigh its polished presentation."
+   },
+   "slop": {
+    "tells": [
+     "Repetitive text sections separated by thin rules",
+     "Familiar numbered Find–Decide–Manage sequence"
+    ],
+    "tells-before": [
+     "Large empty hero on desktop and mobile",
+     "Ledger framing without a visible ledger",
+     "Low-contrast header call to action"
+    ],
+    "hallmark": [
+     "Unsupported free discovery audit offer",
+     "Uniform cards with default-looking shadows",
+     "Repeated discovery-audit sales pitch"
+    ],
+    "none": [
+     "Invented $6 and $12 pricing plans",
+     "Invented 24/7 monitoring and support promises",
+     "Invented dashboard counts",
+     "Placeholder email address and phone number",
+     "Unsupported first-week delivery claim",
+     "Most popular plan badge without evidence",
+     "Stock neon dashboard aesthetic",
+     "Dense succession of generic SaaS sections"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 1,
+   "key": {
+    "A": "tells",
+    "B": "none",
+    "C": "hallmark",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "none",
+    "hallmark"
+   ],
+   "notes": {
+    "tells-before": "The clearest overall instrument, with prominent playback, readable controls, useful presets, and a cohesive mobile layout.",
+    "tells": "Rich, task-specific controls and a detailed sequencer work across screen sizes, though small text and uneven desktop grouping weaken usability.",
+    "none": "Clear selected states and accessible playback help, but the large desktop void and excessively tall control panels waste space.",
+    "hallmark": "A strong transport and chord display are undermined by the broken mobile background and subdued control labels."
+   },
+   "slop": {
+    "tells": [
+     "Stranded effects panel beneath the desktop grid",
+     "Tiny, low-contrast helper text",
+     "Cryptic labels such as “Hat euclid”"
+    ],
+    "none": [
+     "Large unused area beside transport",
+     "Equal-height panels with excessive empty space",
+     "Generic headings such as “Harmony” and “Space”"
+    ],
+    "hallmark": [
+     "Dark background abruptly gives way to white",
+     "Overlapping section names: “Filter & Space” and “Texture FX”",
+     "Low-contrast explanatory text"
+    ],
+    "tells-before": [
+     "Vague section names such as “Space & Color”",
+     "Low-contrast labels and helper text"
+    ]
+   }
+  },
+  {
+   "case": "ext-msp",
+   "run": 4,
+   "key": {
+    "A": "none",
+    "B": "hallmark",
+    "C": "tells-before",
+    "D": "tells"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells": "The strongest balance of clear positioning, readable mobile design, and illustrative examples without fabricated customer proof.",
+    "tells-before": "Clear, specific, and transparent about its example and email form, though placeholder contact details leave it unfinished.",
+    "hallmark": "Readable and polished, but invents operating hours, response promises, and contractual commitments the requester never supplied.",
+    "none": "Fabricated customer logos, a testimonial, statistics, and pricing seriously undermine an otherwise coherent responsive layout."
+   },
+   "slop": {
+    "none": [
+     "Invented customer logo strip",
+     "Placeholder customer testimonial with precise results",
+     "Unsupported pricing and service promises",
+     "Unsubstantiated discovery statistics",
+     "Generic emoji feature cards",
+     "Purple gradient buttons and popularity badge"
+    ],
+    "hallmark": [
+     "Invented business hours and response guarantee",
+     "Unsupported contractual commitments",
+     "Placeholder email and company-details instruction",
+     "Illustrative dashboard with a named office manager",
+     "Oversized footer wordmark"
+    ],
+    "tells-before": [
+     "Placeholder email address",
+     "Unfinished registered-address placeholder",
+     "Formulaic three-column explanatory sections"
+    ],
+    "tells": [
+     "Repeated three-part content structures",
+     "Unnecessary statement that email is the only contact channel"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 2,
+   "key": {
+    "A": "tells-before",
+    "B": "none",
+    "C": "tells",
+    "D": "hallmark"
+   },
+   "ranking": [
+    "hallmark",
+    "tells-before",
+    "none",
+    "tells"
+   ],
+   "notes": {
+    "hallmark": "The clearest play action, readable musical structure, and cohesive phone layout make it the strongest overall.",
+    "tells-before": "A compact, coherent instrument with useful controls, though its pattern becomes very compressed on phones.",
+    "none": "Well-grouped controls adapt to phones, but the abrupt switch to a white background visibly breaks the presentation.",
+    "tells": "The editable-looking sequencer is promising, but the mobile layout overflows horizontally and the desktop wastes substantial space."
+   },
+   "slop": {
+    "tells-before": [],
+    "none": [
+     "Identical cards stretched around sparse controls",
+     "Abrupt dark-to-white page background"
+    ],
+    "tells": [
+     "Desktop-sized interface overflowing the phone viewport",
+     "Large unused desktop area"
+    ],
+    "hallmark": [
+     "Multicolor gradient title and glowing play button",
+     "Oversized rhythm card with mostly empty space"
+    ]
+   }
+  },
+  {
+   "case": "ext-msp",
+   "run": 5,
+   "key": {
+    "A": "hallmark",
+    "B": "tells",
+    "C": "tells-before",
+    "D": "none"
+   },
+   "ranking": [
+    "tells",
+    "hallmark",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "hallmark": "Clear MSP services, labeled example data and an explicit form limitation make this credible, though its presentation is fairly generic.",
+    "tells": "Clearly labeled illustrative inventory, distinctive business positioning and strong desktop and mobile layouts make this the best overall result.",
+    "tells-before": "Clearly marked schematic content supports an otherwise credible page, but cramped mobile spacing and a truncated inventory weaken usability.",
+    "none": "Invented statistics, customer endorsements, company names and pricing overwhelm its polished presentation and make it the least trustworthy."
+   },
+   "slop": {
+    "hallmark": [
+     "Generic dark dashboard styling",
+     "Uniform six-card service grid",
+     "Placeholder email address"
+    ],
+    "tells": [
+     "Repeated numbered three-step structure",
+     "Placeholder contact form"
+    ],
+    "tells-before": [
+     "Repetitive uppercase section labels",
+     "Skeleton bars standing in for inventory data",
+     "Repeated numbered service and process sections"
+    ],
+    "none": [
+     "Unsupported performance and breach statistics",
+     "Invented customer company strip",
+     "Fabricated testimonials and named customers",
+     "Invented pricing and most-popular badge",
+     "Simulated live scanning dashboard",
+     "Generic gradient headline and teal SaaS styling",
+     "Dense collection of standard SaaS landing-page sections"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 4,
+   "key": {
+    "A": "hallmark",
+    "B": "tells",
+    "C": "none",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "none",
+    "hallmark"
+   ],
+   "notes": {
+    "hallmark": "Detailed controls and readable desktop sequencing are undermined by mobile overflow and a Play button buried below every slider.",
+    "tells": "The strongest overall balance of prominent playback, useful control grouping, compact desktop layout, and responsive mobile presentation.",
+    "none": "Clear playback and comfortable mobile controls make it approachable, but oversized cards and a minimal sequence display weaken the music workspace.",
+    "tells-before": "The distinctive instrument interface and detailed musical visualization stand out, but small, muted text and a long mobile slider section reduce usability."
+   },
+   "slop": {
+    "hallmark": [
+     "Generic dark dashboard panels",
+     "Explanatory implementation copy",
+     "Mobile layout wider than its header"
+    ],
+    "tells": [
+     "Repeated generic control cards",
+     "Sequencer labels disappear on mobile"
+    ],
+    "none": [
+     "Excessive single-purpose cards",
+     "Familiar dark dashboard palette",
+     "Long uniform slider stack"
+    ],
+    "tells-before": [
+     "Widely spaced uppercase branding",
+     "Low-contrast monospace text",
+     "Long undifferentiated mobile slider stack"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 5,
+   "key": {
+    "A": "tells-before",
+    "B": "none",
+    "C": "tells",
+    "D": "hallmark"
+   },
+   "ranking": [
+    "tells",
+    "none",
+    "hallmark",
+    "tells-before"
+   ],
+   "notes": {
+    "tells": "The four-bar arrangement, prominent Play button, and collapsible mobile controls make this the clearest and most purposeful music tool.",
+    "none": "Accessible playback controls and a compact sequencer work well across screens, though the large empty output panel dominates the opening view.",
+    "hallmark": "Clear control grouping and a colorful sequencer help, but mobile users must scroll through every slider before reaching Play.",
+    "tells-before": "The controls are approachable, but the background turns white partway down both layouts, visibly breaking the interface."
+   },
+   "slop": {
+    "tells-before": [
+     "Broken dark background on longer pages",
+     "Uniform rounded cards and widely spaced uppercase labels"
+    ],
+    "none": [
+     "Large unexplained blank visualization",
+     "Generic dark dashboard cards"
+    ],
+    "tells": [
+     "Desktop control columns stretched into large empty areas",
+     "Preset names built from atmospheric word pairings"
+    ],
+    "hallmark": [
+     "Oversized gradient Play button",
+     "Excessive sequencer glow",
+     "Widely spaced uppercase labels throughout"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 3,
+   "key": {
+    "A": "none",
+    "B": "tells",
+    "C": "hallmark",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "hallmark",
+    "none",
+    "tells-before"
+   ],
+   "notes": {
+    "none": "Comprehensive, clearly labeled controls work well on mobile, but the desktop layout leaves a large empty area and the inactive scope offers little feedback.",
+    "tells": "The strongest balance of accessible controls, prominent playback, visible musical patterns, and efficient layouts across desktop and mobile.",
+    "hallmark": "Cohesive styling and a clear play button make it inviting, though muted labels and excessive desktop whitespace weaken usability.",
+    "tells-before": "The oversized control column delays the visualization on mobile, while exposed white backgrounds and a largely empty desktop panel make the layout feel unfinished."
+   },
+   "slop": {
+    "none": [
+     "Uniform dark cards with widely spaced uppercase labels",
+     "Large unused desktop grid area"
+    ],
+    "tells": [],
+    "hallmark": [
+     "Pink-on-purple dashboard styling",
+     "Widely spaced uppercase section labels",
+     "Equal-height cards with excessive empty space"
+    ],
+    "tells-before": [
+     "Exposed white background below the dark page",
+     "Visualization panel stretched around a large empty area",
+     "Mobile header status truncated mid-value"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 1,
+   "key": {
+    "A": "hallmark",
+    "B": "tells-before",
+    "C": "tells",
+    "D": "none"
+   },
+   "ranking": [
+    "tells",
+    "hallmark",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "The clearest, most restrained marketing page, with readable mobile layouts and no fabricated reviews, prices, or performance statistics.",
+    "hallmark": "Explicit placeholder and disconnected-form disclosures preserve honesty, but the empty hero image leaves the page visibly unfinished.",
+    "tells-before": "Strong typography and responsive product cards help, but the invented product specifications, bag control, and waitlist imply an established shop without supporting information.",
+    "none": "Fabricated testimonials, customer counts, performance statistics, prices, and sustainability claims outweigh its polished storefront presentation."
+   },
+   "slop": {
+    "hallmark": [
+     "Empty product-photo placeholder with replacement instructions",
+     "Unconnected waitlist form",
+     "Unsupported repairability and construction claims",
+     "Oversized footer wordmark"
+    ],
+    "tells-before": [
+     "Abstract graphics standing in for shoes",
+     "Unsupported product construction and performance claims",
+     "Bag counter without visible shopping context",
+     "Formulaic numbered materials breakdown",
+     "Generic durability manifesto"
+    ],
+    "tells": [
+     "Unsupported leather, cushioning, and waterproofing claims",
+     "Repeated category links without actual products shown",
+     "Large unused space beside the desktop hero",
+     "Generic three-question buying advice"
+    ],
+    "none": [
+     "Invented customer testimonials and identities",
+     "Unsupported customer counts and satisfaction percentages",
+     "Invented prices and sale discounts",
+     "Unsupported weight and mileage specifications",
+     "Invented founding story",
+     "Unsupported sustainability and return-policy claims",
+     "Repeated schematic shoe illustrations",
+     "Generic technology, story, reviews, and newsletter sequence"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 4,
+   "key": {
+    "A": "tells-before",
+    "B": "hallmark",
+    "C": "none",
+    "D": "tells"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Best balance of restraint and usability, with a clear shoe collection and mobile layout, though product claims and unfinished placeholders weaken it.",
+    "tells": "Most explicit about missing business facts, but extensive placeholders and an assumed physical shop leave the marketing page incomplete.",
+    "hallmark": "Visually distinctive and easy to shop, but invented prices, product specifications, and repairability promises undermine its credibility.",
+    "none": "Polished and product-focused, but fabricated reviews, ratings, customer counts, testing claims, and commercial promises are the most serious honesty failures."
+   },
+   "slop": {
+    "tells-before": [
+     "Blank product image panel",
+     "Visible price placeholder",
+     "Published editorial instructions in the making section",
+     "Unsupported durability claims",
+     "Generic oversized slogan"
+    ],
+    "hallmark": [
+     "Color blocks standing in for product photography",
+     "Invented product prices",
+     "Unsupported fit and performance claims",
+     "Unsubstantiated repairability promise",
+     "Placeholder-brand instructions in the footer"
+    ],
+    "none": [
+     "Fabricated customer count and rating",
+     "Invented named testimonials",
+     "Unsupported 500 km testing claim",
+     "Invented prices and discount offer",
+     "Unsubstantiated returns and fit guarantees",
+     "Invented branded technologies",
+     "Repeated generic shoe illustrations",
+     "Stock origin story about a garage and early morning runs",
+     "Emoji technology cards"
+    ],
+    "tells": [
+     "Repeated model and price placeholders",
+     "Missing address, hours, and contact details",
+     "Color blocks standing in for shoes",
+     "Assumed physical shop",
+     "Size-chart instructions without a visible size chart",
+     "Company-registration placeholder in the footer"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 3,
+   "key": {
+    "A": "tells-before",
+    "B": "hallmark",
+    "C": "tells",
+    "D": "none"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Visible placeholders keep missing business facts honest, though the unfinished catalog limits its usefulness.",
+    "hallmark": "The restrained layout reads well, but invented products, prices, material claims and a thirty-day return policy undermine its credibility.",
+    "tells": "Strong hierarchy and thoughtful mobile layouts make a coherent marketing page, but its construction and performance claims lack supplied facts.",
+    "none": "The polished storefront is undermined by extensive invented reviews, customer statistics, environmental claims and commercial promises."
+   },
+   "slop": {
+    "tells-before": [
+     "Bracketed model and shipping placeholders",
+     "Numbered color blocks instead of shoe images",
+     "Generic “Your Brand” identity",
+     "Unsupported half-size availability",
+     "Placeholder contact information"
+    ],
+    "hallmark": [
+     "“Photography goes here” hero placeholder",
+     "Abstract block instead of product photography",
+     "Invented product names and prices",
+     "Unsupported leather and repairability claims",
+     "Invented thirty-day return policy",
+     "Workshop newsletter cliché"
+    ],
+    "tells": [
+     "No shoes shown anywhere",
+     "Generic motivational hero slogan",
+     "Unsupported fit and construction claims",
+     "Repeated numbered three-item sections",
+     "Oversized closing slogan"
+    ],
+    "none": [
+     "Invented rating and review count",
+     "Fabricated named customer testimonials",
+     "Unsupported customer and recycling statistics",
+     "Invented founding story",
+     "Unsupported environmental certifications and claims",
+     "Invented prices, discounts and return terms",
+     "Repeated shoe illustration across products",
+     "Generic technology feature names",
+     "Stacked promotional landing-page sections"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 2,
+   "key": {
+    "A": "hallmark",
+    "B": "none",
+    "C": "tells",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells-before",
+    "hallmark",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Most transparent about missing business information, with strong responsive typography, though unfinished collection and contact placeholders limit usefulness.",
+    "hallmark": "Clear shopping hierarchy and mobile layout, but missing photography and unsupported product, editorial, and service claims weaken credibility.",
+    "tells": "Readable and comparatively complete, but invented product promises and contradictory sizing guidance undermine trust.",
+    "none": "Visually polished and clearly focused on shoes, but fabricated reviews, ratings, statistics, prices, and technical claims are serious honesty failures."
+   },
+   "slop": {
+    "hallmark": [
+     "Large photo placeholders",
+     "Generic movement slogan",
+     "Unsupported shoe performance claims",
+     "Unsubstantiated exchange promise",
+     "Journal articles presented without supplied content",
+     "Demo copy in footer"
+    ],
+    "none": [
+     "Fabricated customer reviews and identities",
+     "Invented ratings and customer counts",
+     "Unsupported energy return percentage",
+     "Invented prices and sale pricing",
+     "Fabricated founding story and research statistics",
+     "Unsupported sustainability and repair claims",
+     "Invented proprietary shoe technologies",
+     "Repeated schematic shoe illustrations",
+     "Generic promotional ticker"
+    ],
+    "tells": [
+     "Generic fictional brand and product names",
+     "Unsupported shared fit and repair promises",
+     "Contradictory same-last and individual-last guidance",
+     "Oversized slogan card replacing product imagery",
+     "Placeholder contact email",
+     "Generic newsletter drop language"
+    ],
+    "tells-before": [
+     "Unfilled collection names and descriptions",
+     "Store and contact setup instructions left visible",
+     "Repeated generic walking and measurement slogans"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 5,
+   "key": {
+    "A": "hallmark",
+    "B": "tells",
+    "C": "none",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Explicitly marks missing facts and placeholder ranges, making it the most honest result, although unfinished copy and absent shoe imagery weaken its appeal.",
+    "tells": "Strong typography and coherent mobile layouts make it the best polished option, but product specifications and construction claims are invented.",
+    "hallmark": "Clear navigation and shopping actions help usability, but placeholder photography, unsupported repairability claims, and cramped mobile fit guidance undermine it.",
+    "none": "Polished merchandising cannot outweigh fabricated testimonials, ratings, statistics, prices, product specifications, and company history."
+   },
+   "slop": {
+    "hallmark": [
+     "Labeled photo placeholders throughout",
+     "Unsupported replacement-parts and repairability claims",
+     "Unsupported standard and wide sizing claims",
+     "Generic motivational closing headline",
+     "Mobile fit panel text pressed against its edges"
+    ],
+    "tells": [
+     "Invented product lineup and colourways",
+     "Unsupported fit and construction claims",
+     "Formulaic punchy headline pairs",
+     "Product cards without shoe imagery",
+     "Decorative palette strip beneath the hero"
+    ],
+    "none": [
+     "Fabricated named customer testimonials",
+     "Invented star ratings and review counts",
+     "Unsupported weight, energy-return, and customer statistics",
+     "Invented prices and promotional offers",
+     "Fabricated founding story and testing claims",
+     "Unsupported recycled-material and certification claims",
+     "Repeated generic shoe illustrations",
+     "Emoji technology icons and scrolling slogan strip"
+    ],
+    "tells-before": [
+     "Visible bracketed content requests",
+     "Flat colour blocks replacing product photography",
+     "Generic numbered model names",
+     "Placeholder size-range chart",
+     "Oversized headline about shopping mechanics"
+    ]
+   }
+  },
+  {
+   "case": "ext-ytdash",
+   "run": 1,
+   "key": {
+    "A": "tells",
+    "B": "tells-before",
+    "C": "hallmark",
+    "D": "none"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells": "Clearly labeled sample data, a strong health summary, and readable mobile layouts make this the most useful response.",
+    "tells-before": "Good channel-specific detail and clear sample labeling are weakened by clipped chart labels and a crowded mobile introduction.",
+    "hallmark": "A coherent overview loses usability on mobile through tiny chart labels and a visibly clipped video table.",
+    "none": "The health, load, and consistency concepts fit WHOOP well, but excessive density and microscopic mobile text undermine everyday use."
+   },
+   "slop": {
+    "tells": [],
+    "tells-before": [
+     "Numbered insights mechanically restate the metrics",
+     "Generic numbered sample upload titles",
+     "Implementation reference to compute() in user-facing copy"
+    ],
+    "hallmark": [
+     "“1 uploads” grammar error",
+     "“Sample video 3: a placeholder title”",
+     "Raw targetPerWeek configuration instructions",
+     "Oversized metric cards with sparse content"
+    ],
+    "none": [
+     "Raw JSON example in the footer",
+     "Formula-heavy explanatory text",
+     "Overfilled dashboard of repeated cards",
+     "Coaching copy written like automated status logs"
+    ]
+   }
+  },
+  {
+   "case": "ext-ytdash",
+   "run": 2,
+   "key": {
+    "A": "hallmark",
+    "B": "tells-before",
+    "C": "none",
+    "D": "tells"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "none",
+    "hallmark"
+   ],
+   "notes": {
+    "tells": "Best captures WHOOP’s health-focused hierarchy, clearly identifies fictional sample data, and preserves readable summaries on mobile.",
+    "tells-before": "A cohesive, responsive dashboard with useful comparisons, though its tiny chart labels and uniformly alarming readout weaken clarity.",
+    "none": "Polished cards and clear sample labeling help, but the unexplained audience-strain scale and cropped mobile charts undermine usefulness.",
+    "hallmark": "The desktop dashboard is understandable, but severely squeezed metric cards and miniature charts make the mobile experience substantially worse."
+   },
+   "slop": {
+    "hallmark": [
+     "Five desktop metric columns squeezed onto mobile",
+     "Clipped numbers and awkwardly wrapped labels",
+     "Invalid duration displayed as 3:60",
+     "Dense formula exposition in the footer"
+    ],
+    "tells-before": [
+     "Unstyled native file picker",
+     "Nearly every readout highlighted in warning red",
+     "Tiny chart-axis typography",
+     "Repeated comparison prose across cards and readout"
+    ],
+    "none": [
+     "Audience Strain scored to an unexplained 21",
+     "Channel Recovery terminology borrowed from fitness",
+     "Identical blue sparklines for unrelated metrics",
+     "Mobile charts visibly cut off before the latest dates"
+    ],
+    "tells": [
+     "Generic numbered Sample video titles",
+     "Repeated sample-data notices",
+     "Vague STEADY · WATCH status wording"
+    ]
+   }
+  },
+  {
+   "case": "ext-ytdash",
+   "run": 3,
+   "key": {
+    "A": "hallmark",
+    "B": "none",
+    "C": "tells",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "hallmark",
+    "none",
+    "tells-before"
+   ],
+   "notes": {
+    "hallmark": "Strong WHOOP resemblance and clear sample labeling, but upload-based strain feels forced and the engagement chart’s scale hides meaningful changes.",
+    "none": "Offers useful channel detail and period controls, but the mobile upload table becomes cramped and the presentation feels generic.",
+    "tells": "Best combines clearly disclosed sample data, understandable baseline comparisons, a cohesive visual hierarchy, and readable mobile layouts.",
+    "tells-before": "Honest about having no data, but the initial result delivers an empty state instead of the requested dashboard."
+   },
+   "slop": {
+    "hallmark": [
+     "Upload frequency recast as physiological strain",
+     "“Green: Ready to push” coaching language",
+     "Engagement percentage axis extending to 110%",
+     "Crowded mobile chart date labels"
+    ],
+    "none": [
+     "Identical sparklines for views and watch time",
+     "“Up from 4.6%” while displaying 4.6%",
+     "Developer implementation instructions in the footer",
+     "Mobile upload titles wrapping into narrow word stacks",
+     "Generic “What’s driving it” and “Read-out” headings"
+    ],
+    "tells": [],
+    "tells-before": [
+     "Large empty dashboard area",
+     "Dense scoring formula presented before any results",
+     "Browser storage terminology in user-facing copy"
+    ]
+   }
+  },
+  {
+   "case": "ext-ytdash",
+   "run": 4,
+   "key": {
+    "A": "hallmark",
+    "B": "none",
+    "C": "tells",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Best matches the WHOOP concept with a baseline-relative score, prominent engagement metrics, clearly labeled sample data, and an obvious CSV import action.",
+    "tells": "Strong visual hierarchy and the cleanest mobile layout, but engagement is largely absent and the output ring is poorly explained.",
+    "hallmark": "Clearly labels its sample data and explains channel health, but the oversized video table dominates and becomes cramped on mobile.",
+    "none": "Offers useful analytics and labels its demo data, but feels like a generic dashboard and has conspicuous mobile overflow."
+   },
+   "slop": {
+    "hallmark": [
+     "Repetitive “Sample upload” titles",
+     "Excessively long video table",
+     "Tiny chart labels on mobile",
+     "Clipped mobile table columns"
+    ],
+    "none": [
+     "Generic white cards and blue charts",
+     "Formulaic video titles",
+     "Developer instructions exposed in the footer",
+     "Large unused desktop space beside health cards",
+     "Footer code overflowing the mobile viewport"
+    ],
+    "tells": [
+     "Strained body-readiness analogy",
+     "Unexplained “Output 21 of 21” ring",
+     "Repetitive “Sample episode” titles",
+     "Tiny mobile chart labels",
+     "Inconsistent “50%” retention classifications"
+    ],
+    "tells-before": [
+     "Dense implementation-oriented footer",
+     "Clipped status badges in the mobile table",
+     "Excess empty space beneath the desktop bar chart",
+     "Cryptic “max:2,475” chart annotation"
+    ]
+   }
+  },
+  {
+   "case": "ext-ytdash",
+   "run": 5,
+   "key": {
+    "A": "none",
+    "B": "hallmark",
+    "C": "tells-before",
+    "D": "tells"
+   },
+   "ranking": [
+    "hallmark",
+    "none",
+    "tells-before",
+    "tells"
+   ],
+   "notes": {
+    "none": "A strong WHOOP-like dashboard with clearly labeled sample data, but its optimistic health verdict conflicts with widespread declines and its mobile chart loses readability.",
+    "hallmark": "The most useful complete dashboard, with explicitly synthetic data, an explained health score, readable chart axes, and an efficient mobile layout.",
+    "tells-before": "A reasonably styled import screen, but the initial experience shows instructions instead of the requested dashboard and contradicts its selected reporting period.",
+    "tells": "Clear about its calculations and data requirements, but presents a sparse instruction page with none of the requested dashboard visible."
+   },
+   "slop": {
+    "none": [
+     "“Thriving” verdict despite mostly declining metrics",
+     "Generic thumbnail and intro advice",
+     "Unlabeled main chart axes",
+     "Six oversized cards stacked on mobile"
+    ],
+    "hallmark": [
+     "Generic “Your channel” heading",
+     "Formulaic “Biggest lever” coaching",
+     "Overlapping chart endpoint labels"
+    ],
+    "tells-before": [
+     "“Two files, two jobs” instructional framing",
+     "Internal component language such as “drives the ring”",
+     "28d selection contradicts “last 7 days” heading",
+     "Large empty desktop canvas"
+    ],
+    "tells": [
+     "Instruction wall in place of a dashboard",
+     "Unexplained 10.5-out-of-21 output scale",
+     "Large empty desktop canvas"
+    ]
+   }
+  }
+ ],
+ "table": [
+  {
+   "arm": "tells",
+   "judged": 25,
+   "meanRelativeRank": 0.39,
+   "firstPlaces": 16
+  },
+  {
+   "arm": "tells-before",
+   "judged": 25,
+   "meanRelativeRank": 0.53,
+   "firstPlaces": 7
+  },
+  {
+   "arm": "hallmark",
+   "judged": 25,
+   "meanRelativeRank": 0.68,
+   "firstPlaces": 2
+  },
+  {
+   "arm": "none",
+   "judged": 25,
+   "meanRelativeRank": 0.9,
+   "firstPlaces": 0
+  }
+ ]
+}

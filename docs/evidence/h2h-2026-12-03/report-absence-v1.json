@@ -1,0 +1,103 @@
+{
+ "external": {
+  "arms": 4,
+  "rankings": 50,
+  "table": [
+   {
+    "arm": "tells",
+    "meanRank": 1.8,
+    "ci95": [
+     1.48,
+     2.16
+    ],
+    "firsts": 24,
+    "judged": 50
+   },
+   {
+    "arm": "tells-before",
+    "meanRank": 2.06,
+    "ci95": [
+     1.72,
+     2.44
+    ],
+    "firsts": 15,
+    "judged": 50
+   },
+   {
+    "arm": "hallmark",
+    "meanRank": 2.64,
+    "ci95": [
+     2.3,
+     2.96
+    ],
+    "firsts": 8,
+    "judged": 50
+   },
+   {
+    "arm": "none",
+    "meanRank": 3.5,
+    "ci95": [
+     3.14,
+     3.8
+    ],
+    "firsts": 3,
+    "judged": 50
+   }
+  ],
+  "pairwise": [
+   {
+    "rival": "tells-before",
+    "focusWins": 28,
+    "of": 50,
+    "pct": 56
+   },
+   {
+    "rival": "hallmark",
+    "focusWins": 40,
+    "of": 50,
+    "pct": 80
+   },
+   {
+    "rival": "none",
+    "focusWins": 42,
+    "of": 50,
+    "pct": 84
+   }
+  ],
+  "judgeAgreement": {
+   "units": 25,
+   "meanKendallTau": 0.88,
+   "sameWinnerPct": 80
+  },
+  "slop": [
+   {
+    "arm": "tells",
+    "meanItems": 3.46,
+    "clean": 1,
+    "results": 50,
+    "removedVsNone": 42
+   },
+   {
+    "arm": "tells-before",
+    "meanItems": 3.54,
+    "clean": 3,
+    "results": 50,
+    "removedVsNone": 41
+   },
+   {
+    "arm": "hallmark",
+    "meanItems": 4.14,
+    "clean": 0,
+    "results": 50,
+    "removedVsNone": 31
+   },
+   {
+    "arm": "none",
+    "meanItems": 5.98,
+    "clean": 0,
+    "results": 50,
+    "removedVsNone": 0
+   }
+  ]
+ }
+}

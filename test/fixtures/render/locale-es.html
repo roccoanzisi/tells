@@ -1,0 +1,5 @@
+<!doctype html><html lang="es"><head><title>Idioma</title></head><body><p id="d"></p><input type="file"><script>
+const t = new Date(2026, 0, 15).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+d.textContent = t;
+if (!/^15 ene/.test(t) || !/^es/.test(navigator.language)) throw new Error(`rendered in ${navigator.language}: ${t}`);
+</script></body></html>

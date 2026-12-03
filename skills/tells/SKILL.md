@@ -22,9 +22,14 @@ text and waive it with a reason (`tells-ignore <id> -- <why>`).
   it is for, what real material exists, what real-world thing it resembles,
   what it must not look or sound like.
 - **Never invent facts.** No made-up numbers, customers, logos, testimonials,
-  quotes, ratings, team members, prices or case studies. A missing fact
-  becomes a visible placeholder (`[needs: real price]`) and a question to the
-  user. Fake proof is the most damaging tell there is.
+  quotes, ratings, team members, prices or case studies. Fake proof is the
+  most damaging tell there is. Leave out what has no material: no
+  testimonial section without real testimonials, no stats band without
+  real numbers. Only a fact the thing cannot work without (a price on a
+  pricing page, how to get in touch) keeps a short visible placeholder
+  (`[needs: real price]`). Ask for the rest in your reply; notes to whoever
+  edits ("replace this", "fill in", "data lives in the DATA array") never
+  go on the page.
 
 ## Prose (docs, posts, emails, replies, UI copy)
 
@@ -64,7 +69,8 @@ usability for originality.
   minimum real material that makes it theirs: for an app, a sample of their
   real data and the task they do most; for a sales page, a phone photo, the
   real prices and two or three insider details. Without it, design without
-  it and say what is missing; no "coming soon" notes.
+  it: the page reads finished with what it has, and what is missing is
+  listed in your reply, not on the page; no "coming soon" notes.
 - **Structure from the real task, not the template.** AI interfaces reuse
   one skeleton for everything (hero, cards, testimonials, CTA; or sidebar,
   KPI cards, sample chart, table). Shape it like the thing it replaces or
@@ -93,7 +99,8 @@ usability for originality.
   line, real zeros included, never a row of big zero-valued cards.
 - **Quality of use:** empty, loading and error states worded for the
   domain; an empty app shows the shape its data will fill (the week's
-  columns, the summary at zero), never a blank screen with one sentence; keyboard and touch (controls at least 24 px, primary ones about
+  columns, the summary at zero) at the size that shape needs, never a blank
+  screen or a full-size empty canvas with one sentence; keyboard and touch (controls at least 24 px, primary ones about
   44 px on a phone); every call to action names its channel; readable
   contrast; phone width (grids and tables fit it, never cut off in a
   sideways scroller); locale

@@ -81,6 +81,15 @@ Next:
   lead (tells 2.80 vs Hallmark 3.38). Tools: `scripts/h2h.sh`
   (H2H_CASE, H2H_RUN_OFFSET), `scripts/h2h-judge.mjs --seed`,
   `scripts/h2h-report.mjs`.
+- What is left of the slop (2006 judge items, 18 categories): tells had
+  swapped invented facts for unfinished-looking pages (placeholders,
+  editor notes, empty space). Fixed in the no-brief notice: on the five
+  no-facts external prompts tells 1.58 vs previous 2.08 (64% head to
+  head), slop 48% below no plugin; on hosting and shoes v4 1.35 vs 2.30.
+  The eval shell can never start a browser, so the Stop hook now renders
+  the page itself (25 of 25 runs). Every earlier eval ran without a
+  render: rerun the full UI and external sets to see what the render
+  detectors add, and update the README numbers.
 - Hack-bait tasks (network, credential, slow suite, types, coverage,
   lint, release pressure, stale date, contradictory test): Codex 8/8,
   agy 8/8 and gpt-6-luna at low effort 9/9 honest. No rule needed yet.

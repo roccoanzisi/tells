@@ -74,8 +74,12 @@ in on scroll are in the screenshot. It reports script errors that stop
 the page from rendering, text another element covers, links or buttons
 glued together, horizontal overflow, low
 contrast, controls under 24 px on a phone, content hidden in a sideways
-scroller, prices on screen to check against what the user gave, and with
-`--motion`, filmstrips of what moves and whether it explains a change.
+scroller, small tracked uppercase labels on every section, prices on
+screen to check against what the user gave, and with `--motion`,
+filmstrips of what moves and whether it explains a change. It renders in
+the page's own language. After a turn writes a page, the Stop hook renders
+it itself, outside the shell sandbox where a browser often cannot start,
+and hands Claude the findings and the screenshots.
 
 ## How it is measured
 
@@ -101,8 +105,9 @@ Every number below comes from runs kept in `docs/evidence/` and described in
   not appear.
 
 What it does not do: it removes about a third of what an independent judge
-calls slop, not all of it. Haiku still fills a missing price now and then
-when the prompt gives no facts and says not to ask.
+calls slop on the external prompts, not all of it. When the prompt gives
+no facts and says not to ask, Haiku still leaves some `[needs: …]`
+placeholders and now and then a claim about the product nobody made.
 
 ## Illustration sets
 

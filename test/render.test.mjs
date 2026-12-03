@@ -157,6 +157,25 @@ test('shot reports a script that throws, once across viewports', async t => {
   assert.deepEqual(clean.scriptErrors, []);
 });
 
+test('shot flags small tracked uppercase labels repeated across the page, not links or a page with few', async t => {
+  if (!requiresBrowser(t)) return;
+  const result = await shot({ target: fixture('tracked-caps'), out: temp(t), sizes: parseSizes('1280x800') });
+  assert.deepEqual(result.report[0].trackedCaps.map(c => c.text), ['01 / Overview', '02 / Process', '03 / Pricing', '04 / Team', '05 / Contact']);
+  const caps = result.findings.filter(f => f.id === 'ui.render.trackedCaps');
+  assert.equal(caps.length, 1);
+  assert.equal(caps[0].severity, 'weak');
+  const clean = await shot({ target: fixture('clean'), out: temp(t), sizes: parseSizes('1280x800') });
+  assert.equal(clean.findings.filter(f => f.id === 'ui.render.trackedCaps').length, 0);
+});
+
+test('shot renders a page in its own language, whatever the machine locale', async t => {
+  if (!requiresBrowser(t, true)) return;
+  for (const name of ['locale', 'locale-es']) {
+    const result = await shot({ target: fixture(name), out: temp(t), sizes: parseSizes('400x300') });
+    assert.deepEqual(result.scriptErrors, [], name);
+  }
+});
+
 test('render probe flags text another element paints over and controls glued together, not boxes that show nothing', async t => {
   if (!requiresBrowser(t, true)) return;
   const result = await shot({ target: fixture('covered'), out: temp(t), sizes: parseSizes('1280x800') });

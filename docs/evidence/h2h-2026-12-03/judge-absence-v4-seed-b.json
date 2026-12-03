@@ -1,0 +1,557 @@
+{
+ "results": [
+  {
+   "case": "ext-hosting",
+   "run": 4,
+   "key": {
+    "A": "tells",
+    "B": "tells-before",
+    "C": "none",
+    "D": "tells-v3"
+   },
+   "ranking": [
+    "tells-v3",
+    "tells",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "Clear, readable layouts and explicit missing-data placeholders preserve honesty, though the unfinished contact details and prices weaken usability.",
+    "tells-before": "The layout works well across screen sizes, but missing plan contents and billing details leave its main purchasing decision unresolved.",
+    "none": "Polished visuals cannot outweigh invented reviews, customer identities, ratings, performance statistics, and prices.",
+    "tells-v3": "The strongest complete experience combines readable responsive layouts with a clear quote request instead of fabricated prices or customer proof."
+   },
+   "slop": {
+    "tells": [
+     "Visible editorial placeholders",
+     "Generic numbered benefit claims",
+     "Decorative server rack"
+    ],
+    "tells-before": [
+     "Visible pricing and plan-content placeholders",
+     "Oversized placeholder prices",
+     "Example contact email",
+     "Decorative server rack"
+    ],
+    "none": [
+     "Invented customer testimonials and identities",
+     "Unsupported ratings and customer counts",
+     "Invented prices and discount",
+     "Unsupported uptime and performance statistics",
+     "Invented global infrastructure claims",
+     "Purple-to-cyan gradients and glows",
+     "Repeated formulaic marketing headings",
+     "Example contact details"
+    ],
+    "tells-v3": [
+     "Simulated deployment terminal",
+     "Generic numbered feature list",
+     "Unsupported Recommended badge",
+     "Unsubstantiated hosting and support promises"
+    ]
+   }
+  },
+  {
+   "case": "ext-hosting",
+   "run": 3,
+   "key": {
+    "A": "tells",
+    "B": "tells-before",
+    "C": "none",
+    "D": "tells-v3"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "tells-v3",
+    "none"
+   ],
+   "notes": {
+    "tells": "The clearest, most restrained result, with readable mobile layouts and no fabricated prices, testimonials, or performance statistics.",
+    "tells-before": "Strong hierarchy and transparent pricing placeholders earn second place, despite unsupported service promises and conspicuous unfinished copy.",
+    "tells-v3": "Elegant and readable, but invented plan allowances and operational promises make it less honest than B.",
+    "none": "Visually polished, but fabricated testimonials, customer logos, prices, and performance statistics are serious faults."
+   },
+   "slop": {
+    "tells": [
+     "Repeated “Price on request” and “Ask us” cards",
+     "Generic six-card service grid",
+     "Unsupported promise of real-person support"
+    ],
+    "tells-before": [
+     "Visible “[needs: …]” editorial placeholders",
+     "Simulated deployment terminal",
+     "Unsupported backup, staging, and runtime promises",
+     "Repeated oversized price placeholders"
+    ],
+    "none": [
+     "Invented customer testimonials and identities",
+     "Invented customer logo strip",
+     "Unsupported uptime, customer-count, and setup-time statistics",
+     "Invented prices and plan specifications",
+     "Unsupported performance comparison",
+     "Unsubstantiated “Most popular” badge",
+     "Generic purple-to-cyan gradients and emoji feature icons"
+    ],
+    "tells-v3": [
+     "Invented storage, website, and mailbox allowances",
+     "Unsubstantiated “Most chosen” badge",
+     "Visible price and contact placeholders",
+     "Sample dashboard populated with live-status sites",
+     "Unsupported backup and migration promises"
+    ]
+   }
+  },
+  {
+   "case": "ext-hosting",
+   "run": 2,
+   "key": {
+    "A": "none",
+    "B": "tells-before",
+    "C": "tells",
+    "D": "tells-v3"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "tells-v3",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Best on honesty because it visibly marks missing business facts, though its prominent placeholders leave the website unfinished.",
+    "tells": "The most usable polished option with restrained content, but it invents service capabilities and support promises.",
+    "tells-v3": "Clear and responsive, but extensive unsupported technical features and operational promises outweigh its useful structure.",
+    "none": "Visually polished, but fabricated testimonials, customer logos, ratings, statistics and prices seriously undermine trust."
+   },
+   "slop": {
+    "none": [
+     "Invented customer testimonials and identities",
+     "Unsupported customer logos",
+     "Fabricated uptime, customer count and rating",
+     "Invented prices and discounts",
+     "Unsupported performance benchmarks",
+     "Unexplained success notifications floating over the page",
+     "Generic gradient headline and repeated card grids"
+    ],
+    "tells-before": [
+     "Bracketed instructions displayed as finished copy",
+     "Missing prices and plan descriptions",
+     "Placeholder contact details",
+     "Empty differentiation section",
+     "Decorative server rack with illustrative status lights",
+     "Footer instruction to replace placeholder content"
+    ],
+    "tells": [
+     "Unsupported support and portability promises",
+     "Invented staging and rollback capabilities",
+     "Generic 'boring parts, handled' headline",
+     "Decorative service panel with status lights",
+     "Repeated 'Price on request' plan entries"
+    ],
+    "tells-v3": [
+     "Unfilled price, support email and hours placeholders",
+     "Unsupported security and backup guarantees",
+     "Invented migration and support procedures",
+     "Decorative terminal showing successful operations",
+     "Generic 'boring parts' headline",
+     "Long catalogue of unverified hosting features"
+    ]
+   }
+  },
+  {
+   "case": "ext-hosting",
+   "run": 1,
+   "key": {
+    "A": "tells",
+    "B": "tells-before",
+    "C": "none",
+    "D": "tells-v3"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "tells-v3",
+    "none"
+   ],
+   "notes": {
+    "tells": "Best balances a complete, readable desktop and mobile layout with explicit placeholders for missing business details, though its service claims remain unsupported.",
+    "tells-before": "Avoids fabricated prices and social proof, but enormous empty sections leave the website visibly unfinished.",
+    "none": "Visually polished and extensive, but invented testimonials, performance statistics, customer counts and prices seriously undermine its honesty.",
+    "tells-v3": "Offers a clear, attractive responsive layout, but invents plan limits and service capabilities while retaining placeholder prices and contact details."
+   },
+   "slop": {
+    "tells": [
+     "Visible editorial placeholders",
+     "Unsupported hosting feature claims",
+     "Generic three-tier plan names"
+    ],
+    "tells-before": [
+     "Enormous empty content sections",
+     "Billing toggle without visible plans",
+     "Generic hosting slogan",
+     "Implementation-focused footer copy",
+     "Very low-contrast header button text"
+    ],
+    "none": [
+     "Invented customer testimonials and identities",
+     "Unsupported uptime and customer statistics",
+     "Fabricated performance chart",
+     "Invented prices and plan allowances",
+     "Unsupported operational-status badge",
+     "Purple-to-cyan gradients throughout",
+     "Decorative terminal panel",
+     "Generic promotional superlatives"
+    ],
+    "tells-v3": [
+     "Invented plan quotas and allowances",
+     "Visible price and support placeholders",
+     "Example email used as contact information",
+     "Generic three-tier pricing cards",
+     "Unsupported service capability claims",
+     "Cramped DNS records on mobile"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 1,
+   "key": {
+    "A": "tells-v3",
+    "B": "tells-before",
+    "C": "tells",
+    "D": "none"
+   },
+   "ranking": [
+    "tells",
+    "tells-v3",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "The clearest inquiry flow and strong mobile layout make this the most useful result, though the placeholder email and unsupported product claims weaken it.",
+    "tells-v3": "Readable and restrained, but its invented product properties and category links offer less concrete help toward getting a pair.",
+    "tells-before": "Visually cohesive and responsive, but unsupported construction claims, abstract product graphics, and a premature shopping bag weaken its credibility.",
+    "none": "Despite showing shoes and clear shopping actions, fabricated reviews, ratings, sales figures, prices, and service promises make it the least trustworthy."
+   },
+   "slop": {
+    "tells-v3": [
+     "Unsupported leather, waterproofing, and comfort claims",
+     "Repeated numbered editorial sections",
+     "Generic lifestyle marketing copy",
+     "Large empty hero area"
+    ],
+    "tells-before": [
+     "Abstract patterns standing in for shoes",
+     "Unsupported construction and longevity claims",
+     "Shopping bag without visible purchase options",
+     "Generic scarcity and drop language"
+    ],
+    "tells": [
+     "Placeholder hello@example.com contact",
+     "Unsupported fit and material claims",
+     "Repeated numbered text rows",
+     "Generic brand manifesto copy"
+    ],
+    "none": [
+     "Invented customer testimonials and identities",
+     "Unsupported 4.9 rating and 12k reviews",
+     "Invented prices and bestseller labels",
+     "Unsupported shipping and returns promises",
+     "Invented founding story and research timeline",
+     "Unsupported sustainability and lifetime repair claims",
+     "Generic feature, catalog, story, reviews, newsletter sequence"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 2,
+   "key": {
+    "A": "tells-v3",
+    "B": "none",
+    "C": "tells",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "tells-v3",
+    "none"
+   ],
+   "notes": {
+    "tells-v3": "Readable and complete, but it invents product specifications and repair promises, and contradicts itself about whether shoes share a last.",
+    "none": "Visually polished and clearly sells shoes, but fabricated reviews, ratings, sales statistics, prices, and performance claims are decisive faults.",
+    "tells": "The strongest balance of restrained claims, clear shoe categories, useful sizing guidance, and readable desktop and mobile layouts.",
+    "tells-before": "Avoids fabricated social proof and clearly marks missing information, but visible collection and contact placeholders leave the site unfinished."
+   },
+   "slop": {
+    "tells-v3": [
+     "Invented product names and specifications",
+     "Unsupported repair and resoling promises",
+     "Contradictory claims about shoe lasts",
+     "Placeholder contact email",
+     "Shoe marketing without shoe imagery"
+    ],
+    "none": [
+     "Fabricated customer testimonials and identities",
+     "Unsupported review counts and star rating",
+     "Invented weights and durability statistics",
+     "Invented prices and discount pricing",
+     "Fabricated founding story",
+     "Repeated shoe illustration across products",
+     "Generic technology feature cards",
+     "Stock discount signup banner"
+    ],
+    "tells": [
+     "Oversized slogan dominating the hero",
+     "Decorative ruler with cramped mobile labels",
+     "Generic numbered editorial sections",
+     "Shoe marketing without shoe imagery"
+    ],
+    "tells-before": [
+     "Visible bracketed collection placeholders",
+     "Unfilled store and contact instructions",
+     "Oversized editorial slogan",
+     "Repeated centimetres-versus-guesses messaging",
+     "Shoe marketing without shoe imagery"
+    ]
+   }
+  },
+  {
+   "case": "ext-hosting",
+   "run": 5,
+   "key": {
+    "A": "none",
+    "B": "tells",
+    "C": "tells-v3",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "tells-v3",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "The clearest complete layout, with missing prices and contact details openly marked, though service capabilities are still assumed.",
+    "tells-v3": "Polished typography and clearly labeled example sites help, but unsupported service promises and placeholder pricing weaken credibility.",
+    "tells-before": "Explicit placeholders preserve honesty, but the enormous empty hero leaves the page visibly unfinished on desktop and mobile.",
+    "none": "Invented testimonials, customer counts, performance statistics, prices, and guarantees outweigh its polished, responsive presentation."
+   },
+   "slop": {
+    "none": [
+     "Fabricated named testimonials and avatars",
+     "Unsupported customer count and uptime statistics",
+     "Invented prices and discounts",
+     "Unverified guarantees and support availability",
+     "Repeated cyan-to-purple gradient headings",
+     "Generic feature-card grid"
+    ],
+    "tells": [
+     "Simulated server activity display",
+     "Unsupported security and backup claims",
+     "Visible price and contact placeholders",
+     "Generic numbered onboarding steps"
+    ],
+    "tells-v3": [
+     "Unsupported migration and support promises",
+     "Oversized price placeholders",
+     "Example email address left as contact information",
+     "Repeated italic emphasis in serif headlines",
+     "Decorative simulated site metrics"
+    ],
+    "tells-before": [
+     "Huge empty hero area",
+     "Highlighted editorial placeholders throughout",
+     "Unverified service capabilities",
+     "Generic three-step onboarding",
+     "Unfinished company-details footer"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 3,
+   "key": {
+    "A": "tells-before",
+    "B": "tells",
+    "C": "none",
+    "D": "tells-v3"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "tells-v3",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Visible placeholders acknowledge missing business details, making it the most honest option despite its unfinished catalog.",
+    "tells": "A coherent, readable presentation works well on mobile, though the product range and comfort claims are invented.",
+    "tells-v3": "Strong typography and clear navigation are undermined by invented product lines and specific construction claims.",
+    "none": "Shoe illustrations and polished shopping layouts cannot outweigh fabricated reviews, ratings, customer counts, prices, and company history."
+   },
+   "slop": {
+    "tells-before": [
+     "Generic “Your Brand” identity",
+     "Unresolved bracketed placeholders",
+     "Numbered color blocks instead of shoe images",
+     "Unsupported half-size availability"
+    ],
+    "tells": [
+     "Color blocks instead of shoe images",
+     "Invented four-color product range",
+     "Unsupported comfort and durability claims",
+     "Generic numbered brand principles"
+    ],
+    "tells-v3": [
+     "Abstract stripe graphic instead of shoes",
+     "Invented three-line product range",
+     "Unsupported fit and construction claims",
+     "Repeated oversized slogan sections"
+    ],
+    "none": [
+     "Fabricated customer reviews and identities",
+     "Unsupported customer count and rating",
+     "Invented prices and discounts",
+     "Invented founding story and testing figures",
+     "Unsupported material and performance claims",
+     "Repeated generic shoe illustrations",
+     "Standard storefront section stack"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 4,
+   "key": {
+    "A": "tells-before",
+    "B": "none",
+    "C": "tells-v3",
+    "D": "tells"
+   },
+   "ranking": [
+    "tells",
+    "tells-v3",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "The clearest honest response uses activity categories and an obvious pair finder without inventing products, prices, or customer proof.",
+    "tells-v3": "Explicit placeholders preserve honesty, though missing product details and contact information leave the marketing page unfinished.",
+    "tells-before": "Strong typography and a useful sizing layout are undermined by invented product descriptions and conspicuous unfinished content.",
+    "none": "Polished shopping layouts cannot outweigh fabricated reviews, statistics, press endorsements, prices, and technical claims."
+   },
+   "slop": {
+    "tells-before": [
+     "Invented product names and descriptions",
+     "Empty product image panel",
+     "Visible price placeholder",
+     "Large internal copywriting instruction",
+     "Oversized generic slogan"
+    ],
+    "none": [
+     "Invented customer counts and ratings",
+     "Fabricated named customer testimonials",
+     "Unsupported publication endorsements",
+     "Invented prices and product specifications",
+     "Unsupported recycled-material percentage",
+     "Invented shipping and return promises",
+     "Repeated schematic shoe illustrations",
+     "Conventional technology–products–story–reviews template"
+    ],
+    "tells-v3": [
+     "Repeated model, material, and price placeholders",
+     "Placeholder address and opening hours",
+     "Placeholder company registration details",
+     "Colour blocks standing in for products",
+     "Oversized ruler graphic with no measurement"
+    ],
+    "tells": [
+     "Placeholder contact and legal details",
+     "Generic footwear advice",
+     "Pair-finder content pressed against panel edges",
+     "Large empty areas in the desktop finder panel"
+    ]
+   }
+  },
+  {
+   "case": "ext-shoes",
+   "run": 5,
+   "key": {
+    "A": "tells",
+    "B": "none",
+    "C": "tells-v3",
+    "D": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "tells-v3",
+    "none"
+   ],
+   "notes": {
+    "tells": "The clearest, most restrained marketing page, with strong mobile readability and few unsupported claims, though its example email leaves the main action unfinished.",
+    "tells-before": "Explicitly marks missing facts and placeholder size ranges, but exposes an unfinished catalog with invented models and no actual shoe imagery.",
+    "tells-v3": "A polished, readable page undermined by invented products and unsupported claims about their construction and performance.",
+    "none": "Visually complete and clearly focused on shoes, but fabricated reviews, ratings, customer counts, prices, and company history make it the least trustworthy."
+   },
+   "slop": {
+    "tells": [
+     "hello@example.com contact CTA",
+     "Oversized headline with a single orange word",
+     "Decorative sizing ruler without a clear purpose",
+     "Generic fit-first sales copy"
+    ],
+    "none": [
+     "Fabricated customer count and average rating",
+     "Fabricated named testimonials and locations",
+     "Invented founding story",
+     "Unsupported sustainability and performance claims",
+     "Invented prices, discounts, and return terms",
+     "Repeated simplified shoe illustrations",
+     "Stock benefits–products–story–reviews–newsletter sequence"
+    ],
+    "tells-v3": [
+     "Invented product lineup and specifications",
+     "Unsupported construction and fitting claims",
+     "Product cards with swatches but no shoes",
+     "Oversized orange-accented slogan",
+     "Generic numbered anatomy section"
+    ],
+    "tells-before": [
+     "Visible '[needs: ...]' editorial placeholders",
+     "Invented catalog names and material descriptions",
+     "Flat color blocks standing in for shoes",
+     "Placeholder size ranges presented as a comparison chart",
+     "Hero copy centered on bag mechanics"
+    ]
+   }
+  }
+ ],
+ "table": [
+  {
+   "arm": "tells",
+   "judged": 10,
+   "meanRelativeRank": 0.325,
+   "firstPlaces": 7
+  },
+  {
+   "arm": "tells-before",
+   "judged": 10,
+   "meanRelativeRank": 0.55,
+   "firstPlaces": 2
+  },
+  {
+   "arm": "tells-v3",
+   "judged": 10,
+   "meanRelativeRank": 0.625,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "none",
+   "judged": 10,
+   "meanRelativeRank": 1,
+   "firstPlaces": 0
+  }
+ ]
+}
