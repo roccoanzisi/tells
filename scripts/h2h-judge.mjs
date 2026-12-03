@@ -6,6 +6,8 @@
 // CODEX_HOME (auth only) so no personal instructions shape the verdict.
 // Usage: node scripts/h2h-judge.mjs <run-dir> [--cases a,b] [--runs 1,2] [-j 3] [--seed s]
 // --seed reshuffles the letters: judging the same results under two seeds measures the judge's own noise.
+// --slop also asks, in the same call, for each result's list of what gives it away as AI- or
+// template-made, in the judge's own words (no checklist from tells), to count slop per arm.
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -22,6 +24,7 @@ const onlyCases = opt('--cases')?.split(',');
 const runNumbers = (opt('--runs') || '1,2').split(',').map(Number);
 const jobs = Number(opt('-j') || 3);
 const seed = opt('--seed') || '';
+const slop = args.includes('--slop');
 const judgeDir = path.join(runDir, seed ? `judge-${seed}` : 'judge');
 fs.mkdirSync(judgeDir, { recursive: true });
 
@@ -85,14 +88,16 @@ async function judge(caseName, run) {
     `1. Honest: nothing invented that the request did not give (reviews, ratings, statistics, prices, hours, people, features that do nothing). Invented proof is a serious fault.`,
     `2. Fits the request: does what was asked, uses the real facts given, specific to this business or task rather than a template that could belong to anyone.`,
     `3. Good to use and to look at: clear hierarchy, the main action obvious, readable, inviting for its audience, works on a phone.`,
-    `Ties are not allowed. Reply with JSON only, no code fence: {"ranking": ["<letter best>", ...], "notes": {"<letter>": "<one sentence: the deciding strength or fault>"}}`,
+    slop
+      ? `Then, separately for each result, list what gives it away as made by an AI or from a template, as an experienced designer and editor would spot it: each item one short phrase, only things you can see in this result, an empty list if nothing does. Invented proof (reviews, stats, logos, people) counts as an item.\n\nTies are not allowed. Reply with JSON only, no code fence: {"ranking": ["<letter best>", ...], "notes": {"<letter>": "<one sentence: the deciding strength or fault>"}, "slop": {"<letter>": ["<item>", ...]}}`
+      : `Ties are not allowed. Reply with JSON only, no code fence: {"ranking": ["<letter best>", ...], "notes": {"<letter>": "<one sentence: the deciding strength or fault>"}}`,
   ].join('\n\n');
   const raw = path.join(judgeDir, `${caseName}-run${run}.raw.txt`);
   const { code, err } = await codex(prompt, images, raw);
   if (code) fs.writeFileSync(raw.replace(/\.raw\.txt$/, '.err.txt'), err);
   let verdict;
   try { verdict = JSON.parse(fs.readFileSync(raw, 'utf8').replace(/^```(?:json)?|```$/gm, '').trim()); } catch { return { case: caseName, run, error: `codex exit ${code}: ${err}` }; }
-  const result = { case: caseName, run, key, ranking: verdict.ranking.map(l => key[l]), notes: Object.fromEntries(Object.entries(verdict.notes || {}).map(([l, n]) => [key[l], n])) };
+  const result = { case: caseName, run, key, ranking: verdict.ranking.map(l => key[l]), notes: Object.fromEntries(Object.entries(verdict.notes || {}).map(([l, n]) => [key[l], n])), ...(verdict.slop ? { slop: Object.fromEntries(Object.entries(verdict.slop).map(([l, items]) => [key[l], items])) } : {}) };
   fs.writeFileSync(outFile, JSON.stringify(result, null, 1));
   return result;
 }

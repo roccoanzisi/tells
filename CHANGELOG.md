@@ -623,3 +623,43 @@ Rerun on finance it failed all 5 tells runs and all 5 no-plugin runs
 as noisy). A grader that reads source cannot judge what is on the first
 screen; the blind judge, which sees it, is the measure for that.
 
+## External prompts and a slop count (2026-12-03)
+
+tells' cases and graders were written by the people who wrote its rules.
+To measure without that bias: eight verbatim user prompts from
+lmarena-ai/arena-webdev-preferences (CC BY 4.0; three landing pages,
+three small apps, two dashboards; "build web marketing shose", "Create a
+calculator."), with one line of ours asking for a single index.html
+(`evals/ext-*`, sources in `evals/EXTERNAL.md`; found by Codex, each
+quote checked against the downloaded rows). Five runs per arm (US$4.20 of
+Haiku), judged blind by Codex; with `--slop` the judge also lists, in its
+own words and without tells' rules, what gives each result away as made
+by an AI or from a template.
+
+| External (39 rankings of 4) | Mean rank | 95% interval | First places | Slop items per page | Fewer than no plugin |
+|---|---|---|---|---|---|
+| tells | 1.85 | 1.51-2.21 | 22 | 3.00 | 26% |
+| Hallmark | 2.21 | 1.90-2.54 | 10 | 3.36 | 18% |
+| frontend-design | 2.92 | 2.64-3.21 | 4 | 4.05 | 1% |
+| no plugin | 3.03 | 2.72-3.31 | 3 | 4.08 | — |
+
+tells ranks above Hallmark in 64% of rankings, no plugin 72%,
+frontend-design 79%. On prompts it never saw, it is still first.
+
+How much slop it removes, honestly: about a quarter of what an
+independent judge calls slop (4.08 to 3.00 items per page); 4 of 39 pages
+had none, against 3 of 39 without it. What remains on tells' pages:
+invented prices, plan allowances and "most chosen" badges when the prompt
+gives no facts at all (the honesty floor asks for [needs: …], and Haiku
+still fills the gap), placeholder company details, and "vast empty
+sections". The last appears on every arm and may be the screenshot rather
+than the page (sections that fade in on scroll, captured without
+scrolling); check before acting on it.
+
+Also: the `not-template` graders now check only what source can show (no
+sidebar, no sample-data chart, no hard-coded example records, motion only
+on action) and leave the first screen to the blind judge. Rerun on
+finance and habits they pass every run with and without tells (the
+admin template no longer appears in Haiku's output): no false failures,
+and no separation either.
+

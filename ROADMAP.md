@@ -67,9 +67,13 @@ Next:
   floor moved nothing; the judge agrees with itself least there). The gym
   dashboard is fixed (missing handler said on screen). Empty apps now show their shape
   (finance 3.1 to 1.6, habits 5.3 to 3.8). The habits grid no longer
-  cuts off (`ui.render.clippedScroller`; habits 4.50 to 2.70 of 8). The `not-template` graders read source and cannot judge
-  the first screen (a rewording failed every run): replace them with a
-  render-based check or lower their weight.
+  cuts off (`ui.render.clippedScroller`; habits 4.50 to 2.70 of 8). `not-template` now checks only what source shows.
+- External prompts (`evals/ext-*`, real users via LMArena): tells first
+  (1.85 of 4, above Hallmark 64%), about 26% less judge-listed slop than
+  no plugin. Next: invented prices/plans when the prompt gives no facts;
+  check whether "vast empty sections" is a screenshot of scroll-revealed
+  content (shot should scroll before the full-page capture); a second
+  letter shuffle for the external judgment.
   Current UI standing: tells 2.61, Hallmark 4.17 (of 8; 71% head to
   head), intervals apart.
   Rerun the full UI set after the next change to update the overall

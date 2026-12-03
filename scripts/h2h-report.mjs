@@ -10,7 +10,7 @@ const runDir = path.resolve(args[0]);
 const opt = name => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined; };
 const focus = opt('--focus') || 'tells';
 const TEXT = new Set(['blog-es', 'cli-readme', 'email-pt']);
-const ground = c => (TEXT.has(c) ? 'text' : 'ui');
+const ground = c => (TEXT.has(c) ? 'text' : c.startsWith('ext-') ? 'external' : 'ui');
 
 const judgeDirs = fs.readdirSync(runDir).filter(d => /^judge(?:-|$)/.test(d) && fs.existsSync(path.join(runDir, d, 'summary.json')));
 const verdicts = judgeDirs.flatMap(d => JSON.parse(fs.readFileSync(path.join(runDir, d, 'summary.json'), 'utf8')).results.filter(r => !r.error).map(r => ({ ...r, seed: d })));
@@ -26,7 +26,7 @@ function meanRanks(list) {
 }
 
 const report = {};
-for (const g of ['ui', 'text']) {
+for (const g of ['ui', 'text', 'external']) {
   const list = verdicts.filter(v => ground(v.case) === g);
   if (!list.length) continue;
   const arms = [...new Set(list.flatMap(v => v.ranking))];
@@ -70,7 +70,15 @@ for (const g of ['ui', 'text']) {
     }
     agree = { units: taus.length, meanKendallTau: +(taus.reduce((x, y) => x + y, 0) / taus.length).toFixed(2), sameWinnerPct: +(sameTop.filter(Boolean).length / sameTop.length * 100).toFixed(0) };
   }
-  report[g] = { arms: n, rankings: list.length, table, pairwise, judgeAgreement: agree };
+  // Slop items per result (judge-listed, --slop), and the share removed relative to the no-plugin arm.
+  let slopTable = null;
+  if (list.some(v => v.slop)) {
+    const per = {};
+    for (const v of list) if (v.slop) for (const a of v.ranking) (per[a] ??= []).push((v.slop[a] || []).length);
+    const base = per.none ? per.none.reduce((x, y) => x + y, 0) / per.none.length : null;
+    slopTable = Object.entries(per).map(([a, c]) => { const m = c.reduce((x, y) => x + y, 0) / c.length; return { arm: a, meanItems: +m.toFixed(2), clean: c.filter(x => x === 0).length, results: c.length, removedVsNone: base ? +((1 - m / base) * 100).toFixed(0) : null }; }).sort((x, y) => x.meanItems - y.meanItems);
+  }
+  report[g] = { arms: n, rankings: list.length, table, pairwise, judgeAgreement: agree, slop: slopTable };
 }
 
 // Grader scores from the eval JSON files (label "tells" = with, "none" = without).
@@ -90,5 +98,6 @@ for (const [g, r] of Object.entries(report)) {
   console.log(`\n${g.toUpperCase()}: ${r.rankings} blind rankings of ${r.arms} arms`);
   for (const t of r.table) console.log(`  ${t.arm.padEnd(16)} rank ${t.meanRank.toFixed(2)}  95% ${t.ci95.join('-')}  firsts ${t.firsts}  graders ${r.graders?.[t.arm]?.mean ?? '-'}`);
   console.log(`  ${focus} above each rival: ${r.pairwise.map(p => `${p.rival} ${p.pct}%`).join(', ')}`);
+  if (r.slop) for (const t of r.slop) console.log(`  slop ${t.arm.padEnd(16)} ${t.meanItems} items per result, ${t.clean} of ${t.results} with none${t.removedVsNone !== null && t.arm !== 'none' ? `, ${t.removedVsNone}% fewer than no plugin` : ''}`);
   if (r.judgeAgreement) console.log(`  judge vs itself (new letters): Kendall tau ${r.judgeAgreement.meanKendallTau}, same winner ${r.judgeAgreement.sameWinnerPct}% of ${r.judgeAgreement.units}`);
 }
