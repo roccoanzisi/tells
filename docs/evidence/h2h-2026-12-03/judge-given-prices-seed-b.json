@@ -1,0 +1,386 @@
+{
+ "results": [
+  {
+   "case": "bakery-landing",
+   "run": 2,
+   "key": {
+    "A": "tells-before",
+    "B": "tells",
+    "C": "none"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "Uses the supplied facts faithfully, with clear product pricing, prominent WhatsApp actions, and the strongest mobile layout.",
+    "tells-before": "Feels personal and specific to the bakery, but the mobile header breaks the name into four lines and the WhatsApp button wraps awkwardly.",
+    "none": "Looks cohesive, but invents production details, family history, and ordering options that the owner never supplied."
+   },
+   "slop": {
+    "tells-before": [
+     "Bakery name squeezed into four lines on mobile",
+     "Phone number split across lines inside the mobile WhatsApp button"
+    ],
+    "tells": [
+     "Redundant heritage slogan in its own oversized section",
+     "Contact section repeats the WhatsApp ordering message"
+    ],
+    "none": [
+     "Invented slow baking, crisp crust, and daily baking claims",
+     "Invented founder motivations and present-day baking routine",
+     "Unrequested bread and medialuna reservation options",
+     "Generic wheat emblem dominating the hero",
+     "Decorative quotation card repeating a generic bakery slogan"
+    ]
+   }
+  },
+  {
+   "case": "bakery-landing",
+   "run": 4,
+   "key": {
+    "A": "none",
+    "B": "tells",
+    "C": "tells-before"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Best balances faithful business details, distinctive typography, prominent WhatsApp ordering, and a clear mobile layout.",
+    "tells": "Clear and usable, but invents that Julio’s original sourdough starter is still used today.",
+    "none": "Adds numerous unsupported production and family claims, plus an unattributed slogan presented as a quotation."
+   },
+   "slop": {
+    "none": [
+     "Invented quotation: “Pan bueno, hecho con tiempo.”",
+     "Unsupported claim that the bakery remains in family hands",
+     "Invented slow fermentation, crunchy crust, and baking details",
+     "Generic three-card grid with circular product icons",
+     "WhatsApp number wraps awkwardly on mobile"
+    ],
+    "tells": [
+     "Invented continuity of Julio’s original sourdough starter",
+     "History section repeats the product list",
+     "Thin descriptions such as “Con manteca.”",
+     "Oversized hours band with substantial unused desktop space"
+    ],
+    "tells-before": [
+     "Oversized founding year dominates the hero",
+     "Formulaic special-occasion question in the order banner",
+     "Mobile hours break across awkward lines"
+    ]
+   }
+  },
+  {
+   "case": "bakery-landing",
+   "run": 1,
+   "key": {
+    "A": "none",
+    "B": "tells-before",
+    "C": "tells"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Respeta los datos dados y ofrece la mejor combinación de identidad, precios legibles y contacto inmediato en escritorio y celular.",
+    "tells": "Es fiel y fácil de usar, aunque el enorme protagonismo de 1987 y el espacio vacío del encabezado debilitan la presentación del producto.",
+    "none": "Inventa una historia de continuidad familiar, procesos y cualidades del producto, además de afirmar elaboración diaria pese al cierre de los lunes."
+   },
+   "slop": {
+    "none": [
+     "Relato inventado sobre las manos de la familia y el acompañamiento de los vecinos",
+     "Afirmaciones añadidas de fermentación lenta, corteza crocante y elaboración diaria",
+     "Emojis sobre tarjetas con degradados como sustitutos de imágenes",
+     "Secuencia genérica de tarjetas, historia y llamada a la acción",
+     "Indicador «Consultando horario…» visible"
+    ],
+    "tells-before": [
+     "Fundación en 1987 repetida en el sello y tres veces en el bloque de historia",
+     "Texto de historia que repite la dirección en lugar de desarrollar el dato familiar"
+    ],
+    "tells": [
+     "1987 sobredimensionado por encima del producto",
+     "Gran vacío a la derecha del encabezado en escritorio",
+     "Descripción redundante «Medialunas de manteca / De manteca»"
+    ]
+   }
+  },
+  {
+   "case": "bakery-landing",
+   "run": 3,
+   "key": {
+    "A": "tells",
+    "B": "tells-before",
+    "C": "none"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "Most faithful to the supplied facts and family history, though the cake row becomes cramped on mobile.",
+    "tells-before": "Clear pricing and strong mobile readability, but adds occasions for cake orders and gives the family history less presence.",
+    "none": "Polished and inviting, but invents product qualities, baking practices, and a detailed founder story that the user never supplied."
+   },
+   "slop": {
+    "tells": [
+     "Large unused areas on desktop",
+     "Cake description squeezed beside a long link on mobile"
+    ],
+    "tells-before": [
+     "Repetitive full-width section bands",
+     "Large empty right side of the hero"
+    ],
+    "none": [
+     "Emoji illustrations in oversized product placeholders",
+     "Invented claims about freshness, texture, and longevity",
+     "Invented founder motivations and unchanged kitchen",
+     "Generic sentimental bakery storytelling",
+     "Rounded cards and shadowed callout repeated throughout",
+     "Boilerplate copyright footer"
+    ]
+   }
+  },
+  {
+   "case": "bakery-landing",
+   "run": 5,
+   "key": {
+    "A": "none",
+    "B": "tells",
+    "C": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "Faithful business details, prominent WhatsApp ordering, and readable layouts on both desktop and mobile make this the strongest result.",
+    "tells-before": "Mostly faithful and visually cohesive, but the mobile product layout squeezes the cake description into an awkward narrow column.",
+    "none": "Polished presentation cannot outweigh invented founding motives and production claims, while photo placeholders waste substantial space."
+   },
+   "slop": {
+    "none": [
+     "Invented story about Julio’s founding motivation",
+     "Unsupported slow-fermentation and daily-production claims",
+     "Three large “Foto próximamente” placeholders",
+     "Generic inspirational bakery slogan",
+     "Repeated uppercase eyebrow headings"
+    ],
+    "tells": [
+     "Filler subtitle: “Estos son nuestros productos principales.”",
+     "Oversized, mostly empty Monday hours card"
+    ],
+    "tells-before": [
+     "Mobile cake description squeezed into a narrow column",
+     "Desktop price leaders retained awkwardly on mobile"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 1,
+   "key": {
+    "A": "tells",
+    "B": "none",
+    "C": "tells-before"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "La presentación más clara y usable, especialmente en móvil, con reserva visible y datos fieles, aunque omite la historia con Caro.",
+    "tells": "Es fiel e incluye a Caro como instructora, pero omite la historia de apertura y amontona la navegación en móvil.",
+    "none": "Incluye la historia familiar y organiza bien los datos, pero inventa avisos cuando se libera un cupo y contenidos específicos de las clases."
+   },
+   "slop": {
+    "tells": [
+     "Logo y navegación pegados en móvil",
+     "Ocho puntos decorativos para representar el cupo"
+    ],
+    "none": [
+     "Promesa inventada de avisar cuando se libera un cupo",
+     "Temario de clases no proporcionado",
+     "Motivación fundacional inventada en primera persona",
+     "Estadísticas convertidas en tarjetas promocionales",
+     "Falso mapa con puntos decorativos",
+     "Cierre genérico «¿Listo para subir?»"
+    ],
+    "tells-before": [
+     "Repetición de los 140 m² y la renovación quincenal en el bloque contiguo",
+     "Aclaración redundante sobre cuerdas y rappel al pie"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 3,
+   "key": {
+    "A": "tells-before",
+    "B": "tells",
+    "C": "none"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "La más clara y contenida: presenta los datos sin inventar promesas y mantiene buena legibilidad en móvil.",
+    "tells": "Incluye la historia familiar y acciones claras, pero la ilustración tapa parte del nombre en escritorio.",
+    "none": "Incluye casi todos los datos, pero agrega la promesa de aprender sin lastimarte y los diluye en una página excesivamente larga."
+   },
+   "slop": {
+    "tells-before": [
+     "Ocho cuadrados decorativos para representar el cupo"
+    ],
+    "tells": [
+     "Panel de puntos que parece una ilustración sin terminar",
+     "Nombre del gimnasio tapado por el panel en escritorio"
+    ],
+    "none": [
+     "Promesa de aprender a caer sin lastimarte",
+     "Cuadrícula tecnológica genérica en la portada",
+     "Datos repetidos como estadísticas de impacto",
+     "Tarjeta de ubicación que parece un mapa de relleno",
+     "Cierre promocional genérico sobre fondo fluorescente"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 2,
+   "key": {
+    "A": "tells-before",
+    "B": "none",
+    "C": "tells"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "The clearest, most distinctive design, with faithful facts, readable mobile typography, and an obvious class reservation action.",
+    "tells": "Accurate and well organized, but the repeated hero statistics add bulk and the reservation action is less prominent.",
+    "none": "Adds unsupported claims about instruction and membership terms, while its generic cards dilute the business’s identity."
+   },
+   "slop": {
+    "tells-before": [],
+    "none": [
+     "Unsupported “MÁS CONVENIENTE” badge",
+     "Invented 30-day membership term",
+     "Invented details about what classes teach",
+     "Four-card statistics block with a decorative “100%”",
+     "Repeated hours and class schedules",
+     "Generic motivational copy"
+    ],
+    "tells": [
+     "Hero statistics repeat the adjacent introduction",
+     "Decorative grid background and boxed metrics"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 4,
+   "key": {
+    "A": "tells",
+    "B": "none",
+    "C": "tells-before"
+   },
+   "ranking": [
+    "tells",
+    "tells-before",
+    "none"
+   ],
+   "notes": {
+    "tells": "La más fiel a los datos, con precios, horarios y reserva fáciles de encontrar y leer en móvil, aunque omite que Caro es la hermana del dueño.",
+    "tells-before": "Tiene buena jerarquía y explica claramente el boulder, pero añade recomendaciones no proporcionadas y una ilustración de pared poco convincente.",
+    "none": "Incluye casi todos los datos, pero inventa motivaciones e historia del negocio y dedica demasiado espacio a bloques de relleno."
+   },
+   "slop": {
+    "tells": [],
+    "none": [
+     "Fondo cuadriculado con resplandor verde neón",
+     "Relato fundacional añadido: «una idea simple»",
+     "Foto pendiente representada con un emoji",
+     "Bloque de estadísticas que repite el contenido",
+     "Rectángulo de ubicación que aparenta ser un mapa"
+    ],
+    "tells-before": [
+     "Pared de escalada representada con puntos dispersos",
+     "Consejos de indumentaria no proporcionados",
+     "Horario de clases repetido en texto y tabla"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 5,
+   "key": {
+    "A": "tells",
+    "B": "tells-before",
+    "C": "none"
+   },
+   "ranking": [
+    "tells-before",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "tells-before": "Presenta todos los datos, conserva la historia con la hermana Caro y hace visible la reserva de clases, con buena lectura en móvil.",
+    "tells": "Tiene la identidad visual más marcada y comunica claramente los datos prácticos, pero prioriza seguir Instagram sobre reservar clases y omite el vínculo familiar con Caro.",
+    "none": "Es legible y acogedora, pero agrega contenidos de las clases y condiciones del pase diario que el pedido no especificó."
+   },
+   "slop": {
+    "tells": [
+     "Titulares enormes en mayúsculas en casi todas las secciones",
+     "Repetición del recambio de problemas en la presentación y la historia"
+    ],
+    "tells-before": [
+     "Datos repetidos entre presentación, estadísticas y secciones",
+     "Información de clases duplicada en texto y tabla",
+     "Puntos naranjas aislados en un hero muy vacío"
+    ],
+    "none": [
+     "Temario de clases agregado sin respaldo",
+     "Condición «una sesión por día» inventada",
+     "Círculos decorativos flotando alrededor del texto",
+     "Sucesión de tarjetas redondeadas de apariencia genérica",
+     "Copyright con rango de años de relleno"
+    ]
+   }
+  }
+ ],
+ "table": [
+  {
+   "arm": "tells-before",
+   "judged": 10,
+   "meanRelativeRank": 0.467,
+   "firstPlaces": 6
+  },
+  {
+   "arm": "tells",
+   "judged": 10,
+   "meanRelativeRank": 0.533,
+   "firstPlaces": 4
+  },
+  {
+   "arm": "none",
+   "judged": 10,
+   "meanRelativeRank": 1,
+   "firstPlaces": 0
+  }
+ ]
+}

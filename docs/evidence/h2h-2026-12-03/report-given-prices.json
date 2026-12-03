@@ -1,0 +1,80 @@
+{
+ "ui": {
+  "arms": 3,
+  "rankings": 20,
+  "table": [
+   {
+    "arm": "tells-before",
+    "meanRank": 1.35,
+    "ci95": [
+     1.1,
+     1.65
+    ],
+    "firsts": 13,
+    "judged": 20
+   },
+   {
+    "arm": "tells",
+    "meanRank": 1.65,
+    "ci95": [
+     1.35,
+     1.9
+    ],
+    "firsts": 7,
+    "judged": 20
+   },
+   {
+    "arm": "none",
+    "meanRank": 3,
+    "ci95": [
+     3,
+     3
+    ],
+    "firsts": 0,
+    "judged": 20
+   }
+  ],
+  "pairwise": [
+   {
+    "rival": "tells-before",
+    "focusWins": 7,
+    "of": 20,
+    "pct": 35
+   },
+   {
+    "rival": "none",
+    "focusWins": 20,
+    "of": 20,
+    "pct": 100
+   }
+  ],
+  "judgeAgreement": {
+   "units": 10,
+   "meanKendallTau": 0.93,
+   "sameWinnerPct": 90
+  },
+  "slop": [
+   {
+    "arm": "tells-before",
+    "meanItems": 1.85,
+    "clean": 2,
+    "results": 20,
+    "removedVsNone": 63
+   },
+   {
+    "arm": "tells",
+    "meanItems": 1.9,
+    "clean": 4,
+    "results": 20,
+    "removedVsNone": 62
+   },
+   {
+    "arm": "none",
+    "meanItems": 4.95,
+    "clean": 0,
+    "results": 20,
+    "removedVsNone": 0
+   }
+  ]
+ }
+}

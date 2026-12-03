@@ -763,3 +763,43 @@ said why. `tells shot` now records uncaught script errors
 (`ui.render.scriptError`, strong, once across viewports; a syntax error
 is placed at the start of its script, where Chrome reports it). Over the
 175 external pages it found only this one.
+
+## Given prices kept; covered and crowded text in shots (2026-12-03)
+
+Does the price check make tells drop prices the user did give? tells
+rerun on the bakery and climbing gym (five runs each, US$0.30), whose
+prompts give five prices: every rendered page shows all of them and no
+other, as before the change (10 of 10 then and now).
+
+Judged blind next to the previous tells pages and no plugin (two letter
+shuffles, 20 rankings of 3): tells before 1.35 (1.10-1.65), tells now 1.65
+(1.35-1.90), no plugin 3.00; bakery tied, the climbing gym went to the
+older pages. The judge's notes on the new climbing gym pages are layout
+defects, not prices: a giant title running under the side panel on
+desktop ("BLOQU", the E under the panel), the logo glued to the first nav
+link on a phone. Neither was something `tells shot` could see.
+
+`tells shot` now reports both:
+
+- `ui.render.textCovered`: each line of visible text is sampled at nine
+  points; a point is covered when the topmost element there is outside
+  the text and paints there (a background, an image, an SVG shape, or the
+  middle band of its own letters, since a large font's line box runs far
+  above its letters). Skipped: text clipped on purpose (closed accordions,
+  screen-reader labels), fixed and sticky layers, pointer-events: none,
+  the same words drawn twice. Text hidden whole is weak (stacked carousel
+  slides do that on purpose); partly covered headings, or a quarter or
+  more of any text, are strong.
+- `ui.render.textCrowded`: two links or buttons on one row whose words
+  are less than 4 px apart, measured between the letters, not the boxes;
+  links inline in running text or code are left out.
+
+On 515 pages from the head-to-head they fire on 8, each checked by eye
+and each real (floating badges over headings, KPI figures spilling out of
+their cards, product thumbnails over form labels, the two climbing gym
+defects). On 15 human sites (Wikipedia, MDN, GOV.UK, BBC, ESPN, GitHub,
+NYT, Stack Overflow, caniuse, python.org, Craigslist, Hacker News, W3C,
+Apple, Stripe): no strong finding; weak ones on Hacker News (vote arrows
+over rank numbers at 390 px), python.org and Apple (a stacked slide).
+Each filter has a fixture case that fails without it. `shot` time
+unchanged (6.3 s for two viewports).

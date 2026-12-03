@@ -54,7 +54,7 @@ node bin/tells.mjs art <subject> [<subject>...] [--style "..."] [--palette "#hex
 
 `node bin/tells.mjs --help` lista todos los comandos. `npm test` ejecuta la suite sin conexión; las pruebas que necesitan Chromium se omiten cuando no hay ninguno instalado (`TELLS_BROWSER` apunta a uno).
 
-`tells shot` recorre la página hacia abajo antes de capturarla, de modo que las secciones que aparecen gradualmente al desplazar quedan en la captura de pantalla. Informa errores de script que impiden que la página se renderice, desbordamiento horizontal, bajo contraste, controles de menos de 24 px en teléfono, contenido oculto en un desplazador lateral, precios en pantalla para contrastarlos con los que dio el usuario y, con `--motion`, tiras de fotogramas de lo que se mueve y si explica un cambio.
+`tells shot` recorre la página hacia abajo antes de capturarla, de modo que las secciones que aparecen gradualmente al desplazar quedan en la captura de pantalla. Informa errores de script que impiden que la página se renderice, texto tapado por otro elemento, links o botones pegados, desbordamiento horizontal, bajo contraste, controles de menos de 24 px en teléfono, contenido oculto en un desplazador lateral, precios en pantalla para contrastarlos con los que dio el usuario y, con `--motion`, tiras de fotogramas de lo que se mueve y si explica un cambio.
 
 ## Cómo se mide
 

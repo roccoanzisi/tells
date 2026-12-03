@@ -73,7 +73,8 @@ Next:
   plugin, judged under two letter shuffles on fixed screenshots (the
   "vast empty sections" were shot not scrolling). Invented prices on
   rendered pages 3/15 to 0/15 after the price check, quality tied
-  (`ui.render.prices`); `shot` reports script errors.
+  (`ui.render.prices`); given prices kept 10/10. `shot` reports script
+  errors, text covered by another element and controls glued together.
   Current UI standing: tells 2.61, Hallmark 4.17 (of 8; 71% head to
   head), intervals apart.
   Rerun the full UI set after the next change to update the overall

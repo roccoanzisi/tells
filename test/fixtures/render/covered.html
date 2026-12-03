@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covered text</title>
+<style>
+  body { margin: 0; font: 16px/1.5 sans-serif; color: #1a1a1a; background: #f4f1ea; }
+  header { display: flex; gap: 0; padding: 12px; }
+  header a { color: #1a1a1a; text-decoration: none; font-weight: 700; }
+  header nav { display: flex; gap: 20px; }
+  .hero { position: relative; padding: 40px 24px; min-height: 420px; }
+  .kicker { margin: 0; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; }
+  h1 { margin: 0; font-size: 150px; line-height: .85; white-space: nowrap; }
+  .panel { position: absolute; left: 380px; top: 60px; width: 300px; height: 300px; background: #1d1e1c; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .acc { max-height: 0; overflow: hidden; }
+  .stage { position: relative; width: 600px; height: 200px; }
+  .stage svg { position: absolute; inset: 0; width: 600px; height: 200px; }
+  .note { position: absolute; top: 60px; left: 220px; pointer-events: none; background: #fff; }
+</style>
+</head>
+<body>
+<header><a href="#" id="logo">BLOQUE.SUR</a><nav><a href="#a">Horarios</a><a href="#b">Precios</a></nav></header>
+<section class="hero">
+  <p class="kicker">Boulder · Bariloche</p>
+  <h1 id="title">BLOQUE</h1>
+  <div class="panel"></div>
+</section>
+<label for="q" class="sr-only">Search</label><input id="q" style="position:relative">
+<button type="button">Question</button><div class="acc"><p>Hidden answer that sits under the next section.</p></div>
+<section style="background:#e9e4d8;margin-top:-20px;padding:20px">Next section</section>
+<div class="stage"><svg viewBox="0 0 600 200"><rect x="200" y="20" width="200" height="120" fill="#2a3b5c"/></svg><p>Caption outside the shape</p><span class="note">Drag to move</span></div>
+</body>
+</html>

@@ -156,3 +156,15 @@ test('shot reports a script that throws, once across viewports', async t => {
   const clean = await shot({ target: fixture('clean'), out: temp(t) });
   assert.deepEqual(clean.scriptErrors, []);
 });
+
+test('render probe flags text another element paints over and controls glued together, not boxes that show nothing', async t => {
+  if (!requiresBrowser(t, true)) return;
+  const result = await shot({ target: fixture('covered'), out: temp(t), sizes: parseSizes('1280x800') });
+  const covered = result.findings.filter(f => f.id === 'ui.render.textCovered');
+  assert.deepEqual(covered.map(f => f.evidence.element), ['h1#title']);
+  assert.equal(covered[0].severity, 'strong');
+  assert.equal(covered[0].evidence.coveredBy, 'div.panel');
+  const crowded = result.findings.filter(f => f.id === 'ui.render.textCrowded');
+  assert.equal(crowded.length, 1);
+  assert.match(crowded[0].message, /"BLOQUE\.SUR" then "Horarios"/);
+});
