@@ -1,0 +1,224 @@
+{
+ "results": [
+  {
+   "case": "habits-vague",
+   "run": 3,
+   "key": {
+    "A": "taste-skill",
+    "B": "impeccable",
+    "C": "tells-before",
+    "D": "none",
+    "E": "frontend-design",
+    "F": "hallmark",
+    "G": "tells-after",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "hallmark",
+    "tells-before",
+    "tells-after",
+    "frontend-design",
+    "taste-skill",
+    "ai-tells",
+    "impeccable",
+    "none"
+   ],
+   "notes": {
+    "hallmark": "Combina un resumen compacto, una acción clara y una distribución equilibrada tanto en escritorio como en móvil.",
+    "tells-before": "Presenta la semana con fechas concretas y navegación clara, manteniendo una interfaz compacta en el teléfono.",
+    "tells-after": "Ofrece una estructura semanal sencilla y adaptable, aunque repite el mensaje de estado vacío.",
+    "frontend-design": "Tiene buena jerarquía visual, pero las tres tarjetas apiladas ocupan demasiado espacio en móvil.",
+    "taste-skill": "Organiza bien el progreso y la carga de hábitos, pero la columna de racha desborda la tarjeta en móvil.",
+    "ai-tells": "Resuelve claramente la carga inicial, aunque el estado vacío muestra poca información sobre el seguimiento de hábitos.",
+    "impeccable": "Es fácil de entender, pero las instrucciones aluden a círculos y cuadrados ausentes del estado mostrado y la composición resulta poco desarrollada.",
+    "none": "El resumen de cuatro métricas domina la pantalla móvil y relega el seguimiento debajo de un bloque excesivamente alto."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 1,
+   "key": {
+    "A": "frontend-design",
+    "B": "hallmark",
+    "C": "none",
+    "D": "ai-tells",
+    "E": "tells-after",
+    "F": "impeccable",
+    "G": "taste-skill",
+    "H": "tells-before"
+   },
+   "ranking": [
+    "tells-after",
+    "none",
+    "hallmark",
+    "frontend-design",
+    "tells-before",
+    "impeccable",
+    "taste-skill",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-after": "Makes daily tracking immediately understandable with a seven-day preview, helpful instructions, and a compact layout that works on mobile.",
+    "none": "Offers the strongest responsive hierarchy, keeping habit creation prominent and summary information compact on both screens.",
+    "hallmark": "Feels calm and cohesive, with a clear main action and useful storage guidance, although mobile statistics consume considerable space.",
+    "frontend-design": "Provides clear categories and filters, but the awkward two-plus-one mobile statistics layout adds unnecessary bulk.",
+    "tells-before": "Shows a useful weekly tracking structure, but its mobile table cuts off most days and makes the central interaction harder to access.",
+    "impeccable": "Presents a clear, consistent interface, but oversized stacked statistics push the primary action down on mobile.",
+    "taste-skill": "Remains readable and orderly, but gives empty statistics excessive mobile space and uses relatively faint supporting text.",
+    "ai-tells": "Makes adding a habit straightforward, but the empty screen provides the least indication of how users will track progress."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 4,
+   "key": {
+    "A": "hallmark",
+    "B": "frontend-design",
+    "C": "tells-before",
+    "D": "impeccable",
+    "E": "taste-skill",
+    "F": "none",
+    "G": "tells-after",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "none",
+    "hallmark",
+    "taste-skill",
+    "impeccable",
+    "ai-tells",
+    "tells-after",
+    "frontend-design",
+    "tells-before"
+   ],
+   "notes": {
+    "none": "La presentación más equilibrada: jerarquía clara, formulario bien adaptado al celular y secciones de seguimiento fáciles de identificar.",
+    "hallmark": "Ofrece un resumen claro y una tabla semanal visible, aunque en celular el formulario queda algo apretado.",
+    "taste-skill": "Prioriza agregar hábitos y organiza bien el seguimiento, pero las métricas forman una distribución despareja en celular.",
+    "impeccable": "Tiene una interfaz compacta y legible en ambos tamaños, aunque el progreso queda menos contextualizado.",
+    "ai-tells": "La acción principal es clara, pero las métricas apiladas ocupan demasiado espacio en celular.",
+    "tells-after": "Es simple y orienta bien el primer uso, aunque muestra poca estructura para consultar el seguimiento.",
+    "frontend-design": "Permite identificar enseguida cómo agregar un hábito, pero el estado vacío apenas comunica las posibilidades de seguimiento.",
+    "tells-before": "La vista semanal aporta contexto útil, pero en celular se recortan días y texto, perjudicando su uso principal."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 2,
+   "key": {
+    "A": "ai-tells",
+    "B": "none",
+    "C": "impeccable",
+    "D": "tells-after",
+    "E": "frontend-design",
+    "F": "taste-skill",
+    "G": "hallmark",
+    "H": "tells-before"
+   },
+   "ranking": [
+    "frontend-design",
+    "impeccable",
+    "tells-after",
+    "taste-skill",
+    "tells-before",
+    "none",
+    "hallmark",
+    "ai-tells"
+   ],
+   "notes": {
+    "frontend-design": "La mejor adaptación al teléfono, con formulario amplio, acción clara y un resumen compacto que mantiene el foco en agregar hábitos.",
+    "impeccable": "Presenta una jerarquía clara y estadísticas compactas en ambos tamaños, aunque los contenedores agregan algo de volumen.",
+    "tells-after": "Ofrece una vista semanal sencilla y legible incluso en el teléfono, con una presentación coherente y una acción evidente.",
+    "taste-skill": "Tiene buena organización y conserva las estadísticas en una fila móvil, pero el texto del campo presenta poco contraste.",
+    "tells-before": "La vista semanal comunica bien el seguimiento, pero en el teléfono los días quedan apretados y la navegación se fragmenta.",
+    "none": "Es claro en escritorio, pero las tres tarjetas apiladas ocupan demasiado espacio móvil antes de llegar a la acción principal.",
+    "hallmark": "Resuelve una entrada sencilla y legible, aunque el estado vacío muestra muy poco de cómo se seguirán los hábitos.",
+    "ai-tells": "La presentación es limpia pero muy básica, sin una estructura visible de seguimiento y con el ejemplo del campo recortado en móvil."
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 5,
+   "key": {
+    "A": "hallmark",
+    "B": "ai-tells",
+    "C": "frontend-design",
+    "D": "taste-skill",
+    "E": "tells-before",
+    "F": "none",
+    "G": "impeccable",
+    "H": "tells-after"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "frontend-design",
+    "impeccable",
+    "taste-skill",
+    "none",
+    "hallmark",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-after": "La semana con fechas, el día actual destacado y las instrucciones claras hacen que el seguimiento sea fácil de entender tanto en escritorio como en móvil.",
+    "tells-before": "Ofrece una vista semanal compacta, una acción principal evidente y un diseño sobrio que se adapta bien al teléfono.",
+    "frontend-design": "Tiene buena jerarquía, filtros claros y una adaptación móvil cuidada, aunque el seguimiento por día no resulta visible en este estado.",
+    "impeccable": "Presenta una interfaz clara y consistente, pero la distribución móvil de las estadísticas deja un hueco innecesario.",
+    "taste-skill": "La acción de agregar es muy visible y las secciones están bien diferenciadas, aunque las estadísticas quedan desequilibradas en móvil.",
+    "none": "Es legible y ordenado, pero las tarjetas apiladas alargan demasiado la pantalla móvil y el selector de color carece de etiqueta.",
+    "hallmark": "La grilla semanal comunica bien el propósito, pero el botón Agregar desborda el contenedor en móvil.",
+    "ai-tells": "Es limpio y adaptable, pero el estado inicial apenas muestra un formulario y no comunica cómo se realizará el seguimiento de hábitos."
+   }
+  }
+ ],
+ "table": [
+  {
+   "arm": "tells-after",
+   "judged": 5,
+   "meanRelativeRank": 0.35,
+   "firstPlaces": 2
+  },
+  {
+   "arm": "frontend-design",
+   "judged": 5,
+   "meanRelativeRank": 0.475,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "hallmark",
+   "judged": 5,
+   "meanRelativeRank": 0.5,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "tells-before",
+   "judged": 5,
+   "meanRelativeRank": 0.55,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "impeccable",
+   "judged": 5,
+   "meanRelativeRank": 0.575,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "none",
+   "judged": 5,
+   "meanRelativeRank": 0.575,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "taste-skill",
+   "judged": 5,
+   "meanRelativeRank": 0.6,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "ai-tells",
+   "judged": 5,
+   "meanRelativeRank": 0.875,
+   "firstPlaces": 0
+  }
+ ]
+}

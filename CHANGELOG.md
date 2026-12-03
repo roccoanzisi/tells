@@ -612,8 +612,9 @@ blind judge; the other three, 1.75.
   stacked rows, never cut off inside a sideways scroller.
 
 Habits rerun (five runs, US$0.13): cut-off grid 2 of 5 runs before, 0 of
-5 after. The blind judgment stopped at the Codex usage limit after 4 of
-20 rankings (after above before in 3 of 4); to be completed.
+5 after. Judged blind twice with the previous tells outputs and the same
+rival outputs (10 rankings of 8): mean rank 4.50 before, 2.70 after;
+after above before in 8 of 10, above Hallmark 6 of 10 (before 5).
 
 Measured and reverted: rewording the `not-template` grader to accept a
 compact summary line and ask for an empty state that shows its shape.

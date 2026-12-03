@@ -67,8 +67,7 @@ Next:
   floor moved nothing; the judge agrees with itself least there). The gym
   dashboard is fixed (missing handler said on screen). Empty apps now show their shape
   (finance 3.1 to 1.6, habits 5.3 to 3.8). The habits grid no longer
-  cuts off (`ui.render.clippedScroller`); complete its blind judgment
-  (4 of 20 done). The `not-template` graders read source and cannot judge
+  cuts off (`ui.render.clippedScroller`; habits 4.50 to 2.70 of 8). The `not-template` graders read source and cannot judge
   the first screen (a rewording failed every run): replace them with a
   render-based check or lower their weight.
   Current UI standing: tells 2.61, Hallmark 4.17 (of 8; 71% head to
