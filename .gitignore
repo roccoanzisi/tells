@@ -8,3 +8,4 @@ corpus/human-messages
 corpus/agent/*/*/node_modules/
 corpus/human-tests
 corpus/agent-tasks/_deps/
+corpus/h2h-runs
