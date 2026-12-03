@@ -663,3 +663,39 @@ finance and habits they pass every run with and without tells (the
 admin template no longer appears in Haiku's output): no false failures,
 and no separation either.
 
+
+## Scroll-revealed sections in shots; prices on screen (2026-12-03)
+
+The "vast empty sections" were the screenshot. `tells shot` captured the
+full page without scrolling, so sections that fade in through an
+IntersectionObserver stayed invisible below the first screen: 39 of the
+160 external pages (none 15, frontend-design 12, tells 6, Hallmark 6),
+and 1 of 628 pages in the earlier UI rounds, which stand. `shot` now steps
+down the page one screen at a time (at most 40 steps) before measuring and
+capturing, then returns to the top; a fixture test fails without it.
+
+External set judged again on the fixed screenshots, under the same
+letters (seed a) and new ones (seed b), 80 rankings of 4:
+
+| External | Mean rank | 95% interval | First places | Slop items per page | Fewer than no plugin |
+|---|---|---|---|---|---|
+| tells | 1.82 | 1.50-2.19 | 47 | 2.96 | 33% |
+| Hallmark | 2.29 | 1.99-2.61 | 19 | 3.49 | 21% |
+| no plugin | 2.92 | 2.65-3.20 | 6 | 4.42 | — |
+| frontend-design | 2.96 | 2.65-3.25 | 8 | 4.49 | -1% |
+
+Same order as on the broken screenshots (tells 1.85 under seed a before,
+1.85 after); "empty" in the judge's notes went from 49 mentions to 1.
+tells ranks above Hallmark in 66% of rankings, no plugin 71%,
+frontend-design 80%. The judge agrees with itself under new letters at
+Kendall tau 0.88 (same winner 85% of 40). With the real pages visible the
+judge lists more on the other arms, so the share tells removes rose from
+26% to 33%. Old judgment kept as `*-external-preshotfix*`.
+
+Invented prices: numeric prices on the hosting, MSP, shoe and T-shirt
+pages appear in 2 of 20 tells pages, 14 of 20 without a plugin. To close
+the rest, `shot` lists every money amount a visitor can read, including
+ones rendered from data (`ui.render.prices`, strong at two or more), and
+the self-review step asks to check every price, figure, plan and count on
+screen against what the user gave and show the rest as `[needs: …]`.
+Not yet measured on new runs.

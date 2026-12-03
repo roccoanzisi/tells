@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plans</title>
+<style>body { margin: 0; padding: 32px; font: 16px/1.5 system-ui, sans-serif; color: #1a1a1a; background: #fff; } pre { display: none; }</style>
+</head>
+<body>
+<h1>Plans</h1>
+<p>Starter <strong data-price="6"></strong> / mo</p>
+<p>Growth <strong data-price="14"></strong> / mo</p>
+<p>Team: [needs: real price]</p>
+<pre>$ 99 hidden</pre>
+<script>document.querySelectorAll('[data-price]').forEach(el => { el.textContent = '$' + el.dataset.price; });</script>
+</body>
+</html>

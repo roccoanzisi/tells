@@ -69,11 +69,11 @@ Next:
   (finance 3.1 to 1.6, habits 5.3 to 3.8). The habits grid no longer
   cuts off (`ui.render.clippedScroller`; habits 4.50 to 2.70 of 8). `not-template` now checks only what source shows.
 - External prompts (`evals/ext-*`, real users via LMArena): tells first
-  (1.85 of 4, above Hallmark 64%), about 26% less judge-listed slop than
-  no plugin. Next: invented prices/plans when the prompt gives no facts;
-  check whether "vast empty sections" is a screenshot of scroll-revealed
-  content (shot should scroll before the full-page capture); a second
-  letter shuffle for the external judgment.
+  (1.82 of 4, above Hallmark 66%), 33% less judge-listed slop than no
+  plugin, judged under two letter shuffles on fixed screenshots (the
+  "vast empty sections" were shot not scrolling). Next: rerun tells on
+  hosting, MSP and shoes to measure `ui.render.prices` and the
+  self-review price check (2 of 20 pages still invent prices).
   Current UI standing: tells 2.61, Hallmark 4.17 (of 8; 71% head to
   head), intervals apart.
   Rerun the full UI set after the next change to update the overall

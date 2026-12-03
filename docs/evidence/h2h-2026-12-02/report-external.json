@@ -1,98 +1,102 @@
 {
  "external": {
   "arms": 4,
-  "rankings": 39,
+  "rankings": 80,
   "table": [
    {
     "arm": "tells",
-    "meanRank": 1.85,
+    "meanRank": 1.82,
     "ci95": [
-     1.51,
-     2.21
+     1.5,
+     2.19
     ],
-    "firsts": 22,
-    "judged": 39
+    "firsts": 47,
+    "judged": 80
    },
    {
     "arm": "hallmark",
-    "meanRank": 2.21,
+    "meanRank": 2.29,
     "ci95": [
-     1.9,
-     2.54
+     1.99,
+     2.61
     ],
-    "firsts": 10,
-    "judged": 39
-   },
-   {
-    "arm": "frontend-design",
-    "meanRank": 2.92,
-    "ci95": [
-     2.64,
-     3.21
-    ],
-    "firsts": 4,
-    "judged": 39
+    "firsts": 19,
+    "judged": 80
    },
    {
     "arm": "none",
-    "meanRank": 3.03,
+    "meanRank": 2.92,
     "ci95": [
-     2.72,
-     3.31
+     2.65,
+     3.2
     ],
-    "firsts": 3,
-    "judged": 39
+    "firsts": 6,
+    "judged": 80
+   },
+   {
+    "arm": "frontend-design",
+    "meanRank": 2.96,
+    "ci95": [
+     2.65,
+     3.25
+    ],
+    "firsts": 8,
+    "judged": 80
    }
   ],
   "pairwise": [
    {
     "rival": "hallmark",
-    "focusWins": 25,
-    "of": 39,
-    "pct": 64
+    "focusWins": 53,
+    "of": 80,
+    "pct": 66
    },
    {
     "rival": "none",
-    "focusWins": 28,
-    "of": 39,
-    "pct": 72
+    "focusWins": 57,
+    "of": 80,
+    "pct": 71
    },
    {
     "rival": "frontend-design",
-    "focusWins": 31,
-    "of": 39,
-    "pct": 79
+    "focusWins": 64,
+    "of": 80,
+    "pct": 80
    }
   ],
-  "judgeAgreement": null,
+  "judgeAgreement": {
+   "units": 40,
+   "meanKendallTau": 0.88,
+   "sameWinnerPct": 85
+  },
   "slop": [
    {
     "arm": "tells",
-    "meanItems": 3,
-    "clean": 4,
-    "results": 39,
-    "removedVsNone": 26
+    "meanItems": 2.96,
+    "clean": 10,
+    "results": 80,
+    "removedVsNone": 33
    },
    {
     "arm": "hallmark",
-    "meanItems": 3.36,
-    "clean": 4,
-    "results": 39,
-    "removedVsNone": 18
-   },
-   {
-    "arm": "frontend-design",
-    "meanItems": 4.05,
-    "clean": 3,
-    "results": 39,
-    "removedVsNone": 1
+    "meanItems": 3.49,
+    "clean": 5,
+    "results": 80,
+    "removedVsNone": 21
    },
    {
     "arm": "none",
-    "meanItems": 4.08,
+    "meanItems": 4.42,
     "clean": 3,
-    "results": 39,
+    "results": 80,
     "removedVsNone": 0
+   },
+   {
+    "arm": "frontend-design",
+    "meanItems": 4.49,
+    "clean": 4,
+    "results": 80,
+    "removedVsNone": -1
    }
   ],
   "graders": {

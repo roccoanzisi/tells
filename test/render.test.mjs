@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { findBrowser } from '../lib/browser.mjs';
 import { shot, parseSizes, formatShot } from '../lib/shot.mjs';
+import { decodePNG } from '../lib/png.mjs';
 
 const cli = fileURLToPath(new URL('../bin/tells.mjs', import.meta.url));
 const fixture = name => fileURLToPath(new URL(`./fixtures/render/${name}.html`, import.meta.url));
@@ -125,4 +126,22 @@ test('render probe flags main content hidden in a sideways scroller on a phone, 
   assert.equal(clipped[0].severity, 'strong');
   assert.match(clipped[0].message, /^div\.scroll hides/);
   assert.ok(!result.findings.some(f => f.id === 'ui.render.horizontalOverflow'));
+});
+
+test('full-page capture shows sections revealed on scroll', async t => {
+  if (!requiresBrowser(t)) return;
+  const result = await shot({ target: fixture('scroll-reveal'), out: temp(t), sizes: parseSizes('1280x800') });
+  const image = decodePNG(fs.readFileSync(result.screenshots[0]));
+  const at = (x, y) => [...image.data.subarray((y * image.width + x) * 4, (y * image.width + x) * 4 + 3)];
+  assert.deepEqual(at(640, 3150), [200, 30, 30]);
+});
+
+test('render probe lists prices a visitor can read, including ones rendered from data', async t => {
+  if (!requiresBrowser(t)) return;
+  const result = await shot({ target: fixture('prices'), out: temp(t), sizes: parseSizes('1280x800') });
+  assert.deepEqual(result.report[0].prices, ['$6', '$14']);
+  const prices = result.findings.filter(f => f.id === 'ui.render.prices');
+  assert.equal(prices.length, 1);
+  assert.equal(prices[0].severity, 'strong');
+  assert.match(prices[0].fix, /\[needs: real price\]/);
 });
