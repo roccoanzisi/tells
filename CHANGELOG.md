@@ -803,3 +803,14 @@ Apple, Stripe): no strong finding; weak ones on Hacker News (vote arrows
 over rank numbers at 390 px), python.org and Apple (a stacked slide).
 Each filter has a fixture case that fails without it. `shot` time
 unchanged (6.3 s for two viewports).
+
+Codex review of the day's code found three real bugs, fixed with a
+fixture case each that fails without the fix: crowded controls were
+measured with the boxes of padded children (a range over an element
+returns them), so padded buttons could look glued; an element's covered
+share counted only its covered lines (a two-line heading with one line
+covered read as 100% and turned weak); prices with a space before the
+thousands (`1 000 €`) were cut in two. Left as known limits: a light pink
+outline drawn at a sticker's edge is indistinguishable from a white and
+magenta blend, and a covering layer with `pointer-events: none` is not
+seen.

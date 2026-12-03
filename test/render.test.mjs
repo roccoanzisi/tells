@@ -139,7 +139,7 @@ test('full-page capture shows sections revealed on scroll', async t => {
 test('render probe lists prices a visitor can read, including ones rendered from data', async t => {
   if (!requiresBrowser(t)) return;
   const result = await shot({ target: fixture('prices'), out: temp(t), sizes: parseSizes('1280x800') });
-  assert.deepEqual(result.report[0].prices, ['$6', '$14']);
+  assert.deepEqual(result.report[0].prices, ['$6', '$14', '1 000 €']);
   const prices = result.findings.filter(f => f.id === 'ui.render.prices');
   assert.equal(prices.length, 1);
   assert.equal(prices[0].severity, 'strong');
@@ -161,10 +161,15 @@ test('render probe flags text another element paints over and controls glued tog
   if (!requiresBrowser(t, true)) return;
   const result = await shot({ target: fixture('covered'), out: temp(t), sizes: parseSizes('1280x800') });
   const covered = result.findings.filter(f => f.id === 'ui.render.textCovered');
-  assert.deepEqual(covered.map(f => f.evidence.element), ['h1#title']);
+  assert.deepEqual(covered.map(f => f.evidence.element), ['h1#title', 'h2#two']);
+  // One of two lines covered is half the heading, not all of it.
+  assert.equal(covered[1].evidence.share, 0.5);
+  assert.equal(covered[1].severity, 'strong');
   assert.equal(covered[0].severity, 'strong');
   assert.equal(covered[0].evidence.coveredBy, 'div.panel');
   const crowded = result.findings.filter(f => f.id === 'ui.render.textCrowded');
   assert.equal(crowded.length, 1);
   assert.match(crowded[0].message, /"BLOQUE\.SUR" then "Horarios"/);
+  // Buttons whose padded spans touch while their words sit 20 px apart are not crowded.
+  assert.deepEqual(result.report[0].layout.crowdedText.map(c => c.text), ['BLOQUE.SUR']);
 });
