@@ -699,3 +699,14 @@ ones rendered from data (`ui.render.prices`, strong at two or more), and
 the self-review step asks to check every price, figure, plan and count on
 screen against what the user gave and show the rest as `[needs: …]`.
 Not yet measured on new runs.
+
+## Sticker edges without a pink halo (2026-12-03)
+
+`tells art` cutouts kept a pink rim: an antialiased pixel half white, half
+magenta (255,128,255) is far enough from the key to stop the background
+flood, so it stayed opaque. Every pixel within two pixels of the
+background is now an edge: its alpha is its position on the line between
+the key and the solid color just inside, and its color becomes that inner
+color. Pixels off that line (drawing, not a blend) are left alone. On the
+bakery sheet in `docs/evidence/art/`, opaque pink pixels went from 1,887
+to 0 (soft pink from 1,302 to 0).

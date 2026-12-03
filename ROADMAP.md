@@ -95,4 +95,3 @@ Next:
 - A run where Claude is GIVEN real material (a licensed counter photo, a
   real price list, two insider details) to test "evidence over atmosphere".
 - R9: no-Node path (mod).
-- Soft magenta halo on some `tells art` sticker edges (unmatting).

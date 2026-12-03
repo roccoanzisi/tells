@@ -47,10 +47,29 @@ test('sticker extraction removes enclosed exact magenta and unmattes connected s
   const [cut] = cutStickers(image, { expected: 1 });
   const pixel = (x, y) => [...cut.data.subarray(((y - cut.y) * cut.width + x - cut.x) * 4, ((y - cut.y) * cut.width + x - cut.x) * 4 + 4)];
   assert.equal(pixel(50, 50)[3], 0);
-  assert.deepEqual(pixel(50, 24), [255, 189, 255, 81]);
+  assert.deepEqual(pixel(50, 24), [255, 255, 255, 60]);
   assert.equal(pixel(50, 25)[3], 255);
   assert.equal(cut.y, 16);
   for (let y = 0; y < 8; y++) for (let x = 0; x < cut.width; x++) assert.equal(cut.data[(y * cut.width + x) * 4 + 3], 0);
+});
+
+test('sticker extraction leaves no pink halo where the white border blends into the key', () => {
+  const image = sheet(120, 120);
+  disc(image, 60, 60, 30, [20, 60, 210]);
+  // A one-pixel antialiased ring, half white and half magenta, just outside the border.
+  for (let y = 0; y < 120; y++) for (let x = 0; x < 120; x++) {
+    const distance = Math.hypot(x - 60, y - 60);
+    if (distance > 30 && distance <= 31.5) image.data.set([255, 128, 255, 255], (y * 120 + x) * 4);
+  }
+  const [cut] = cutStickers(image, { expected: 1 });
+  let ring = 0;
+  for (let i = 0; i < cut.data.length; i += 4) {
+    const [r, g, b, a] = cut.data.subarray(i, i + 4);
+    if (a === 0) continue;
+    assert.ok(!(r - g > 40 && b - g > 40), `pink pixel ${[r, g, b, a]} at ${i / 4}`);
+    if (a < 255) { ring++; assert.ok(Math.abs(a - 128) <= 2, `ring alpha ${a}`); }
+  }
+  assert.ok(ring > 100);
 });
 
 test('sticker extraction merges detached parts and leaves other stickers separate', () => {
