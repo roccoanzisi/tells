@@ -262,3 +262,12 @@ test('a request that only names the thing is a request; chat about a page is not
   }
   assert.deepEqual(classify('the app crashes on login'), ['code']);
 });
+
+test('requests in scripts without word spaces or with glued endings are recognized', async () => {
+  const { classify } = await import('../lib/floors.mjs');
+  for (const prompt of ['做个聊天页面', '写一个月球风格的美术网站', 'CPU と対戦できる囲碁のゲームを作って', '간단 한 웹 사이트 만들어줘', 'Создай современный одностраничный сайт', 'Зделай игру Flappy Bird', 'انشء لي موقع جميل', 'Build a polished, playable browser game: 地球保卫战']) {
+    assert.ok(classify(prompt).includes('ui'), prompt);
+  }
+  assert.ok(classify('帮我写一篇博客文章').includes('prose'));
+  for (const prompt of ['你好', 'Привет, как дела?', 'سلام', 'これは何ですか', '这个网站怎么样']) assert.deepEqual(classify(prompt), [], prompt);
+});

@@ -985,3 +985,22 @@ saw mobile control panels overlapping the shirt, desktop controls cut
 off at the bottom, an unstyled file picker and a generic "Your text"
 starter. Intervals overlap (20 rankings); worth a closer look before
 building on it.
+
+## Requests in other scripts (2026-12-04)
+
+`classify()` missed most requests written in Chinese, Japanese, Korean,
+Russian, Arabic or Persian: those scripts either have no spaces between
+words or glue endings to them ("사이트를", "сайта"), so word boundaries
+never match. It now also checks verb and noun stems with no boundary,
+only when the prompt uses one of those scripts.
+
+| LMArena prompts recognized as UI or prose | Before | After |
+|---|---|---|
+| Other scripts (132) | 36 | 116 |
+| English (504) | 474 | 474 |
+| The owner's own 530 prompts to Claude | 24 | 24 |
+
+The 16 still missed are mostly greetings, pasted HTML, or requests that
+name neither a verb nor a page ("帮我做个wordle").
+Counted over the same arena rows as
+`docs/evidence/h2h-2026-12-03/classify-arena.json`.
