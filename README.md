@@ -6,6 +6,14 @@ A Claude Code plugin that keeps AI-made work from reading as AI-made: pages,
 app screens, prose, UI copy, code, tests, commit messages, and the agent's
 own replies.
 
+![The same bakery request to Claude Haiku, same facts. Left, no plugin: it adds slow fermentation, everything made by hand and a wood-fired oven, none of which the owner said. Right, with tells: only the given facts, prices and hours up front.](docs/img/bakery-before-after.png)
+
+*Same request, same model (Haiku), same facts. Left, no plugin: it adds "slow
+fermentation", "everything made by hand" and, further down, a wood-fired oven;
+the owner said none of that. Right, with tells: the given facts only. A blind
+Codex judge ranked these last and first of eight
+([run 4](docs/evidence/h2h-2026-12-03/judge-full-ui-seed-a.json)).*
+
 It works in three places:
 
 1. **Before writing.** `/tells:brief` collects the real facts (who it is

@@ -4,6 +4,10 @@
 
 Un plugin para Claude Code que evita que el trabajo hecho con IA parezca hecho por IA: páginas, pantallas de aplicaciones, prosa, textos de interfaz, código, pruebas, mensajes de commit y las propias respuestas del agente.
 
+![El mismo pedido de una panadería a Claude Haiku, con los mismos datos. A la izquierda, sin plugin: agrega fermentación lenta, todo hecho a mano y un horno a leña, nada de lo cual dijo el dueño. A la derecha, con tells: solo los datos dados, con precios y horarios a la vista.](docs/img/bakery-before-after.png)
+
+*Mismo pedido, mismo modelo (Haiku), mismos datos. A la izquierda, sin plugin: agrega «fermentación lenta», «todo se hace a mano» y, más abajo, un horno a leña; el dueño no dijo nada de eso. A la derecha, con tells: solo los datos dados. Un juez ciego (Codex) las puso última y primera de ocho ([run 4](docs/evidence/h2h-2026-12-03/judge-full-ui-seed-a.json)).*
+
 Funciona en tres momentos:
 
 1. **Antes de escribir.** `/tells:brief` recopila los datos reales (para quién es, qué material real existe, a qué cosa del mundo real se parece, cómo no debe verse ni sonar) en `.tells/brief.md`, que se carga en cada sesión posterior. Los datos faltantes se convierten en marcadores visibles `[needs: …]` y una pregunta; nunca en números, clientes ni precios inventados.

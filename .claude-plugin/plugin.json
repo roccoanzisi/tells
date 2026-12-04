@@ -20,6 +20,15 @@
     "linter",
     "i18n"
   ],
+  "network": {
+    "hosts": [
+      "localhost",
+      "127.0.0.1",
+      "generativelanguage.googleapis.com",
+      "api.openai.com",
+      "api.together.xyz"
+    ]
+  },
   "userConfig": {
     "mode": {
       "type": "string",
