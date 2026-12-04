@@ -1004,3 +1004,34 @@ The 16 still missed are mostly greetings, pasted HTML, or requests that
 name neither a verb nor a page ("帮我做个wordle").
 Counted over the same arena rows as
 `docs/evidence/h2h-2026-12-03/classify-arena.json`.
+
+## Build first, then ask (2026-12-04)
+
+With no `.tells/brief.md`, the notice told Claude to ask for missing facts
+before building, unless the user said not to ask. Now it builds first from
+the facts given, leaves out what it does not know, and ends the reply
+with at most three concrete questions. It asks first only when nothing
+useful can be made without one fact, or the work is big.
+
+Measured on `nb-*`: the eight external arena prompts without the "don't
+ask" line, Haiku, two runs each, the old notice (`ask`) against the new
+one (`build`):
+
+| | ask first | build first |
+|---|---|---|
+| Asked before building | 0 of 16 | 0 of 16 |
+| Ended with questions for the user | 0 of 16 | 7 of 16 (all six landing runs, one dashboard) |
+| Pages with rendered prices | 0 of 16 | 0 of 16 |
+| Judge-listed invented facts or placeholders | 21 | 8 |
+| Judge-listed slop per result | 3.41 | 2.69 |
+| Mean rank of 2, blind Codex judge, two seeds | 1.59 | 1.41 (59% of 32 rankings) |
+
+Haiku never asked first, even when told to: in these runs asking first
+only meant a page with no questions. Rank intervals overlap (1.19–1.63
+against 1.38–1.81); the change was made because it does not invent more,
+which was the condition. Evidence: `docs/evidence/h2h-2026-12-04/*-nobrief*`.
+
+Also seen: after the Stop hook's self-review, the final reply of all
+seven runs no longer had the questions (they were in an earlier message of
+the same turn), and some replies answered the render as "your image". Not
+fixed in this round.

@@ -97,9 +97,12 @@ Next:
   the contradictory test. Consider a Stop-hook nudge when a turn edits
   source only after a failing test run and the reply names no test.
 - Simple prompts: requests that only name the thing are recognized (94%
-  of English arena prompts). Next: keywords for scripts outside Latin
-  (36 of 132 recognized), and measure building first then asking 2-3
-  questions against asking first on prompts with no brief.
+  of English arena prompts), and since 2026-12-04 those in Chinese,
+  Japanese, Korean, Russian, Arabic and Persian too (116 of 132). With no
+  brief, tells now builds first and ends with up to three questions
+  (measured against asking first, CHANGELOG "Build first").
+  Open: the Stop hook's self-review made the final reply answer the
+  render as if the user had sent it, and drop those questions.
   With the UI floor now reaching ext-music and ext-tshirt, slop fell
   (36% below no plugin, 14% before) but the ranking did not improve
   (3.20 of 5 against 2.65 for the old pages): on the t-shirt designer the

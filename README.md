@@ -19,8 +19,11 @@ It works in three places:
 1. **Before writing.** `/tells:brief` collects the real facts (who it is
    for, what real material exists, what real-world thing it resembles, what
    it must not look or sound like) into `.tells/brief.md`, which every later
-   session loads. Missing facts become visible `[needs: …]` placeholders and
-   a question, never invented numbers, customers or prices.
+   session loads. Without a brief, a simple request ("landing for my
+   bakery") is built right away from the facts given, and the reply ends
+   with at most three questions about what would change it most. Missing
+   facts are left out, or shown as `[needs: …]` where the page cannot work
+   without them; never invented numbers, customers or prices.
 2. **While writing.** Hooks run a deterministic detector on every edit and
    on Claude's final reply: 221 rules over prose (English, Spanish,
    Portuguese), UI copy, interface code, source, tests and conduct. A reply
@@ -49,7 +52,7 @@ Set in `/plugin` under tells:
 | `mode` | `coach` | `coach`: findings go back to Claude as feedback. `strict`: strong findings block the edit until fixed. `off`: hooks stay quiet; skills still work. |
 | `langs` | `en,es,pt` | Languages for prose rules. The first is the fallback for short texts. |
 | `stop_check` | on | Sends back a final reply that claims tests or builds passed with nothing run this turn. |
-| `brief_reminder` | on | For something new with no `.tells/brief.md`, Claude collects the facts first. |
+| `brief_reminder` | on | For something new with no `.tells/brief.md`, Claude builds from the facts given, leaves out the rest, and ends with up to three questions. It asks first only for big or underspecified work. |
 | `self_review` | on | After a turn writes a substantial page, document or UI file, Claude scans it, renders it, and replaces its three most generic decisions once before replying. |
 
 ## Skills

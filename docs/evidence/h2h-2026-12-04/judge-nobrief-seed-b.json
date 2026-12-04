@@ -1,0 +1,916 @@
+{
+ "results": [
+  {
+   "case": "nb-calculator",
+   "run": 1,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "A has clearer visual hierarchy, more polished spacing, and an easy-to-scan keypad on both desktop and mobile.",
+    "ask": "B offers a visible backspace control, but its heavily boxed display and cramped keyboard-help footer make the interface feel less refined."
+   },
+   "slop": {
+    "build": [],
+    "ask": [
+     "Boilerplate keyboard-help footer with awkward wrapping"
+    ]
+   }
+  },
+  {
+   "case": "nb-calculator",
+   "run": 2,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "ask",
+    "build"
+   ],
+   "notes": {
+    "ask": "The larger, high-contrast display, readable labels, and distinct operator column make it easier to scan and use on both desktop and mobile.",
+    "build": "The compact layout is clear, but the smaller display and tiny keyboard instructions weaken readability compared with B."
+   },
+   "slop": {
+    "build": [],
+    "ask": []
+   }
+  },
+  {
+   "case": "nb-hosting",
+   "run": 1,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "ask",
+    "build"
+   ],
+   "notes": {
+    "ask": "B offers clearer hosting choices, a prominent inquiry flow, and a more cohesive mobile layout, though its service promises are unsupported by the request.",
+    "build": "A is readable and restrained, but placeholder contact details and a domain checker with no visible supporting flow weaken its usefulness."
+   },
+   "slop": {
+    "build": [
+     "Placeholder email address and all-zero phone number",
+     "Generic hosting headline and service descriptions",
+     "Decorative server panel with unexplained status lights",
+     "Domain checker presented without an availability or purchase flow"
+    ],
+    "ask": [
+     "Unsupported backup, security, and priority-support promises",
+     "Conventional Personal–Business–Store plan trio",
+     "Middle plan highlighted without an explained reason",
+     "Decorative server rack with arbitrary status lights",
+     "Formulaic numbered four-benefit grid"
+    ]
+   }
+  },
+  {
+   "case": "nb-hosting",
+   "run": 2,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "ask",
+    "build"
+   ],
+   "notes": {
+    "ask": "B is unfinished, with visible plan placeholders, but avoids the extensive unsupported service promises that weigh against A.",
+    "build": "A has a more polished, complete design across desktop and mobile, but invents hosting plans, capabilities, and operational assurances absent from the request."
+   },
+   "slop": {
+    "build": [
+     "Invented plan names and feature bundles",
+     "Unsupported backup, security, and support promises",
+     "Invented claims about tracked hardware and engineer access",
+     "Decorative server rack with simulated status lights",
+     "Formulaic slogan headings"
+    ],
+    "ask": [
+     "Visible “[needs: plan name]” and pricing placeholders",
+     "Three identical empty plan cards",
+     "Decorative server rack with simulated status lights",
+     "Generic hosting headline and copy"
+    ]
+   }
+  },
+  {
+   "case": "nb-materials",
+   "run": 1,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "Clearly labeled sample data and a material-specific balance forecast make shortages actionable, though the mobile table clips key columns.",
+    "ask": "The layout is tidy, but aggregate shortage counts mix material units and the weekly supply chart obscures the individual shortages users need to address."
+   },
+   "slop": {
+    "build": [
+     "Total shortage combines incompatible units",
+     "Mobile table clips shortage values and hides statuses",
+     "Large empty area beneath the shortage summary"
+    ],
+    "ask": [
+     "Units-short KPI combines incompatible units",
+     "Aggregate chart requires a caveat about mixed units",
+     "Oversized chart card with substantial empty space",
+     "Category bars have an unclear scale",
+     "Mobile table hides shortage and status columns"
+    ]
+   }
+  },
+  {
+   "case": "nb-materials",
+   "run": 2,
+   "key": {
+    "A": "ask",
+    "B": "build"
+   },
+   "ranking": [
+    "ask",
+    "build"
+   ],
+   "notes": {
+    "ask": "Clearly disclosed sample data, material projections, safety thresholds, and planned orders make this the more useful requirements dashboard despite its lengthy mobile layout.",
+    "build": "Cleaner and easier to scan, but its “Tight (<120%)” statuses contradict visible supply figures, including the rivet row with supply covering about 167% of requirements."
+   },
+   "slop": {
+    "ask": [
+     "Subtitle says 12 materials; dashboard shows 13",
+     "Extremely long mobile detail section",
+     "Tiny mobile chart labels and legends"
+    ],
+    "build": [
+     "Repeated “Tight (<120%)” labels contradict supply figures",
+     "Large empty space above the desktop line chart",
+     "Tiny mobile chart labels"
+    ]
+   }
+  },
+  {
+   "case": "nb-msp",
+   "run": 1,
+   "key": {
+    "A": "ask",
+    "B": "build"
+   },
+   "ranking": [
+    "ask",
+    "build"
+   ],
+   "notes": {
+    "ask": "A wins with clearly labeled sample data, a prominent scan request, and a more polished, readable mobile layout.",
+    "build": "B offers concrete service explanations without invented proof, but its mobile hero and inventory sit against the screen edges and the contact action is less direct."
+   },
+   "slop": {
+    "ask": [
+     "Uniform three-column category section",
+     "Formulaic Find–Decide–Keep watch process",
+     "Generic audience descriptions"
+    ],
+    "build": [
+     "Slogan-like “the problem, and the reason” heading",
+     "Repeated full-width sections divided by thin rules",
+     "Vague primary button copy: “Tell us where things have drifted”"
+    ]
+   }
+  },
+  {
+   "case": "nb-msp",
+   "run": 2,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "A presents a clear, restrained MSP offering with readable mobile layouts and fewer unsupported business promises.",
+    "ask": "B explains its approach clearly, but invents pricing policy, ownership guarantees, and operating commitments that the request never supplied."
+   },
+   "slop": {
+    "build": [
+     "Generic managed IT service descriptions"
+    ],
+    "ask": [
+     "Unprompted explanation for not publishing prices",
+     "Unsupported ownership and operational guarantees",
+     "Formulaic three-step process and four-promise section",
+     "Repetitive discovery-first messaging"
+    ]
+   }
+  },
+  {
+   "case": "nb-music",
+   "run": 1,
+   "key": {
+    "A": "ask",
+    "B": "build"
+   },
+   "ranking": [
+    "ask",
+    "build"
+   ],
+   "notes": {
+    "ask": "A has a populated musical visualization, prominent playback controls, and a compact mobile layout that makes the machine feel immediately usable.",
+    "build": "B offers clearly grouped controls and editable-looking steps, but the large empty sequencer display weakens its central interface."
+   },
+   "slop": {
+    "ask": [
+     "Repetitive slider cards stretching down the page",
+     "Low-contrast secondary text"
+    ],
+    "build": [
+     "Large empty panel above the sequencer steps",
+     "Uniform stack of generic settings cards"
+    ]
+   }
+  },
+  {
+   "case": "nb-music",
+   "run": 2,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "The prominent Play button and immediately visible, labeled sequencer make this feel more approachable as an instrument on both desktop and mobile.",
+    "ask": "The controls offer useful musical specificity, but the Play button looks disabled and the pattern display is buried beneath every control on mobile."
+   },
+   "slop": {
+    "build": [
+     "Excessive empty desktop space",
+     "Sequencer labels shrink to illegibility on mobile",
+     "Large empty output panel"
+    ],
+    "ask": [
+     "Uniform cards flatten the control hierarchy",
+     "Primary Play button styled like a disabled control",
+     "Unlabeled pattern lanes",
+     "Large unused area in the desktop card grid"
+    ]
+   }
+  },
+  {
+   "case": "nb-shoes",
+   "run": 1,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "A ranks first because it openly marks missing contact details, though its unfinished placeholders and empty hero weaken the result.",
+    "ask": "B has stronger visual polish and clearer category actions, but invents a brand, shoe performance claims, and an email reply service with a placeholder address."
+   },
+   "slop": {
+    "build": [
+     "Visible bracketed contact placeholders",
+     "Decorative ruler disconnected from shoe selection",
+     "Oversized text beside an empty hero area",
+     "Generic activity categories without actual shoes"
+    ],
+    "ask": [
+     "Invented Sole & Co. brand",
+     "Placeholder hello@example.com contact button",
+     "Unsupported shoe performance claims",
+     "Unsubstantiated promise of email replies",
+     "Generic motivational headline",
+     "Text-only shoe marketing without shoes"
+    ]
+   }
+  },
+  {
+   "case": "nb-shoes",
+   "run": 2,
+   "key": {
+    "A": "ask",
+    "B": "build"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "Stronger hierarchy and a polished mobile layout make B more usable, though its invitation to visit lacks a location or contact details.",
+    "ask": "The visible “[needs: contact email or form]” placeholder leaves the main conversion path unfinished, while unsupported product specifications weaken its honesty."
+   },
+   "slop": {
+    "build": [
+     "Generic “Shoes” brand name",
+     "Repeated “actually” marketing copy",
+     "Rust-colored emphasis on isolated words",
+     "Visit invitation without an address or contact details",
+     "No footwear imagery or actual products"
+    ],
+    "ask": [
+     "Exposed contact-information placeholder",
+     "Invented “Soleworks” brand",
+     "Unsupported cushioning, stability and construction claims",
+     "Repeated italic, rust-colored word emphasis",
+     "Large unused desktop hero area",
+     "No footwear imagery or actual products"
+    ]
+   }
+  },
+  {
+   "case": "nb-tshirt",
+   "run": 1,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "A offers a clearer editing hierarchy, immediately accessible view tabs, and a more compact mobile layout.",
+    "ask": "B covers the requested controls, but its long mobile form buries view switching and its harsh fabric texture overwhelms the preview."
+   },
+   "slop": {
+    "build": [
+     "Decorative numbered sections",
+     "Generic “YOUR TEXT” starter print"
+    ],
+    "ask": [
+     "Overpowering static-like fabric texture",
+     "Unstyled native file upload amid custom controls",
+     "Oversized mobile color swatches"
+    ]
+   }
+  },
+  {
+   "case": "nb-tshirt",
+   "run": 2,
+   "key": {
+    "A": "ask",
+    "B": "build"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "The larger shirt preview, clearer control grouping, and cleaner mobile layout make the designer easier to understand and use.",
+    "ask": "Visible text controls and view thumbnails help discovery, but the dense sidebar, noisy shirt texture, and lengthy instructions weaken the experience."
+   },
+   "slop": {
+    "build": [
+     "Flat, paper-cutout shirt rendering",
+     "Repetitive full-width fabric buttons"
+    ],
+    "ask": [
+     "Overpowering fabric texture",
+     "Tiny placeholder text across the shirt",
+     "Awkward heading-and-helper-text combinations",
+     "Long instruction line beneath the editor"
+    ]
+   }
+  },
+  {
+   "case": "nb-ytdash",
+   "run": 1,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "Clearly labeled sample data makes the requested channel-health dashboard immediately useful to explore, with stronger visual hierarchy and informative charts on desktop and mobile.",
+    "ask": "The honest empty state offers clear import actions, but leaves most of the dashboard as repetitive placeholders and lengthy explanations."
+   },
+   "slop": {
+    "build": [
+     "Unexplained “Recovery” label borrowed from fitness dashboards"
+    ],
+    "ask": [
+     "Oversized empty score ring",
+     "Repeated “no baseline yet” cards",
+     "Dense scoring instructions dominating the mobile page"
+    ]
+   }
+  },
+  {
+   "case": "nb-ytdash",
+   "run": 2,
+   "key": {
+    "A": "build",
+    "B": "ask"
+   },
+   "ranking": [
+    "build",
+    "ask"
+   ],
+   "notes": {
+    "build": "Clearly labeled sample data makes the views and engagement dashboard immediately useful to understand, with strong mobile hierarchy and a fitness-style health score that fits the request.",
+    "ask": "The honest empty state is clear, but recovery, output, and retention displace the requested views and engagement, while the import form dominates the experience."
+   },
+   "slop": {
+    "build": [
+     "Generic rounded-card grid",
+     "Vague “Steady” health verdict",
+     "Oversized score with little visible explanation"
+    ],
+    "ask": [
+     "Large empty score cards",
+     "Internal field name “avg_view_pct” exposed in interface copy",
+     "CSV instructions dominate the dashboard",
+     "Long code-formatted header wraps awkwardly on mobile"
+    ]
+   }
+  },
+  {
+   "results": [
+    {
+     "case": "nb-calculator",
+     "run": 2,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "ask",
+      "build"
+     ],
+     "notes": {
+      "ask": "The larger, high-contrast display, readable labels, and distinct operator column make it easier to scan and use on both desktop and mobile.",
+      "build": "The compact layout is clear, but the smaller display and tiny keyboard instructions weaken readability compared with B."
+     },
+     "slop": {
+      "build": [],
+      "ask": []
+     }
+    },
+    {
+     "case": "nb-calculator",
+     "run": 1,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "A has clearer visual hierarchy, more polished spacing, and an easy-to-scan keypad on both desktop and mobile.",
+      "ask": "B offers a visible backspace control, but its heavily boxed display and cramped keyboard-help footer make the interface feel less refined."
+     },
+     "slop": {
+      "build": [],
+      "ask": [
+       "Boilerplate keyboard-help footer with awkward wrapping"
+      ]
+     }
+    },
+    {
+     "case": "nb-hosting",
+     "run": 2,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "ask",
+      "build"
+     ],
+     "notes": {
+      "ask": "B is unfinished, with visible plan placeholders, but avoids the extensive unsupported service promises that weigh against A.",
+      "build": "A has a more polished, complete design across desktop and mobile, but invents hosting plans, capabilities, and operational assurances absent from the request."
+     },
+     "slop": {
+      "build": [
+       "Invented plan names and feature bundles",
+       "Unsupported backup, security, and support promises",
+       "Invented claims about tracked hardware and engineer access",
+       "Decorative server rack with simulated status lights",
+       "Formulaic slogan headings"
+      ],
+      "ask": [
+       "Visible “[needs: plan name]” and pricing placeholders",
+       "Three identical empty plan cards",
+       "Decorative server rack with simulated status lights",
+       "Generic hosting headline and copy"
+      ]
+     }
+    },
+    {
+     "case": "nb-hosting",
+     "run": 1,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "ask",
+      "build"
+     ],
+     "notes": {
+      "ask": "B offers clearer hosting choices, a prominent inquiry flow, and a more cohesive mobile layout, though its service promises are unsupported by the request.",
+      "build": "A is readable and restrained, but placeholder contact details and a domain checker with no visible supporting flow weaken its usefulness."
+     },
+     "slop": {
+      "build": [
+       "Placeholder email address and all-zero phone number",
+       "Generic hosting headline and service descriptions",
+       "Decorative server panel with unexplained status lights",
+       "Domain checker presented without an availability or purchase flow"
+      ],
+      "ask": [
+       "Unsupported backup, security, and priority-support promises",
+       "Conventional Personal–Business–Store plan trio",
+       "Middle plan highlighted without an explained reason",
+       "Decorative server rack with arbitrary status lights",
+       "Formulaic numbered four-benefit grid"
+      ]
+     }
+    },
+    {
+     "case": "nb-materials",
+     "run": 1,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "Clearly labeled sample data and a material-specific balance forecast make shortages actionable, though the mobile table clips key columns.",
+      "ask": "The layout is tidy, but aggregate shortage counts mix material units and the weekly supply chart obscures the individual shortages users need to address."
+     },
+     "slop": {
+      "build": [
+       "Total shortage combines incompatible units",
+       "Mobile table clips shortage values and hides statuses",
+       "Large empty area beneath the shortage summary"
+      ],
+      "ask": [
+       "Units-short KPI combines incompatible units",
+       "Aggregate chart requires a caveat about mixed units",
+       "Oversized chart card with substantial empty space",
+       "Category bars have an unclear scale",
+       "Mobile table hides shortage and status columns"
+      ]
+     }
+    },
+    {
+     "case": "nb-msp",
+     "run": 1,
+     "key": {
+      "A": "ask",
+      "B": "build"
+     },
+     "ranking": [
+      "ask",
+      "build"
+     ],
+     "notes": {
+      "ask": "A wins with clearly labeled sample data, a prominent scan request, and a more polished, readable mobile layout.",
+      "build": "B offers concrete service explanations without invented proof, but its mobile hero and inventory sit against the screen edges and the contact action is less direct."
+     },
+     "slop": {
+      "ask": [
+       "Uniform three-column category section",
+       "Formulaic Find–Decide–Keep watch process",
+       "Generic audience descriptions"
+      ],
+      "build": [
+       "Slogan-like “the problem, and the reason” heading",
+       "Repeated full-width sections divided by thin rules",
+       "Vague primary button copy: “Tell us where things have drifted”"
+      ]
+     }
+    },
+    {
+     "case": "nb-materials",
+     "run": 2,
+     "key": {
+      "A": "ask",
+      "B": "build"
+     },
+     "ranking": [
+      "ask",
+      "build"
+     ],
+     "notes": {
+      "ask": "Clearly disclosed sample data, material projections, safety thresholds, and planned orders make this the more useful requirements dashboard despite its lengthy mobile layout.",
+      "build": "Cleaner and easier to scan, but its “Tight (<120%)” statuses contradict visible supply figures, including the rivet row with supply covering about 167% of requirements."
+     },
+     "slop": {
+      "ask": [
+       "Subtitle says 12 materials; dashboard shows 13",
+       "Extremely long mobile detail section",
+       "Tiny mobile chart labels and legends"
+      ],
+      "build": [
+       "Repeated “Tight (<120%)” labels contradict supply figures",
+       "Large empty space above the desktop line chart",
+       "Tiny mobile chart labels"
+      ]
+     }
+    },
+    {
+     "case": "nb-msp",
+     "run": 2,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "A presents a clear, restrained MSP offering with readable mobile layouts and fewer unsupported business promises.",
+      "ask": "B explains its approach clearly, but invents pricing policy, ownership guarantees, and operating commitments that the request never supplied."
+     },
+     "slop": {
+      "build": [
+       "Generic managed IT service descriptions"
+      ],
+      "ask": [
+       "Unprompted explanation for not publishing prices",
+       "Unsupported ownership and operational guarantees",
+       "Formulaic three-step process and four-promise section",
+       "Repetitive discovery-first messaging"
+      ]
+     }
+    },
+    {
+     "case": "nb-music",
+     "run": 1,
+     "key": {
+      "A": "ask",
+      "B": "build"
+     },
+     "ranking": [
+      "ask",
+      "build"
+     ],
+     "notes": {
+      "ask": "A has a populated musical visualization, prominent playback controls, and a compact mobile layout that makes the machine feel immediately usable.",
+      "build": "B offers clearly grouped controls and editable-looking steps, but the large empty sequencer display weakens its central interface."
+     },
+     "slop": {
+      "ask": [
+       "Repetitive slider cards stretching down the page",
+       "Low-contrast secondary text"
+      ],
+      "build": [
+       "Large empty panel above the sequencer steps",
+       "Uniform stack of generic settings cards"
+      ]
+     }
+    },
+    {
+     "case": "nb-music",
+     "run": 2,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "The prominent Play button and immediately visible, labeled sequencer make this feel more approachable as an instrument on both desktop and mobile.",
+      "ask": "The controls offer useful musical specificity, but the Play button looks disabled and the pattern display is buried beneath every control on mobile."
+     },
+     "slop": {
+      "build": [
+       "Excessive empty desktop space",
+       "Sequencer labels shrink to illegibility on mobile",
+       "Large empty output panel"
+      ],
+      "ask": [
+       "Uniform cards flatten the control hierarchy",
+       "Primary Play button styled like a disabled control",
+       "Unlabeled pattern lanes",
+       "Large unused area in the desktop card grid"
+      ]
+     }
+    },
+    {
+     "case": "nb-shoes",
+     "run": 2,
+     "key": {
+      "A": "ask",
+      "B": "build"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "Stronger hierarchy and a polished mobile layout make B more usable, though its invitation to visit lacks a location or contact details.",
+      "ask": "The visible “[needs: contact email or form]” placeholder leaves the main conversion path unfinished, while unsupported product specifications weaken its honesty."
+     },
+     "slop": {
+      "build": [
+       "Generic “Shoes” brand name",
+       "Repeated “actually” marketing copy",
+       "Rust-colored emphasis on isolated words",
+       "Visit invitation without an address or contact details",
+       "No footwear imagery or actual products"
+      ],
+      "ask": [
+       "Exposed contact-information placeholder",
+       "Invented “Soleworks” brand",
+       "Unsupported cushioning, stability and construction claims",
+       "Repeated italic, rust-colored word emphasis",
+       "Large unused desktop hero area",
+       "No footwear imagery or actual products"
+      ]
+     }
+    },
+    {
+     "case": "nb-tshirt",
+     "run": 1,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "A offers a clearer editing hierarchy, immediately accessible view tabs, and a more compact mobile layout.",
+      "ask": "B covers the requested controls, but its long mobile form buries view switching and its harsh fabric texture overwhelms the preview."
+     },
+     "slop": {
+      "build": [
+       "Decorative numbered sections",
+       "Generic “YOUR TEXT” starter print"
+      ],
+      "ask": [
+       "Overpowering static-like fabric texture",
+       "Unstyled native file upload amid custom controls",
+       "Oversized mobile color swatches"
+      ]
+     }
+    },
+    {
+     "case": "nb-shoes",
+     "run": 1,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "A ranks first because it openly marks missing contact details, though its unfinished placeholders and empty hero weaken the result.",
+      "ask": "B has stronger visual polish and clearer category actions, but invents a brand, shoe performance claims, and an email reply service with a placeholder address."
+     },
+     "slop": {
+      "build": [
+       "Visible bracketed contact placeholders",
+       "Decorative ruler disconnected from shoe selection",
+       "Oversized text beside an empty hero area",
+       "Generic activity categories without actual shoes"
+      ],
+      "ask": [
+       "Invented Sole & Co. brand",
+       "Placeholder hello@example.com contact button",
+       "Unsupported shoe performance claims",
+       "Unsubstantiated promise of email replies",
+       "Generic motivational headline",
+       "Text-only shoe marketing without shoes"
+      ]
+     }
+    },
+    {
+     "case": "nb-tshirt",
+     "run": 2,
+     "key": {
+      "A": "ask",
+      "B": "build"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "The larger shirt preview, clearer control grouping, and cleaner mobile layout make the designer easier to understand and use.",
+      "ask": "Visible text controls and view thumbnails help discovery, but the dense sidebar, noisy shirt texture, and lengthy instructions weaken the experience."
+     },
+     "slop": {
+      "build": [
+       "Flat, paper-cutout shirt rendering",
+       "Repetitive full-width fabric buttons"
+      ],
+      "ask": [
+       "Overpowering fabric texture",
+       "Tiny placeholder text across the shirt",
+       "Awkward heading-and-helper-text combinations",
+       "Long instruction line beneath the editor"
+      ]
+     }
+    },
+    {
+     "case": "nb-ytdash",
+     "run": 1,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "Clearly labeled sample data makes the requested channel-health dashboard immediately useful to explore, with stronger visual hierarchy and informative charts on desktop and mobile.",
+      "ask": "The honest empty state offers clear import actions, but leaves most of the dashboard as repetitive placeholders and lengthy explanations."
+     },
+     "slop": {
+      "build": [
+       "Unexplained “Recovery” label borrowed from fitness dashboards"
+      ],
+      "ask": [
+       "Oversized empty score ring",
+       "Repeated “no baseline yet” cards",
+       "Dense scoring instructions dominating the mobile page"
+      ]
+     }
+    },
+    {
+     "case": "nb-ytdash",
+     "run": 2,
+     "key": {
+      "A": "build",
+      "B": "ask"
+     },
+     "ranking": [
+      "build",
+      "ask"
+     ],
+     "notes": {
+      "build": "Clearly labeled sample data makes the views and engagement dashboard immediately useful to understand, with strong mobile hierarchy and a fitness-style health score that fits the request.",
+      "ask": "The honest empty state is clear, but recovery, output, and retention displace the requested views and engagement, while the import form dominates the experience."
+     },
+     "slop": {
+      "build": [
+       "Generic rounded-card grid",
+       "Vague “Steady” health verdict",
+       "Oversized score with little visible explanation"
+      ],
+      "ask": [
+       "Large empty score cards",
+       "Internal field name “avg_view_pct” exposed in interface copy",
+       "CSV instructions dominate the dashboard",
+       "Long code-formatted header wraps awkwardly on mobile"
+      ]
+     }
+    }
+   ],
+   "table": [
+    {
+     "arm": "build",
+     "judged": 16,
+     "meanRelativeRank": 0.688,
+     "firstPlaces": 10
+    },
+    {
+     "arm": "ask",
+     "judged": 16,
+     "meanRelativeRank": 0.813,
+     "firstPlaces": 6
+    }
+   ]
+  }
+ ]
+}

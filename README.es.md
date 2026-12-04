@@ -10,7 +10,7 @@ Un plugin para Claude Code que evita que el trabajo hecho con IA parezca hecho p
 
 Funciona en tres momentos:
 
-1. **Antes de escribir.** `/tells:brief` recopila los datos reales (para quién es, qué material real existe, a qué cosa del mundo real se parece, cómo no debe verse ni sonar) en `.tells/brief.md`, que se carga en cada sesión posterior. Los datos faltantes se convierten en marcadores visibles `[needs: …]` y una pregunta; nunca en números, clientes ni precios inventados.
+1. **Antes de escribir.** `/tells:brief` recopila los datos reales (para quién es, qué material real existe, a qué cosa del mundo real se parece, cómo no debe verse ni sonar) en `.tells/brief.md`, que se carga en cada sesión posterior. Sin brief, un pedido simple («landing para mi panadería») se construye enseguida con los datos dados, y la respuesta termina con hasta tres preguntas sobre lo que más lo cambiaría. Lo que falta queda afuera, o como `[needs: …]` donde la página no funciona sin eso; nunca números, clientes ni precios inventados.
 2. **Mientras se escribe.** Los hooks ejecutan un detector determinista en cada edición y en la respuesta final de Claude: 221 reglas sobre prosa (inglés, español, portugués), textos de interfaz, código de interfaz, código fuente, pruebas y conducta. Si una respuesta dice «las pruebas pasan» cuando no se ejecutó nada en ese turno, se la devuelve.
 3. **Después de escribir.** Revisores ciegos sin contexto (subagentes de Claude, además de Codex, agy o Gemini CLI cuando están instalados) ven solo el resultado y señalan a qué plantilla se parece. `tells shot` renderiza una página en Chromium headless e informa lo que solo la página renderizada muestra.
 
@@ -32,7 +32,7 @@ Se configura en `/plugin` dentro de tells:
 | `mode` | `coach` | `coach`: los hallazgos vuelven a Claude como retroalimentación. `strict`: los hallazgos fuertes bloquean la edición hasta que se corrijan. `off`: los hooks quedan en silencio; las skills siguen funcionando. |
 | `langs` | `en,es,pt` | Idiomas para las reglas de prosa. El primero es el respaldo para textos cortos. |
 | `stop_check` | activado | Devuelve una respuesta final que afirma que pasaron pruebas o compilaciones sin haber ejecutado nada en ese turno. |
-| `brief_reminder` | activado | Para algo nuevo sin `.tells/brief.md`, Claude recopila primero los datos. |
+| `brief_reminder` | activado | Para algo nuevo sin `.tells/brief.md`, Claude construye con los datos dados, deja afuera el resto y termina con hasta tres preguntas. Pregunta antes solo si el trabajo es grande o falta lo indispensable. |
 | `self_review` | activado | Después de que un turno escribe una página, documento o archivo de interfaz sustancial, Claude lo escanea, lo renderiza y reemplaza una vez sus tres decisiones más genéricas antes de responder. |
 
 ## Skills

@@ -1,0 +1,67 @@
+{
+ "ui": {
+  "arms": 2,
+  "rankings": 32,
+  "table": [
+   {
+    "arm": "build",
+    "meanRank": 1.41,
+    "ci95": [
+     1.19,
+     1.63
+    ],
+    "firsts": 19,
+    "judged": 32
+   },
+   {
+    "arm": "ask",
+    "meanRank": 1.59,
+    "ci95": [
+     1.38,
+     1.81
+    ],
+    "firsts": 13,
+    "judged": 32
+   }
+  ],
+  "pairwise": [
+   {
+    "rival": "ask",
+    "focusWins": 19,
+    "of": 32,
+    "pct": 59
+   }
+  ],
+  "judgeAgreement": {
+   "units": 16,
+   "meanKendallTau": 0.88,
+   "sameWinnerPct": 94
+  },
+  "slop": [
+   {
+    "arm": "build",
+    "meanItems": 2.69,
+    "clean": 4,
+    "results": 32,
+    "removedVsNone": null
+   },
+   {
+    "arm": "ask",
+    "meanItems": 3.41,
+    "clean": 2,
+    "results": 32,
+    "removedVsNone": null
+   }
+  ],
+  "graders": {
+   "ask-nobrief-from0.json": {
+    "mean": 1,
+    "runs": 16
+   },
+   "build-nobrief-from0.json": {
+    "mean": 1,
+    "runs": 16
+   }
+  }
+ }
+}

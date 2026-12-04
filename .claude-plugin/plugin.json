@@ -56,7 +56,7 @@
     "brief_reminder": {
       "type": "boolean",
       "title": "Brief reminder",
-      "description": "When you ask for something new and the project has no .tells/brief.md, Claude collects the real facts first (and asks for missing ones) instead of filling gaps with defaults.",
+      "description": "When you ask for something new and the project has no .tells/brief.md, Claude builds from the facts you gave, leaves out what it does not know instead of inventing it, and ends with up to three questions. It asks first only for big or underspecified work.",
       "default": true
     },
     "self_review": {
