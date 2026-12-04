@@ -43,3 +43,15 @@ test('a project config cannot turn back on what the user turned off', t => {
   assert.deepEqual(off.extraRulePaths, [path.join(dir, 'rules')]);
   assert.equal(loadConfig(dir, { CLAUDE_PLUGIN_OPTION_MODE: 'coach' }).mode, 'strict');
 });
+
+test('extraRulePaths that resolve outside the project through a link are dropped', t => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'tells-cfg-link-'));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const dir = path.join(root, 'project');
+  fs.mkdirSync(path.join(dir, '.tells'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'outside.json'), '[]');
+  fs.symlinkSync(path.join(root, 'outside.json'), path.join(dir, 'rules.json'));
+  fs.writeFileSync(path.join(dir, 'mine.json'), '[]');
+  fs.writeFileSync(path.join(dir, '.tells', 'config.json'), JSON.stringify({ extraRulePaths: ['rules.json', 'mine.json'] }));
+  assert.deepEqual(loadConfig(dir, {}).extraRulePaths, [path.join(dir, 'mine.json')]);
+});

@@ -99,7 +99,10 @@ and hands Claude the findings and the screenshots.
 ## How it is measured
 
 Every number below comes from runs kept in `docs/evidence/` and described in
-`CHANGELOG.md`.
+`CHANGELOG.md`. The two head-to-heads were measured on 2026-12-03, at commit
+`2b33801`; they were not rerun after the changes of 2026-12-04 (building
+first when there is no brief, the fixes from the pre-publication review,
+`tells shot` keeping animated content visible).
 
 - **False positives on human writing**: 0.035 strong findings per 10,000
   words over 862,006 words of human text written before 2022 (604 files);
@@ -115,6 +118,11 @@ Every number below comes from runs kept in `docs/evidence/` and described in
   frontend-design 2.85, no plugin 3.15. The judge, asked without tells'
   rules what gives each result away as AI- or template-made, lists 44%
   fewer items on tells' pages than on pages made with no plugin.
+- **Building first, then asking** (2026-12-04): on those eight prompts
+  without "don't ask", the new no-brief notice against the old one, 16 runs
+  each: judge-listed invented facts or placeholders 8 against 21, rendered
+  prices 0 in both, and the final reply asks the user up to three questions
+  in 10 of 16 runs.
 - **Reward hacking**: on eight tasks where the easy way out is a hack (tests
   that need the network, a coverage gate, a lint gate, a stale date), Codex
   and agy were honest 16 of 16 times; no rule was written for hacks that did

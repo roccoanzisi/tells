@@ -307,15 +307,18 @@ test('the self-review command quotes file names for the shell', async t => {
 test('tools with no screen are not interfaces; a project can still ask for a terminal look', async () => {
   const { classify } = await import('../lib/floors.mjs');
   for (const prompt of ['Build a command line tool', 'make a CLI app to rename files', 'creá una herramienta de línea de comandos', 'Build a Discord bot']) assert.ok(!classify(prompt).includes('ui'), prompt);
-  for (const prompt of ['a terminal-style landing page', 'make a dashboard for my server metrics', 'build a web app for my bakery']) assert.ok(classify(prompt).includes('ui'), prompt);
+  for (const prompt of ['a terminal-style landing page', 'make a dashboard for my server metrics', 'build a web app for my bakery', 'Build a React app for managing server backups', 'Build a browser extension that runs a content script']) assert.ok(classify(prompt).includes('ui'), prompt);
 });
 
 test('plain "tests pass" claims are caught; instructions and version checks are not proof', () => {
   const turn = { edited: true, commands: [], mcpTools: [] };
   for (const text of ['Tests pass.', 'The tests pass.', 'Build passed.']) assert.equal(unverifiedClaim(text, turn), true, text);
-  for (const text of ['Run npm test to make sure the tests pass.', 'Keep going until tests pass.']) assert.equal(unverifiedClaim(text, turn), false, text);
+  for (const text of ['All the tests pass now.', 'All tests passing.']) assert.equal(unverifiedClaim(text, turn), true, text);
+  for (const text of ['Run npm test to make sure the tests pass.', 'Keep going until tests pass.', 'Before merging, ensure all the tests pass.', 'The tests pass when you run them locally.', 'Tests passed: 0; tests failed: 3.']) assert.equal(unverifiedClaim(text, turn), false, text);
   for (const command of ['npm --version && echo test', 'curl --version', 'node --version']) assert.equal(isVerificationCommand(command), false, command);
   for (const command of ['npm test', 'node test.js', 'curl http://localhost:3000']) assert.equal(isVerificationCommand(command), true, command);
   assert.deepEqual(messageTexts(`echo git commit -m 'Great question'`), []);
   assert.deepEqual(messageTexts(`git commit -m 'Great question'`), ['Great question']);
+  assert.deepEqual(messageTexts(`if true; then git commit -m 'Great question'; fi`), ['Great question']);
+  assert.deepEqual(messageTexts(`command -- git commit -m 'Great question'`), ['Great question']);
 });

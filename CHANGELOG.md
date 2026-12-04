@@ -1101,3 +1101,30 @@ Not changed: any MCP tool call still counts as having checked the work
 website") still gets the UI standard.
 
 Tests: 362 of 362.
+
+## Second pass on the review fixes (2026-12-04)
+
+Codex checked the commit above and found four regressions in it, all
+fixed with tests:
+
+- `extraRulePaths` checked the path as written: a `rules.json` link to a
+  file outside the project passed. It now checks where the path resolves.
+- The shared registry read the old plugin-data registry only from hooks, so
+  a first `tells registry add` from the shell started it empty. It now reads
+  every earlier `~/.claude/plugins/data/tells*/registry.json` until the
+  shared file exists.
+- The no-screen rule dropped "a React app for managing server backups" and
+  "a browser extension that runs a content script". It now needs a word for
+  the thing itself (CLI, command line, terminal, shell or Python script,
+  library, bot…) and no word for a screen (web, browser, React, page…).
+- `if …; then git commit -m …; fi` and `command -- git commit -m …` were no
+  longer read as commits; shell keywords and `--` now keep looking for the
+  command.
+
+Also from its notes: "ensure all the tests pass", "the tests pass when you
+run them locally" and "Tests passed: 0; tests failed: 3" no longer count as
+claims (the first was caught before this round too).
+
+The README now says the head-to-head numbers were measured on 2026-12-03
+at commit `2b33801`, before today's changes, and adds the build-first
+numbers. Tests: 364 of 364.
