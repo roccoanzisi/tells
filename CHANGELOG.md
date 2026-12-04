@@ -1128,3 +1128,9 @@ claims (the first was caught before this round too).
 The README now says the head-to-head numbers were measured on 2026-12-03
 at commit `2b33801`, before today's changes, and adds the build-first
 numbers. Tests: 364 of 364.
+
+A third look found the claim exception too wide ("All tests passed after
+the fix.", "Tests pass locally." and "All tests passed: 42/42." slipped
+through) and console apps classified as interfaces again: now only
+conditionals ("when", "if", "once") and a zero count are not claims, and
+"console app" is a no-screen thing. Tests: 364 of 364.
