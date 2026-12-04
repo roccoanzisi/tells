@@ -192,3 +192,14 @@ test('render probe flags text another element paints over and controls glued tog
   // Buttons whose padded spans touch while their words sit 20 px apart are not crowded.
   assert.deepEqual(result.report[0].layout.crowdedText.map(c => c.text), ['BLOQUE.SUR']);
 });
+
+test('animations end in their final frame: content revealed by "forwards" is captured', async t => {
+  if (!requiresBrowser(t, true)) return;
+  const out = temp(t);
+  const result = await shot({ target: fixture('reveal'), out, sizes: parseSizes('600x200') });
+  const png = decodePNG(fs.readFileSync(result.screenshots[0]));
+  // The headline sits in the top-left; with the animation removed it stays at opacity 0 (all white).
+  let dark = 0;
+  for (let y = 15; y < 45; y++) for (let x = 5; x < 180; x++) { const i = (y * png.width + x) * 4; if (png.data[i] < 128) dark++; }
+  assert.ok(dark > 50, `headline not visible (${dark} dark pixels)`);
+});

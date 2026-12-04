@@ -69,6 +69,7 @@ function topRules(results, pick) {
   return [...counts].sort((a, b) => b[1] - a[1]).slice(0, 12);
 }
 
+if (!fs.existsSync(humanDir)) console.error(`No human corpus at ${humanDir}: run corpus/fetch-human.sh first (it downloads public-domain and pre-2022 text). False-positive numbers below are empty.`);
 const human = fs.existsSync(humanDir) ? run(humanDir) : [];
 const messagesDir = opt('--messages', [path.join(root, 'corpus/human-messages')])[0];
 const humanMessages = fs.existsSync(messagesDir) ? run(messagesDir) : [];

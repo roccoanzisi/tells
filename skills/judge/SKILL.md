@@ -55,7 +55,7 @@ the user mentioned; else codex, then agy, then gemini) on the same artifact:
 
 `"${CLAUDE_PLUGIN_ROOT}/bin/run.sh" crossjudge <blind|reader|code> <paths...> --out .tells/judge/cross.md`
 
-It runs read-only with the same rubric and a time limit. Read only the output
+It runs with the same rubric and a time limit, in each CLI's restricted mode (Codex read-only sandbox, agy sandbox, Gemini without auto-approved tools). Read only the output
 file. If it fails or times out, continue without it and say so in one line.
 
 ## 4. Report

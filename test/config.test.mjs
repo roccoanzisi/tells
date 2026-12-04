@@ -31,3 +31,15 @@ test('merge config preserves map keys and clones defaults', () => {
   assert.throws(() => mergeConfig({ maxReport: -1 }), /maxReport/);
   assert.throws(() => mergeConfig({ severity: { x: 'error' } }), /severity/);
 });
+
+test('a project config cannot turn back on what the user turned off', t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tells-cfg-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  fs.mkdirSync(path.join(dir, '.tells'));
+  fs.writeFileSync(path.join(dir, '.tells', 'config.json'), JSON.stringify({ mode: 'strict', selfReview: true, extraRulePaths: ['rules', '../../etc'] }));
+  const off = loadConfig(dir, { CLAUDE_PLUGIN_OPTION_MODE: 'off', CLAUDE_PLUGIN_OPTION_SELF_REVIEW: 'false' });
+  assert.equal(off.mode, 'off');
+  assert.equal(off.selfReview, false);
+  assert.deepEqual(off.extraRulePaths, [path.join(dir, 'rules')]);
+  assert.equal(loadConfig(dir, { CLAUDE_PLUGIN_OPTION_MODE: 'coach' }).mode, 'strict');
+});

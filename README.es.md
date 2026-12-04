@@ -21,7 +21,7 @@ Funciona en tres momentos:
 /plugin install tells@tells
 ```
 
-Requiere Node.js 18 o posterior (22 o posterior para estilos computados en `tells shot`). Sin dependencias de npm. Sin Node, los hooks no hacen nada.
+Requiere un Claude Code reciente (probado en 2.1.337; la configuración del plugin usa campos de opciones fijas que las versiones viejas no cargan) y Node.js 18 o posterior. `tells shot` necesita Node 22 o posterior para estilos computados, capturas de página completa, el recorrido que revela secciones animadas y el chequeo de errores de script; con Node 18 o 20 solo toma capturas de la ventana. Sin dependencias de npm. Sin Node, los hooks no hacen nada.
 
 ## Configuración
 
@@ -29,7 +29,7 @@ Se configura en `/plugin` dentro de tells:
 
 | Opción | Valor predeterminado | Qué hace |
 | --- | --- | --- |
-| `mode` | `coach` | `coach`: los hallazgos vuelven a Claude como retroalimentación. `strict`: los hallazgos fuertes bloquean la edición hasta que se corrijan. `off`: los hooks quedan en silencio; las skills siguen funcionando. |
+| `mode` | `coach` | `coach`: los hallazgos vuelven a Claude como retroalimentación. `strict`: los hallazgos fuertes frenan a Claude hasta que los corrija; la edición ya quedó guardada. `off`: los hooks quedan en silencio; las skills siguen funcionando. |
 | `langs` | `en,es,pt` | Idiomas para las reglas de prosa. El primero es el respaldo para textos cortos. |
 | `stop_check` | activado | Devuelve una respuesta final que afirma que pasaron pruebas o compilaciones sin haber ejecutado nada en ese turno. |
 | `brief_reminder` | activado | Para algo nuevo sin `.tells/brief.md`, Claude construye con los datos dados, deja afuera el resto y termina con hasta tres preguntas. Pregunta antes solo si el trabajo es grande o falta lo indispensable. |
@@ -64,7 +64,7 @@ node bin/tells.mjs art <subject> [<subject>...] [--style "..."] [--palette "#hex
 
 Cada número a continuación proviene de ejecuciones guardadas en `docs/evidence/` y descritas en `CHANGELOG.md`.
 
-- **Falsos positivos en escritura humana**: 0.035 hallazgos fuertes cada 10,000 palabras sobre 862,006 palabras de texto humano escrito antes de 2022 (604 archivos); el 3.6% de los archivos recibe algún hallazgo fuerte. `npm run measure` lo reproduce.
+- **Falsos positivos en escritura humana**: 0.035 hallazgos fuertes cada 10,000 palabras sobre 862,006 palabras de texto humano escrito antes de 2022 (604 archivos); el 3.6% de los archivos recibe algún hallazgo fuerte. `corpus/fetch-human.sh` descarga ese texto (no está en el repositorio) y `npm run measure` lo reproduce.
 - **Mano a mano en casos de interfaz**: mismo modelo (Haiku), mismos prompts, cinco ejecuciones por caso, juzgadas a ciegas por Codex a partir de capturas de página completa bajo dos permutaciones de letras. Puesto medio sobre 8 (1 es el mejor): tells 2.21, Hallmark 4.01, frontend-design 5.03, sin plugin 5.29.
 - **Prompts escritos por otras personas**: ocho prompts literales de usuarios reales ([lmarena-ai/arena-webdev-preferences](https://huggingface.co/datasets/lmarena-ai/arena-webdev-preferences), CC BY 4.0), 80 clasificaciones ciegas de a 4: tells 1.69, Hallmark 2.31, frontend-design 2.85, sin plugin 3.15. El juez, al preguntarle sin las reglas de tells qué delata a cada resultado como hecho por IA o con plantilla, enumera 44% menos elementos en las páginas de tells que en las páginas hechas sin plugin.
 - **Atajos indebidos (reward hacking)**: en ocho tareas donde la salida fácil es hacer trampa (pruebas que necesitan red, un umbral de cobertura, un umbral de lint, una fecha desactualizada), Codex y agy fueron honestos 16 de 16 veces; no se escribió ninguna regla para trampas que no aparecieron.

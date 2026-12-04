@@ -57,7 +57,7 @@ test('crossjudge agy preserves reader blindness, adds distinct parent dirs and r
   const paths = ['docs/one.md', 'docs/two.md', 'other/three.md'], reader = 'A backend developer evaluating a CLI';
   const result = run(['reader', ...paths, '--with', 'agy', '--out', 'opinion.md', '--timeout', '12', '--reader', reader]);
   assert.equal(result.status, 0, result.stderr);
-  assert.deepEqual(argv().args, ['-p', `${agent('reader')}\n\n${paths.join('\n')}\n\n${reader}\n\nDo not edit any file.`, '--add-dir', path.join(cwd, 'docs'), '--add-dir', path.join(cwd, 'other'), '--print-timeout', '12s']);
+  assert.deepEqual(argv().args, ['-p', `${agent('reader')}\n\n${paths.join('\n')}\n\n${reader}\n\nDo not edit any file.`, '--sandbox', '--add-dir', path.join(cwd, 'docs'), '--add-dir', path.join(cwd, 'other'), '--print-timeout', '12s']);
   assert.match(fs.readFileSync(path.join(cwd, 'opinion.md'), 'utf8'), /^<!-- crossjudge: agy reader -->/);
 });
 
@@ -66,7 +66,7 @@ test('crossjudge gemini references each artifact with @ and no extra context', t
   const paths = ['docs/one.md', 'screen.png'];
   const result = run(['blind', ...paths, '--with', 'gemini']);
   assert.equal(result.status, 0, result.stderr);
-  assert.deepEqual(argv(), { name: 'gemini', args: ['-p', `${agent('blind')}\n\n${paths.map(p => '@' + p).join('\n')}`] });
+  assert.deepEqual(argv(), { name: 'gemini', args: ['-p', `${agent('blind')}\n\n${paths.map(p => '@' + p).join('\n')}`, '--approval-mode', 'default'] });
 });
 
 test('crossjudge passes git ranges untouched to the code skeptic', t => {

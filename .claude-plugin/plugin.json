@@ -33,7 +33,7 @@
     "mode": {
       "type": "string",
       "title": "Mode",
-      "description": "coach: findings go back to Claude as feedback. strict: strong findings block the edit until fixed. off: hooks stay quiet (skills still work).",
+      "description": "coach: findings go back to Claude as feedback. strict: strong findings stop Claude until it fixes them (the edit itself is already saved). off: hooks stay quiet (skills still work).",
       "default": "coach",
       "options": [
         "coach",

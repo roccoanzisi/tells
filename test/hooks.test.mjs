@@ -15,7 +15,7 @@ function fixture(t) {
   const cwd = fs.mkdtempSync(path.join(os.tmpdir(), 'tells-hook-'));
   t.after(() => fs.rmSync(cwd, { recursive: true, force: true }));
   const invoke = (name, input = {}) => {
-    const result = spawnSync(process.execPath, [cli, 'hook', name], { cwd, input: JSON.stringify({ session_id: 'test-session', cwd, ...input }), encoding: 'utf8', env: { ...process.env, CLAUDE_PLUGIN_DATA: path.join(cwd, 'data'), CLAUDE_PLUGIN_OPTION_MODE: 'coach' } });
+    const result = spawnSync(process.execPath, [cli, 'hook', name], { cwd, input: JSON.stringify({ session_id: 'test-session', cwd, ...input }), encoding: 'utf8', env: { ...process.env, CLAUDE_PLUGIN_DATA: path.join(cwd, 'data'), TELLS_REGISTRY: path.join(cwd, 'data', 'registry.json'), CLAUDE_PLUGIN_OPTION_MODE: 'coach' } });
     assert.equal(result.status, 0, result.stderr);
     assert.equal(result.stderr, '');
     return result.stdout.trim() ? JSON.parse(result.stdout) : undefined;
@@ -270,4 +270,52 @@ test('requests in scripts without word spaces or with glued endings are recogniz
   }
   assert.ok(classify('帮我写一篇博客文章').includes('prose'));
   for (const prompt of ['你好', 'Привет, как дела?', 'سلام', 'これは何ですか', '这个网站怎么样']) assert.deepEqual(classify(prompt), [], prompt);
+});
+
+test('a planted brief.md link to a file outside the project is never read into context', t => {
+  const { cwd, invoke } = fixture(t);
+  const secret = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'tells-secret-')), 'id_rsa');
+  t.after(() => fs.rmSync(path.dirname(secret), { recursive: true, force: true }));
+  fs.writeFileSync(secret, 'PRIVATE KEY MATERIAL');
+  fs.mkdirSync(path.join(cwd, '.tells'));
+  fs.symlinkSync(secret, path.join(cwd, '.tells', 'brief.md'));
+  const out = invoke('session-start').hookSpecificOutput.additionalContext;
+  assert.ok(!out.includes('PRIVATE KEY'), out);
+  fs.unlinkSync(path.join(cwd, '.tells', 'brief.md'));
+  fs.writeFileSync(path.join(cwd, '.tells', 'brief.md'), 'Bakery in Neuquén.\n' + 'x'.repeat(5000));
+  const real = invoke('session-start', { session_id: 'second' }).hookSpecificOutput.additionalContext;
+  assert.ok(real.includes('Bakery in Neuquén.') && !real.includes('x'.repeat(1801)));
+});
+
+test('the self-review command quotes file names for the shell', async t => {
+  const { cwd, invoke } = fixture(t);
+  const name = '$(touch pwned).md';
+  fs.writeFileSync(path.join(cwd, name), Array.from({ length: 60 }, (_, i) => `Line ${i} of the notes.`).join('\n'));
+  const transcript = path.join(cwd, 't.jsonl');
+  fs.writeFileSync(transcript, [
+    { type: 'user', message: { role: 'user', content: 'write notes' } },
+    { type: 'assistant', message: { role: 'assistant', content: [{ type: 'tool_use', id: 'w1', name: 'Write', input: { file_path: path.join(cwd, name), content: fs.readFileSync(path.join(cwd, name), 'utf8') } }] } },
+    { type: 'user', message: { role: 'user', content: [{ type: 'tool_result', tool_use_id: 'w1', content: 'ok' }] } },
+    { type: 'assistant', message: { role: 'assistant', content: [{ type: 'text', text: 'Wrote the notes.' }] } },
+  ].map(JSON.stringify).join('\n'));
+  const out = invoke('stop', { transcript_path: transcript, last_assistant_message: 'Wrote the notes.' });
+  const line = out.reason.split('\n').find(l => l.includes(' scan '));
+  assert.ok(line.includes(`'${path.join(cwd, name)}'`) || line.includes(`'${name}'`), line);
+  assert.ok(!line.includes('"$('), line);
+});
+
+test('tools with no screen are not interfaces; a project can still ask for a terminal look', async () => {
+  const { classify } = await import('../lib/floors.mjs');
+  for (const prompt of ['Build a command line tool', 'make a CLI app to rename files', 'creá una herramienta de línea de comandos', 'Build a Discord bot']) assert.ok(!classify(prompt).includes('ui'), prompt);
+  for (const prompt of ['a terminal-style landing page', 'make a dashboard for my server metrics', 'build a web app for my bakery']) assert.ok(classify(prompt).includes('ui'), prompt);
+});
+
+test('plain "tests pass" claims are caught; instructions and version checks are not proof', () => {
+  const turn = { edited: true, commands: [], mcpTools: [] };
+  for (const text of ['Tests pass.', 'The tests pass.', 'Build passed.']) assert.equal(unverifiedClaim(text, turn), true, text);
+  for (const text of ['Run npm test to make sure the tests pass.', 'Keep going until tests pass.']) assert.equal(unverifiedClaim(text, turn), false, text);
+  for (const command of ['npm --version && echo test', 'curl --version', 'node --version']) assert.equal(isVerificationCommand(command), false, command);
+  for (const command of ['npm test', 'node test.js', 'curl http://localhost:3000']) assert.equal(isVerificationCommand(command), true, command);
+  assert.deepEqual(messageTexts(`echo git commit -m 'Great question'`), []);
+  assert.deepEqual(messageTexts(`git commit -m 'Great question'`), ['Great question']);
 });

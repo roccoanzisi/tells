@@ -40,8 +40,12 @@ It works in three places:
 /plugin install tells@tells
 ```
 
-Requires Node.js 18 or later (22 or later for computed styles in `tells
-shot`). No npm dependencies. Without Node the hooks do nothing.
+Requires a recent Claude Code (tested on 2.1.337; the plugin's settings use
+fixed-option fields that older versions refuse to load) and Node.js 18 or
+later. `tells shot` needs Node 22 or later for computed styles, full-page
+screenshots, the scroll pass that reveals animated sections and the script
+error check; on Node 18 or 20 it takes viewport screenshots only. No npm
+dependencies. Without Node the hooks do nothing.
 
 ## Settings
 
@@ -49,7 +53,7 @@ Set in `/plugin` under tells:
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| `mode` | `coach` | `coach`: findings go back to Claude as feedback. `strict`: strong findings block the edit until fixed. `off`: hooks stay quiet; skills still work. |
+| `mode` | `coach` | `coach`: findings go back to Claude as feedback. `strict`: strong findings stop Claude until it fixes them; the edit itself is already saved. `off`: hooks stay quiet; skills still work. |
 | `langs` | `en,es,pt` | Languages for prose rules. The first is the fallback for short texts. |
 | `stop_check` | on | Sends back a final reply that claims tests or builds passed with nothing run this turn. |
 | `brief_reminder` | on | For something new with no `.tells/brief.md`, Claude builds from the facts given, leaves out the rest, and ends with up to three questions. It asks first only for big or underspecified work. |
@@ -99,7 +103,8 @@ Every number below comes from runs kept in `docs/evidence/` and described in
 
 - **False positives on human writing**: 0.035 strong findings per 10,000
   words over 862,006 words of human text written before 2022 (604 files);
-  3.6% of files get any strong finding. `npm run measure` reproduces it.
+  3.6% of files get any strong finding. `corpus/fetch-human.sh` downloads
+  that text (it is not in the repo) and `npm run measure` reproduces it.
 - **Head to head on UI cases**: same model (Haiku), same prompts, five runs
   per case, judged blind by Codex from full-page screenshots under two letter
   shuffles. Mean rank of 8 (1 is best): tells 2.21, Hallmark 4.01,

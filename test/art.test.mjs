@@ -79,7 +79,7 @@ test('art agy runs only in the fresh temp directory and prints review guidance',
   assert.equal(result.status, 0, result.stderr);
   const [call] = f.calls();
   assert.equal(call.name, 'agy');
-  assert.deepEqual(call.args.slice(2), ['--dangerously-skip-permissions', '--print-timeout', '12s']);
+  assert.deepEqual(call.args.slice(2), ['--sandbox', '--dangerously-skip-permissions', '--print-timeout', '12s']);
   assert.equal(call.args[0], '-p');
   assert.ok(call.args[1].includes(defaultStyle));
   assert.match(call.args[1], /Save it as sheet.png in the current directory\./);

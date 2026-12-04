@@ -1054,3 +1054,50 @@ Same `nb-*` cases, build first, Haiku, 16 runs each:
 | Pages with rendered prices | 0 | 0 |
 
 Pages were not judged again: the change is to the reply, not the page.
+
+## Review before publishing (2026-12-04)
+
+Codex (gpt-6.1-sol, high effort) reviewed the whole repository before its
+first public push. Fixed:
+
+- Symlinks planted in a cloned repo: `.tells/brief.md` is read only if it
+  is a regular file inside the project, and only its first 1,800 bytes;
+  screenshots, filmstrips, art and cross-judge opinions are written through
+  a temp file and a rename, so a link at the destination is replaced, not
+  followed; the Stop hook's automatic render refuses an output folder that
+  resolves outside the project.
+- The self-review's `scan` command quotes file names for the shell (a file
+  named `$(…).md` stayed a command substitution).
+- `tells art` and `crossjudge` run agy with `--sandbox` and without API
+  keys, tokens or passwords in its environment; Gemini runs with
+  `--approval-mode default`. Neither was run here (agy quota spent, Gemini
+  not installed): only the arguments are tested.
+- `mode: off` and features turned off in `/plugin` can no longer be turned
+  back on by a project's `.tells/config.json`; its `extraRulePaths` stay
+  inside the project.
+- `strict` blocks only on strong findings, and the docs say the edit is
+  already saved when it does.
+- The Stop check now catches "Tests pass.", "The tests pass." and "Build
+  passed." (not "make sure the tests pass"), and `node --version`,
+  `curl --version` or a version check chained before `echo test` no longer
+  count as running checks.
+- `echo git commit -m '…'` is no longer read as a commit message.
+- `classify()`: a command line tool, CLI app, script or bot is not an
+  interface ("a terminal-style landing page" still is). Arena and own
+  prompt counts unchanged.
+- `tells shot` ends animations in their last frame instead of removing
+  them: content revealed with `animation: … forwards` was captured as
+  invisible.
+- The registry is one file, `~/.claude/tells/registry.json`, for hooks and
+  CLI (hooks used the plugin data folder, which the CLI cannot see).
+- README: `npm run measure` needs `corpus/fetch-human.sh` first (and now
+  says so when the corpus is missing); Node 18 and 20 get viewport
+  screenshots only; a recent Claude Code is needed.
+- A judge log in `docs/evidence` and one corpus reply held local paths and
+  session ids; removed from the current tree.
+
+Not changed: any MCP tool call still counts as having checked the work
+(it can be a test runner or a browser); a negated request ("do not create a
+website") still gets the UI standard.
+
+Tests: 362 of 362.

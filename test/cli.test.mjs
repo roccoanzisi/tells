@@ -10,7 +10,7 @@ const cli = fileURLToPath(new URL('../bin/tells.mjs', import.meta.url));
 function fixture(t) {
   const cwd = fs.mkdtempSync(path.join(os.tmpdir(), 'tells-cli-'));
   t.after(() => fs.rmSync(cwd, { recursive: true, force: true }));
-  const run = (args, input) => spawnSync(process.execPath, [cli, ...args], { cwd, input, encoding: 'utf8', env: { ...process.env, CLAUDE_PLUGIN_DATA: path.join(cwd, 'data'), CLAUDE_PLUGIN_OPTION_MODE: 'coach' } });
+  const run = (args, input) => spawnSync(process.execPath, [cli, ...args], { cwd, input, encoding: 'utf8', env: { ...process.env, CLAUDE_PLUGIN_DATA: path.join(cwd, 'data'), TELLS_REGISTRY: path.join(cwd, 'data', 'registry.json'), CLAUDE_PLUGIN_OPTION_MODE: 'coach' } });
   return { cwd, run };
 }
 
