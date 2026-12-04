@@ -893,3 +893,41 @@ Codex review found three bugs in the hook render, each fixed: two pages
 could exceed the hook's limit without CDP (per-viewport timeouts), two
 `index.html` files overwrote each other's screenshots, and a failed
 render still told Claude the page had been rendered.
+
+## Simple prompts (2026-12-03)
+
+The floors and the brief reminder reach the model only when the prompt hook
+recognizes a request for new work. It required a creation verb and a word for
+the thing, so "landing para mi panadería", "app de gastos" or "bakery
+website" got nothing: 6 of 30 short prompts written by hand were recognized.
+
+`classify` now also takes a request that only names the thing: an optional
+article, at most two words, the thing, then nothing or what it is for. It
+does not take questions, bug reports, or chat about a page ("la página quedó
+bien", "subí la web a vercel", "go home"). More verbs ("dame", "gimme",
+"clone", "recreate", "faça", "hazme", "desarrollá") and nouns (clone,
+showcase, visualizer, viewer, generator, builder, html, svg, three.js,
+infographic) are recognized. Links and domains ("agendapastel.app") are
+ignored. "Store", "tienda" and "loja" count only next to the verb or alone,
+so an email to a store's customers stays prose. "crashes", "broken" and "no
+anda" count as code.
+
+Measured on 754 unique prompts from
+[lmarena-ai/arena-webdev-preferences](https://huggingface.co/datasets/lmarena-ai/arena-webdev-preferences)
+(every one asks for a web page or app; ids and both results in
+`docs/evidence/h2h-2026-12-03/classify-arena.json`):
+
+| Language | Prompts | Recognized before | Recognized now |
+|---|---|---|---|
+| English | 504 | 429 (85%) | 474 (94%) |
+| Portuguese | 27 | 20 | 24 |
+| Spanish | 18 | 15 | 17 |
+| Other scripts (Chinese, Japanese, Korean, Arabic, Cyrillic) | 132 | 36 | 36 |
+
+False positives were checked on 512 prompts the owner typed in Claude Code
+sessions (kept local): 22 recognized before, 24 now, and both new ones ask
+for writing. Languages outside `langs` are still not recognized, on purpose.
+
+Two of the eight external cases were affected: `ext-music` got no floor at
+all and `ext-tshirt` only the prose floor, so the external numbers in this
+file were measured without the UI floor on those two.

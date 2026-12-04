@@ -1,0 +1,7662 @@
+{
+ "source": "lmarena-ai/arena-webdev-preferences (CC BY 4.0), rows at offsets 0-499, 1000-1099, 2000-2099, 3000-3099; unique prompts",
+ "detected": "classify() returns ui or prose",
+ "summary": {
+  "en": {
+   "prompts": 504,
+   "before": 429,
+   "after": 474
+  },
+  "other-script": {
+   "prompts": 132,
+   "before": 36,
+   "after": 36
+  },
+  "id": {
+   "prompts": 12,
+   "before": 2,
+   "after": 2
+  },
+  "es": {
+   "prompts": 18,
+   "before": 15,
+   "after": 17
+  },
+  "tr": {
+   "prompts": 10,
+   "before": 3,
+   "after": 3
+  },
+  "und": {
+   "prompts": 4,
+   "before": 3,
+   "after": 3
+  },
+  "vi": {
+   "prompts": 8,
+   "before": 0,
+   "after": 0
+  },
+  "so": {
+   "prompts": 2,
+   "before": 0,
+   "after": 0
+  },
+  "pt": {
+   "prompts": 27,
+   "before": 20,
+   "after": 24
+  },
+  "af": {
+   "prompts": 2,
+   "before": 0,
+   "after": 0
+  },
+  "et": {
+   "prompts": 2,
+   "before": 0,
+   "after": 0
+  },
+  "fr": {
+   "prompts": 13,
+   "before": 6,
+   "after": 6
+  },
+  "ca": {
+   "prompts": 1,
+   "before": 0,
+   "after": 0
+  },
+  "da": {
+   "prompts": 2,
+   "before": 1,
+   "after": 1
+  },
+  "it": {
+   "prompts": 2,
+   "before": 0,
+   "after": 0
+  },
+  "hr": {
+   "prompts": 1,
+   "before": 0,
+   "after": 0
+  },
+  "no": {
+   "prompts": 4,
+   "before": 3,
+   "after": 3
+  },
+  "th": {
+   "prompts": 4,
+   "before": 1,
+   "after": 1
+  },
+  "sq": {
+   "prompts": 1,
+   "before": 1,
+   "after": 1
+  },
+  "de": {
+   "prompts": 1,
+   "before": 0,
+   "after": 0
+  },
+  "sl": {
+   "prompts": 1,
+   "before": 0,
+   "after": 0
+  },
+  "tl": {
+   "prompts": 1,
+   "before": 0,
+   "after": 0
+  },
+  "nl": {
+   "prompts": 1,
+   "before": 1,
+   "after": 1
+  },
+  "ro": {
+   "prompts": 1,
+   "before": 1,
+   "after": 1
+  }
+ },
+ "ownPrompts": {
+  "prompts": 512,
+  "before": 22,
+  "after": 24,
+  "note": "the owner's own Claude Code prompts, kept local; both new detections were requests"
+ },
+ "rows": [
+  {
+   "id": "019f8f70-4be6-78bc-8742-e6291d121b27",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8231-0bd8-7835-b65d-34ab230cb6a7",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa9d5-0559-74f5-8ac7-a499b03ac202",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f84f9-b1ec-71e3-8d26-d476e116cdbb",
+   "lang": "id",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9473-b1e1-743c-a2f8-c25d827d8c01",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f651f-0119-7535-ba82-87bbf0aa8377",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7569-4651-76cd-9a5c-dcba4920137c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6da4-9593-7830-ab66-81bfa4ec4c8c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fb2db-9e7f-779c-aa5e-22979c772eb2",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6b65-2dd6-79bf-824c-8ff19b275422",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8637-921b-71ba-9de4-5c5ab71a3eb6",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6bb5-7b10-7cd6-b7a4-35f6872253d2",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f80b1-fc79-7cad-968f-8d5bcb3f0b2a",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f635e-c877-78b0-b055-d9ce7ce0c4d9",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f833b-7edd-74fc-a0bc-069a509655e5",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019face2-b70a-7bd4-9f38-9a639e5cc781",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7b9d-4b34-7bc2-bf6d-955be6069636",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8c76-6f85-7409-bb6d-65c648c24b41",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f70f8-cec9-7503-af1f-c64e18cc1a24",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7b44-26f7-74f0-82d1-37c7c7fef312",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f719f-219a-714d-b562-760947120aba",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb737-f692-7af0-85c1-07865cca7d51",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f99ed-7a6a-7b30-9f20-543dddbb3f87",
+   "lang": "id",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9528-feaf-7d7a-94bc-b5584e1423c7",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7eee-b886-79ce-b087-c7b599c239f7",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7c26-fb3e-7bee-b0fc-27b2fb05356b",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f71a8-fc95-78df-8c5d-e58ab31e4bcf",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6b78-6f09-793f-b5c6-dd99a1f8750e",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7316-076d-7704-bf60-d9d144970c2c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019faca9-9bcf-765e-8d47-7302f94af529",
+   "lang": "id",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f69e5-05f0-7a33-84dd-ee19bea8e38a",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019facec-fe16-7c3b-98f0-ec6f808b4c64",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3fa6-ee78-7e51-964a-7bd28c370f18",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6f35-083f-7514-9615-12d3a3791331",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fac21-2849-7b67-8164-1a6de81ef03e",
+   "lang": "tr",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f722f-769a-7e16-b938-2ecf29b87bfc",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6a28-002a-7189-b935-9406594d5956",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019faac1-a15b-77f3-a2e7-72b66968e90c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb8d9-4ed5-7bd1-ad76-99afee8c5a9d",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f676f-895d-70d2-acec-0f0e3aecde48",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa833-aab9-73d6-879b-001a1d80d0f8",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f951a-8d13-70b0-990e-da713ae6e39f",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9548-b513-75c2-9ca9-297efa25b870",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f859d-85eb-7962-8b17-c55a60ee3df2",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f1e86-327c-7b67-b9bc-bc575efbeafe",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa478-52c8-7944-8cbe-8ba2ff29dc80",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6e1a-09f2-7413-b3ce-ad10cdb6971c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9a61-181a-70c5-8fc9-8da95dd10653",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8471-1e2f-7f51-8815-d8aac985487a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f581b-d715-70de-92ee-69eb52648bb5",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f28ec-3c20-7afd-a99a-0f08ee2c9290",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f57bf-004d-791e-b492-f889a6b2c5c3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f597c-ccc4-7c54-b63a-45117aae5313",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f1d44-6a55-770e-add6-20eef75dedab",
+   "lang": "tr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6772-b3ea-72f1-8e14-8b960fce769a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6969-76e1-73a7-a644-5b989ae3fb82",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f709b-93b6-7832-86bc-f91976fa3b22",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f57bb-81fa-72bf-91a8-b3efc8c55b0f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2675-1941-717a-ab3a-bc4adfa4ecaf",
+   "lang": "und",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8fc2-19ef-7e91-b09c-99bf16c15c58",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8e39-37c3-728b-af81-34af38f5d2fc",
+   "lang": "vi",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6859-7def-7619-b0a7-a44ba8294725",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f706c-5c13-7918-8778-6c0b8e34799e",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f2737-0ea7-7068-be25-f2f47dd41f8f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f9af6-5448-7e45-9754-c655734b6d7f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f56ac-0c5a-787b-b692-b2c0c902b4db",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa844-f98c-7c76-902c-707279862715",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6388-4f66-758a-80a9-27718bf7e571",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2cf6-14fb-71b5-9ebd-991fe9a10321",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f378b-f6f5-7e93-91ca-a1f3aa3dd8c8",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f88c1-0346-7ed9-981f-c18e22031bb8",
+   "lang": "so",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f83cc-e739-7a9c-92e9-76fca01b06e6",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6e6d-a2ed-76d1-bdce-4419e46f8e66",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa229-3c1b-7011-8454-540f90511f7e",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f23a2-7dc9-71a6-8e38-a80db22376c1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5551-54aa-7c93-b856-784f3d095220",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f951c-5b83-79c3-93ba-fa9019e61e92",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8c9e-092b-7259-a94b-1d0b74b24ff6",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb697-ac55-7d44-ac63-d837adf8faa7",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f307c-d3bf-7aad-9428-bb9bdecafd74",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f961f-7c91-7099-a8a9-8a87a643eca4",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6136-db57-75ed-a483-f994bf7a5829",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f82a3-6ba7-75db-a374-e57391834484",
+   "lang": "tr",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5d6a-2fd0-769c-88ed-df76725bb905",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4875-30f6-787b-80b2-a768d5a72909",
+   "lang": "en",
+   "before": [
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f90bd-099e-790e-8137-c3e91e018600",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f1eb5-bcaf-734d-93b9-01a4a71f681b",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6fd3-3f42-7983-bed6-99d78ef6ca79",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f97dd-9806-7957-b2a1-4db3868df3bf",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6b21-ce06-706b-a67f-b659ca741a12",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f239d-7936-73e5-a626-1c7afc8a0be1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f71e9-1e7f-7f19-8932-5de0a6bcfbd7",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8a0f-4847-7927-bee2-25fe3284364a",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f96a4-a20f-750d-80f7-dba2c173cc94",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb265-9ae6-787e-85d9-9aeaaf078b00",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6604-b3cc-7735-952a-e5cfdb5033b0",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9e02-26ac-7c29-bb70-bf9dc255cc49",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f78bd-3f79-7749-9f0a-8e23faa642e2",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5405-f1e2-74a4-a185-1e8958b78b92",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa0f4-cfbf-7b13-9012-5bb345056f0c",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f70a0-9379-73ff-8dd2-609a5957c216",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7449-726f-7934-b582-014e63752899",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f1e92-5a1f-7a79-a1cd-bd1b2fef22a4",
+   "lang": "af",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f1d96-ed0a-7481-8fef-5794afbb642d",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5cc3-130b-7d34-9ecd-5b1ac8db6067",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f4d3b-9f9e-710c-8775-ce7733f92e96",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fba28-6b8f-73ce-ac21-af73ff0624f7",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f913a-bd7d-79e7-8ab0-07ba8ca9fddf",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f1bfb-d171-7ac4-876b-5f264d0a2f5b",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f2420-527e-72bb-8b5c-d899e1f916df",
+   "lang": "et",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f4648-50e2-7132-98da-85184de6be7e",
+   "lang": "tr",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fab51-51af-723b-bfc8-ca370440ccd3",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f60ae-f1cf-7ec5-a22e-7547a680c997",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019faff2-0e7d-7b44-bc4a-2d4cca8c5b2b",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb6d9-a54a-725c-afbf-448598a09165",
+   "lang": "id",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f1cfe-dbd7-7c3b-81de-6627ce8bec55",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4d73-bb19-7350-b83f-a499200db3d1",
+   "lang": "tr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8df8-fc87-70e0-be8e-4bbf5d6e8a9f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f265f-ecf2-7f0c-9b4d-6c96abb3eed7",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7d47-4803-71eb-92bb-9fb217605d8d",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f4bee-2d23-78bb-bdef-2915375a15dd",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6674-4a65-7831-9c9d-fac552dd1218",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f70c7-eae5-796c-8428-bcdcd943ea53",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8212-5c12-7848-9ce9-2110c041fbb5",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f60b2-1a7e-7224-b9bd-44d76e3708aa",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fba00-9235-793d-8630-2fc23718d47b",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb947-5204-71db-86c5-2cb3a2967955",
+   "lang": "es",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fad0d-449e-7155-871f-68c31edd9689",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6833-69ab-7018-9217-fa303757cbc0",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f68b3-7c34-79d6-8214-a339d5cbd510",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f4768-5d43-72aa-bf6d-e10ffa6b94bb",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8475-7307-73ab-a575-f84618f24dcb",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f611e-ac7c-7a82-8440-c436631a76d3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7b0d-539b-7586-b4a6-b1bd61ccf5f5",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f27a0-8193-73d8-82a5-ac46a3670bc6",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f3ec8-3ec2-7ed7-bcc8-9a0887beb324",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa370-ce7f-70eb-8543-d94e70243cf6",
+   "lang": "fr",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f21d4-0e76-7cad-bf92-9fa2f2266208",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6c43-0447-7f60-84c4-22cb2a41dd1e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa548-9bb2-7cc9-b361-73a4d432e0ef",
+   "lang": "pt",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f3ca1-ccea-7f90-bd09-b3a39c0cf200",
+   "lang": "other-script",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f7cd4-2bef-7a13-b00d-facaa61324dc",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6f56-d1b4-756e-8d02-eec6ca18c8a0",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f4bc5-0ffc-7004-a007-837fc14a103f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f74a6-5604-7b40-90f9-20e1e4e6d08f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa1dd-92d1-7ae3-9cd3-e4bdc7c8e104",
+   "lang": "vi",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f4bb9-a335-7a28-b287-a9b6a466867e",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f45de-91b3-78fb-b125-ab51a39d8fd6",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa02c-170b-78a7-976e-6b29e3bdd135",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6114-3235-7c78-8b07-d3a8ef3bfcfd",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6bde-2996-7c55-8d73-19a0073dade9",
+   "lang": "es",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f526d-e6ae-715f-aec1-d506ff104691",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7046-14ae-7a2a-8858-e6f4721096f0",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f81de-19a7-7685-a53f-a49c79b03475",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7e00-b84d-7eb6-8915-b289ff5e8031",
+   "lang": "es",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3500-03c7-79e1-bdd6-1b848393de14",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fac44-993c-74b6-b458-3725bbf30b98",
+   "lang": "es",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5662-83c9-78c8-a852-f53769a6e094",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f831c-a144-75d4-8c4e-76f4021408dc",
+   "lang": "id",
+   "before": [
+    "code"
+   ],
+   "after": []
+  },
+  {
+   "id": "019f4688-3820-7795-872a-e11770fcb0bf",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb0cb-ca73-724b-aaae-9d6780af89a5",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5b75-303d-717b-abc5-99dd44b49bcd",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f68b8-dbd9-7a05-b2d1-0dd9ff180ea3",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f29dd-0db2-7f7f-8b31-e486294f7efa",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4bbd-7426-75c1-a30a-a05ea75e7269",
+   "lang": "vi",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f87fc-261d-7776-ba7d-b551589168b5",
+   "lang": "id",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb1d9-289e-7dfa-aae6-56f9a74150f8",
+   "lang": "pt",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f557a-ee41-7db4-bb8e-f97861687943",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f2238-8cac-7ca2-8a55-2e735a646448",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fae4b-2f87-7ce8-8b3a-e11a024db443",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7079-4eba-73b1-b788-cc4ac2fda36d",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa147-fe2b-7eab-abf8-c9b47b3005ec",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6131-4c75-7234-976b-8eb8e5a36133",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f316f-63ab-70ad-bd2c-e8315f07cf08",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa582-e6f5-727c-948e-b68cf28b7ebd",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2f17-3b91-7cbd-b643-407e8583e92c",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f675f-cc75-75fb-adc4-fa003221f0d8",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9d47-8382-70de-a6e7-62c83807423d",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f59a7-ea5e-7d75-b136-98e7529c3efa",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6cbc-c88c-7100-873d-df47244d26dd",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6df2-8b88-7a1b-9b77-b656cdbe778e",
+   "lang": "ca",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f3760-ab28-770b-b2f2-e49fc753c5c7",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f662e-c2e9-7d70-8115-915aa4fa1d00",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f27d0-0c43-789d-851e-2fc86c95dea1",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f836c-6c5e-7ea1-a8df-6a307fcb123a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f1fde-7d95-7b26-8c63-f0adf53f5914",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5221-a644-72ad-98e2-f08155326bba",
+   "lang": "en",
+   "before": [
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5254-a8a4-7830-8646-63dc8ec3f7f5",
+   "lang": "pt",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8747-44c3-7331-be50-b65a35906536",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f492d-2371-7e63-b6d6-cdbf85de4394",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f49d3-5c61-7405-b92e-cc1a8364382b",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f3528-16f9-7968-8e0b-76f807020fbb",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6d0f-7546-7914-b031-2656b32782cd",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6286-97de-7c5a-94e9-0d1a8f25682a",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa9ec-602e-77a7-aaca-1b007d9619c2",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019faa0d-5cd4-73ed-acb6-ffd613408214",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb859-ecb0-7356-b25d-60b5560e1546",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7f16-fb7c-749f-a572-7c99f16d7306",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8a30-59fb-762f-8181-51aa144d6896",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f1c10-f154-7855-bfab-85080b91914c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f75b0-ef32-7399-a210-3d4c9e77dbad",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f2423-cabb-7546-92c4-027b27a21793",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5a8b-d5b4-7394-923f-120fb45f9dd6",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa4eb-4c7b-76ec-87ab-9712a072f216",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5956-3f21-7a84-999d-f710319ac8d1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f4d53-1c7f-786f-9045-baddb7ade0dc",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6f19-a9ea-7c59-a142-fafada15ade5",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fabd1-8468-7dc2-8a10-fffb37d0f46a",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9f1c-0500-7700-aabc-e52156c0c079",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7a16-02c5-7863-be6b-a1e605c51a23",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8683-3d7d-7247-a789-52eaa2ca01ac",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb9b6-3366-7048-a759-85f008e3e3de",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb680-5c9d-7170-8696-76fb95c2a015",
+   "lang": "es",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8e36-72e6-7141-96ab-97437045093c",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb98f-c42e-7823-90bf-66bfe482e9d1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa2e0-e4ff-74f4-bf91-b9e499f90684",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f4b57-9301-72af-bf2d-190e9f417788",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8f3b-5dda-7a29-a994-782fb671e3de",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb94b-d303-775e-93f3-9ab1e87556da",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f2b8f-b72e-79cb-a928-10e4e459574c",
+   "lang": "other-script",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f7518-3bc2-7b7a-9101-58f46c114d5e",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7fe9-8627-7e42-bbcc-d060ecb8e4b1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7801-348c-7aba-9e46-c0f1e0347c9e",
+   "lang": "fr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f21a3-a2b7-7bfe-9e68-74ef3b48def3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7b3b-d495-7617-821d-77bf40fc9cc4",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5751-0caf-721a-a4ed-de9b51d2e1ad",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f2bd3-500b-723c-ad17-54155d5f9430",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f94cc-f2d9-78b5-9c39-f378fe8da62e",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f985c-6f6a-7659-8a9c-d12cb4b2f707",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9039-e404-745b-99d3-17a7209dea64",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb517-1cae-72a9-af4b-18f17a31a19a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5b5c-25a4-7ad3-a6e5-c71637306f1e",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa000-52cd-762b-a549-45cf7afe5ab0",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa40c-0d86-735e-af9c-44c3ac9d01f1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa4e9-dad2-767c-86bf-f36a3eee7f3f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7c13-0183-7885-b54f-e03742a99bed",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f950e-fe2a-7a4d-8040-773135347db5",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7c1e-b7a2-7e36-a247-ace9260ab3c4",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fafbf-25ac-7377-a80f-81c16369edd4",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f8047-ff89-7487-b6ef-9d3c1c01c1e5",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f8fcf-c572-79db-a65a-36e42e7f96a4",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6ef2-70f3-78a4-baf0-47424641b93e",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f55b2-ac34-7c49-9e75-79f336ea27a1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5a1f-562a-7c55-8bb7-8e9cbdfae12d",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f687b-1cee-73a5-9ca2-060f2b671d30",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f2482-d99d-79b6-a058-5e02517ed3e0",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7ff5-4ad6-7b06-b86b-e10d6966d1be",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f77db-f8da-7137-9ad2-839e157e69fd",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6231-00d9-73d8-a724-d8f54f0892ea",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f83e9-0af4-7058-9ce4-51718ebf0e04",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f99cc-e044-7e64-b1c9-bdde8be514cc",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9481-0eeb-7a90-a591-ebf26dc36f34",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f99ec-d208-728f-a5fc-80697a4d2d0e",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f95fc-dbc1-7f66-815f-e4aa5bd5e2c2",
+   "lang": "tr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8130-d7c5-7a00-9fc8-eae03492c384",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb7cd-fadf-7532-89a9-24e3ca2438ec",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f9012-07e1-78e6-a173-981d781421bc",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6abe-c899-7b36-afed-5a9979042dd9",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f3048-aaea-7291-b2d5-6acda94750b4",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019faa88-28d7-7b8b-adb1-0056dad2707e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6e18-2dd8-7ece-b2e1-020945bd870e",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f613f-6711-76a2-a60b-2949cf19707e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6813-9da1-74a3-b586-4b97fa71759f",
+   "lang": "pt",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f921d-09df-7131-9255-af57fa62e4e7",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f73dd-e4bc-74a7-8b79-09d105bfb2d3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f655a-d337-7b60-977a-cf8bdcd165d3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019faea9-8e39-79f3-8269-ecd629a61e7f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f835a-5b6b-7c1a-bdce-ee1365a79fd5",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9381-1666-780e-af8c-f9312d9f8092",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6b8f-8a8d-7baa-a89c-503868caf24a",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f69c5-8f52-7777-8194-152c017976f1",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa156-b4b2-76be-b075-c60fbeaa0161",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6fed-135f-7a64-891a-07e284529192",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fba18-f38e-7be9-b012-ac542224e5c4",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6037-eedd-72c2-931c-c83516108a90",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6ed0-73d8-7701-9393-b98c403f7c48",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb34d-9f81-759a-b6c0-def6753e5411",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb748-59da-7064-b715-b162ddcc927b",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8596-51d7-7786-82d5-5e59aa670cc5",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f73b7-57db-7e0d-8e5f-6725cb26a98d",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb690-85a3-7dbf-b9a8-40474a050385",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019faac1-c68c-7fa0-a881-a4cfb74a482d",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f2d9d-1fe2-7fae-9f13-fff3714f312d",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa9b5-72f8-7aac-b41a-23eee898ab6e",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa34b-c1bf-7ede-a9f1-d0274a903b2c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f97d1-cb67-750f-bf8a-40ac512447b7",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7d1a-58d0-7b87-8872-ebe23ad659a0",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7ee6-4d48-7cc7-8952-3f4c39c4e899",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f2b19-b8cf-7fe3-9389-86e0d2d84439",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f73e0-18d6-73ee-9122-4e4c0e8953c0",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f3f1a-a0fe-761c-8b4f-c7cbeadf62de",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8c52-fb22-7422-b4e8-a3a4722ba1a6",
+   "lang": "fr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8f38-cf42-7e8a-99d6-d017d4c73b57",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6852-e6ea-7324-8518-db4990a24e88",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019faee0-ab32-7596-9f05-555e59e558be",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f5169-60c7-75eb-ab06-413e0cb1550e",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa5c1-e7d0-72f4-864d-033667f7f86a",
+   "lang": "pt",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4f0d-c9db-71dd-89bd-7d53077abb0d",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f293a-4005-711a-bcaf-94b7d0d65834",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f67b6-904b-7815-bf0b-3c503d5e812f",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7922-b1c0-7dc4-85d9-5303b4ad8d30",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9521-f657-7f24-8420-d032a98683f6",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa74d-fc0f-7bd9-8970-1bb92ff8147b",
+   "lang": "vi",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f57a9-9638-720b-91c3-5106a6054008",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f65ec-15c6-779c-9aea-f939241808ed",
+   "lang": "id",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f5c9d-ca5b-7050-845a-9a8172cac8d6",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6e27-7491-7ad5-93a1-6d374ea14d2a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f8162-ddfa-7f63-8367-6382fabf9eb1",
+   "lang": "et",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6fd9-700a-7c12-a459-cf526090a9e5",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f46cb-de9c-78d2-b6d7-e27a120f6c66",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6f2a-c374-7de0-af56-0612115d1430",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f278e-3f80-7d1b-9e92-4325a701c358",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7990-4a5b-70fa-ac94-acafdcfac7d3",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb6b1-ad30-75cd-8c9a-036544ffba3b",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8e75-7a20-7be2-8220-142f4cd822fd",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7d6f-77dc-75fb-8e9e-bea498fa2217",
+   "lang": "so",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f50fc-c822-75bc-94b3-ee53e68e8572",
+   "lang": "tr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f69f9-df6e-7bfd-bc37-f4fc111255f9",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f69de-6526-77a7-97d2-4a5d41af4963",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f2438-8fda-70ba-a3ec-9e4533582e43",
+   "lang": "en",
+   "before": [
+    "prose"
+   ],
+   "after": [
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6a90-2171-798d-b69d-9b603bc1d900",
+   "lang": "pt",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7bee-a020-7cec-ab77-9a70284871c1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f5a6f-673a-70d7-8b4e-e442b3bfa143",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f3ba0-69bd-705a-b1b6-4786892152d6",
+   "lang": "da",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6f29-2c6e-7230-ba57-c6a35cb50442",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6b35-1891-7db9-a3f8-c655444e42ae",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f3e9a-a9a0-7b8d-b991-b2c4a794af3c",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f97be-05ff-7312-ae81-5150a4ffece6",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f56c6-f99e-7838-b4ad-bbeb7dbf43fa",
+   "lang": "pt",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb4d1-bb5c-7488-919b-3b6a311274c3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f47e1-a531-7dcb-83bc-54912c7524ed",
+   "lang": "id",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f5541-ac88-72ce-97cc-a5e65ef2827c",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6f5b-c0bc-7886-8c05-b685225e109f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f2d2c-8b17-7187-909a-20ba4ca1ff68",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6bbe-4924-707c-881b-2de8e9ed0517",
+   "lang": "fr",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6e10-c742-7bc7-8581-f3d1a8ab1db1",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f687a-d14f-75e6-8c1a-5a752517abe9",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7ed3-8766-709e-94c9-06e85caf493b",
+   "lang": "fr",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2875-fa8d-7b57-a368-6fbc6015f450",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f2bd4-14be-755e-a107-1641967c76f4",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3306-3ce9-7042-839e-3ded3e693395",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9a98-0756-7080-97bf-9136ad05fd1e",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6493-3632-7a92-8e07-d52e55ac7d9f",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f44c4-b5e7-78d5-96cb-8d514c8acd13",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f52da-f3b0-7987-bb6c-5f54a7f9d00c",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6e07-b1e4-7b9f-a406-b20cabe0dcd7",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9d55-aae1-73d5-b72f-0a4fd3c96d4e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4f08-33c7-79fe-b154-ffb2ab18d539",
+   "lang": "pt",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f4adf-afc9-7807-82a1-daccae8a1c12",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f627d-b511-76b9-abb4-0c432a9de388",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f2e5c-1264-7da5-a229-5ee04fbef49f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa873-7c7b-7263-84c8-de19548139f7",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fafba-ec21-7978-84bc-8a65e6488cfb",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2309-ba1a-734a-b762-afba904eb8a0",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f1ec7-0af9-71e1-be20-bd15f18b5b01",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa155-6001-7225-967e-c52d6ff52d21",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f62a4-ec8c-7463-9543-5debb3161298",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8fdc-e785-7dd4-8740-1b40a9b1f9fd",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa3bf-34d9-7a94-a4fb-3d9098721347",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7021-b173-72b7-9d81-14c24506779f",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5169-21cc-7d94-8697-11bda1f7b744",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f68ed-17b5-7d93-b12a-0087cc9c70d6",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb71f-54aa-7351-a4e0-b4527f62b37c",
+   "lang": "en",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f2c4d-801e-79b8-a8c5-ecbf96d0aeab",
+   "lang": "it",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6c6a-598a-76e9-b8ea-91fed07ff964",
+   "lang": "pt",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f23c0-6fc1-7fed-815c-52211f4cacab",
+   "lang": "en",
+   "before": [
+    "prose"
+   ],
+   "after": [
+    "prose"
+   ]
+  },
+  {
+   "id": "019f798a-2e4f-7626-988b-3a5d178d5f43",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa109-b432-7114-8686-24438a331509",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5bbc-c53a-7821-8109-7299a2c59d46",
+   "lang": "und",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9443-8d81-7a4a-933f-f026a6726c9f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6f36-8dc6-76ba-af3b-8e85e5bb0cb8",
+   "lang": "fr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f41c6-4d90-7563-85cc-b8382e339072",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019faa4e-44d7-77a5-ae33-2439c5659e9e",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f23a0-52fd-723d-8df6-ebe43c04d66f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3604-0e02-7c9d-9a59-c742d9f95391",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7e62-0011-752b-bbea-11ca289ea180",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5f73-6070-712b-82ec-f59869803631",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5a2b-f594-7465-94c8-6e3e183dc109",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f48c3-1137-7440-9a32-b58f95de9e77",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5221-b14d-7302-ba93-50811307f57e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8e30-52d6-7ddc-98ab-618d70646c5f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8f36-76f5-7a80-8e44-a0c2abdc825b",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7e8b-99bb-79c6-b418-49ad456781d3",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9586-bf9b-7d0b-9689-7b5f575865f7",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f66b2-e593-7b16-a7fc-0e71094a2c75",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7c34-788d-7981-8a14-d5bd0077b9c2",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f240c-c0d4-7ef1-84ba-59ce47d79c72",
+   "lang": "hr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb22e-7c82-7e45-98fd-6295507bed5c",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f70af-9278-7381-8136-3979f86de64a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f2e03-31db-7e90-826a-b75f36344779",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8434-fc78-73b8-8cec-590f1be501ab",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb6d2-a4e5-787c-8e81-0c5c471bdc49",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fac59-5ba2-7b00-8fa1-f9a63c3e1412",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f425a-2dfb-7a9a-a240-55e5615130ca",
+   "lang": "vi",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f3b9b-12f0-7d5e-946c-b0dc8e174460",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7571-fcdc-7453-a4a6-0859c8b743c5",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2cba-2e93-7805-ac6e-86174c1d88b5",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f375b-1353-740c-90b2-19396b299e90",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fade7-e3d1-70fd-afef-0bf32cb60d79",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f237e-06df-7cf6-8f81-5cbf0d80d2ea",
+   "lang": "fr",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f3bc0-ac3c-7ab8-8805-e7a4c742d6dc",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f364a-b546-7234-9619-d2e14d555240",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8987-3bd1-7a25-95e2-a98f8c6f3c99",
+   "lang": "fr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6659-92f4-7ea4-932c-7d1c7fb4e1bf",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f36b6-df66-763e-9a86-84d6976abbfe",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f89aa-ebd9-74bd-a7aa-6ae24e706f4b",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7f19-a305-7228-b092-635734ae6d09",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f5620-ac47-781c-a84a-e3f541286f04",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9422-1f70-78e1-91a8-cb47fb2b4cf8",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb730-f524-786a-aef4-a72d2b6269f7",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6159-9bf8-767b-acc1-0670a4a66d02",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7d17-361f-76e1-bf57-e59083e43045",
+   "lang": "en",
+   "before": [
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa5b3-2460-74fb-a0dc-1c5225a5a2ad",
+   "lang": "no",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f45a9-72c2-73b1-af96-109bb2f1572f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7169-11b2-77a9-90d4-86f6bfbed210",
+   "lang": "th",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8641-33cb-7388-b3f8-94595eb459a2",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8fba-4346-7717-9113-fe8af1e3b414",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f23d1-ba03-74f5-806d-0e24e42827fe",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9bad-8539-7613-8b12-e3ec11944f64",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f2391-a1b4-77bf-b46b-fcb19243a0c6",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fae99-b3d5-750a-843d-7146b721ff5b",
+   "lang": "fr",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7259-307c-7873-b863-11a18e8bcc81",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f78d5-2062-7f82-b530-f03a7d802f70",
+   "lang": "no",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8abb-6769-7a19-9050-c11d11c6ee04",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6d95-849a-7806-9593-7fc94ab1ca7e",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f94a9-f062-711f-ba92-d79862eacef7",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fba28-931a-7f40-9e85-f63d33ba5c91",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5497-59e1-7869-aadd-4948e3b5ccec",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f3680-4a9f-7740-bdbc-eedfd9579689",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8da1-7049-7577-97e9-143d4acaf29e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5fef-8726-749e-8fe7-d4246eeb7e5b",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f9b59-9ab6-7a43-8815-cabce0fc9e7a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8739-3955-730a-b41e-1bb351f99a63",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f65a9-aa78-7343-a9ef-615d7ce889cd",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8cae-81a9-7684-abea-4f5b9cc104e1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f3b16-7311-7d30-924e-070b55b42e63",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2356-7c91-7f0e-a496-98f61b83a90a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6689-c828-7069-baa1-efef6f6233cc",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7d5c-86ca-71b8-a8a1-f77b187fb158",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6582-47ae-7890-bcfe-846d2a6745e0",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f671a-8a9a-7305-a712-85e5679e959d",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f810d-94ea-7868-b7f7-cd9bbe78f4eb",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f754a-0e8f-76b1-93f6-a30b3a91f01f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f528b-da7b-7b31-ad0a-d76923b00518",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f1cf5-8393-7cfc-91d6-9a435ccd42ce",
+   "lang": "sq",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f2162-ba1e-7f70-903e-525e863e21ff",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f80dd-bcba-7035-aaed-ad68fdbb6aaa",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6af8-9c42-776c-acc7-75f595eddd30",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f61bc-306c-7c5f-a6ef-ed6f58c99590",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5c67-e887-711e-b50a-0d988fa7aac0",
+   "lang": "de",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8057-4661-7288-b5dc-be47b1488d75",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f30da-4968-70ad-a858-71c45e879d4d",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f216b-108b-772f-aca7-73ea93254221",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb24c-8cf0-7b6a-a6a2-c9231ee82648",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f49be-612b-747a-872e-66235000eae6",
+   "lang": "other-script",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f8047-32b6-7511-ad7f-0f36d378d73f",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f92a4-2227-7e60-972b-6485167a649d",
+   "lang": "af",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f4267-8804-7899-9af4-4b19a365e7b2",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8e94-1075-7b4b-82cd-612553457d4a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9703-1731-7ccc-aa18-5707bd11fef9",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6615-9f25-7cf6-a222-faa34264ef23",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9c13-5207-7592-b0be-ccfa03947b1e",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8114-a67b-77c1-b8c6-ab85da6bafc7",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fb725-4d21-7daa-b09d-9150d4a483ea",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f755a-d254-7462-8f57-8a863416b42c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb3ba-da50-710c-914d-a966b880fdd3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fac85-a5cc-76ae-991d-e5556af022a5",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4d42-fc32-76dd-99b4-93f32aec08bf",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fb36c-833f-7e5d-b7b5-b2fb2e629001",
+   "lang": "th",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f710a-3913-7240-973b-e461d9246c24",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa31f-c863-74de-9a18-359606d01c5c",
+   "lang": "fr",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb326-5f6e-73f4-b23e-4671140888d5",
+   "lang": "sl",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa7bc-547b-765d-9b34-7af99a721fc2",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f716f-2476-7535-b353-52f66cacbda5",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019faab3-9694-7e99-890c-1b70fb56a540",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7fc1-5b4b-7f3c-99f6-19e7a789d25b",
+   "lang": "es",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f903a-57f6-78c9-9f51-73a816452e1a",
+   "lang": "tl",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f3cc9-c414-7aae-b0e6-d20848b3311e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f47a4-f962-7de4-8d14-ba6912e12f4b",
+   "lang": "tr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa143-bbe9-7e0e-b2dd-10a813ad4b94",
+   "lang": "vi",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f35e1-6555-7a3e-a93d-866cfbe5492f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f905c-1c86-7cd2-b2d0-caf9d06fae81",
+   "lang": "other-script",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019fac0b-83ea-76ef-b79b-95f77107595a",
+   "lang": "und",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f4bf3-cce3-7575-ae96-27090197c0ba",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9aa0-5965-7a86-90e7-3910ef499ef6",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f82eb-f3d4-76f1-9865-5fc4a464ca03",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6887-4db6-7120-a555-5ebd2d1cefc3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9b24-5b6d-7e56-bfbd-68f2cadcd616",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8c78-1a2c-757c-bf89-61f120919b01",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f71bf-2a13-76b9-8d56-bb8f15a7b5d4",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7e65-a432-70f1-8d01-adf2a3f0c572",
+   "lang": "id",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f8e66-504f-72f0-b97b-7372573d3847",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9c0e-7c59-702d-b8ea-72db022f9262",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb8f5-aecb-70b8-a107-56f269550f5c",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9f11-b6d2-79cd-885e-2af91bb0911a",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7db2-10e9-7988-968d-0b25ec885bc0",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4dc2-5791-78aa-8606-08efbe0877a7",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8f64-d55a-73af-80c8-b6563159bb06",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5dac-c387-7668-81a9-ea823db58e60",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f952f-c965-76d7-86dd-2099032b5804",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f1bb7-593e-72c6-82d9-ef40f365d9b5",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fba33-9059-7264-88d7-4da9013dc8b6",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb72c-3e3a-7a12-994f-16a38b80e564",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f2e98-d6ac-7e2a-8e94-a9d1f524508b",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7a5e-1daa-7914-905a-ab5dce4dc0b8",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f28bd-7b0d-7030-a41b-e8c1822c2e00",
+   "lang": "other-script",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f67f4-342a-78e3-8f34-1e1f07b476bc",
+   "lang": "es",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb142-db20-7ea5-b560-d155fde85337",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f475e-1630-7d5d-967c-09dcc1041809",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6023-abc3-7cfa-b1d9-ed3f5126c0d4",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9290-72a6-7f15-af64-b634d2fea8c6",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb142-2164-756f-8cb4-c500a7512846",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6c1a-d167-745a-94ae-57a5e756b645",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3f7a-ecbe-7da3-9f1b-d81801628438",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f706d-7a1d-78bf-b18e-5af9b2fc567b",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7983-9557-7187-b1f9-eea566ff5250",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8e38-bbc7-7be0-a82b-c3516856e8b0",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fad40-d2d5-7853-99ce-9083b2192bf1",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f6d54-0818-767e-aa30-91adc6bb0ebf",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5aff-1ad8-7da5-bf90-a35b9e1952b4",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2fb7-c30e-76d6-9f01-9775336c3218",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f5050-26a5-784b-8965-5a337ad36d92",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7e0b-c1aa-7d31-9481-ae62e60fbfea",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6459-f7d2-7c1b-a2e9-9a942ed74944",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f661c-704f-7cf3-8cd2-37ca32825d26",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb904-d7fb-713e-94e1-c9319d1b37ed",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f897c-eb2e-7f87-bede-67779e8e856a",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4133-0727-7340-99d8-9463049217da",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f70e2-699e-755c-a969-0c4af5ba25ed",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f92ea-6bdb-7a4e-9936-1beafcfd4f1e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6f2b-c5a5-7351-8da3-8d69e9d4dacc",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f60f5-835e-7958-8304-15ed81b7b9ca",
+   "lang": "vi",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f5df2-e4c2-7cf2-bde8-fc23ee507d40",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f68e0-4c1d-7223-bef2-60230d74534f",
+   "lang": "pt",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7aa8-9013-7cab-8739-87ccda658ac7",
+   "lang": "pt",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2268-6273-7cd6-a3fb-4ad51c142e75",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa877-ca6b-7d80-b888-b33714cfe402",
+   "lang": "nl",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5b46-df25-7567-bf7b-7cd95f522833",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2ad6-5ada-739d-9e09-cf12bc426c2d",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f953c-3b7a-7fa7-b488-6fba43589e25",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb733-386f-794b-876c-f8f299afde6d",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa35c-4680-771c-8e3b-b470da45151d",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f66f6-7b40-7dd3-8677-6b1634358504",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb76b-fbf8-7c1f-a502-200a63f90a47",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f4783-b425-7c64-8168-7ffc2389e774",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3cea-d09e-7bb2-b658-944c76dff547",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa749-7474-789f-8d08-edc91092f6f7",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4ccd-723b-7049-b65c-56ae8fa4cc63",
+   "lang": "no",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6998-ae07-7405-bdc5-508070de9ca2",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9d3a-7075-78f2-ac1d-e44cd326c507",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7d27-61cb-736e-84d1-61c1a0e55876",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f689f-924a-71b7-96ba-972eb075f0ca",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f75be-c99e-7741-9bdc-25c47997414d",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9b2b-cf0f-7793-8b80-7f048fee0837",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8465-50b6-7080-a101-8fbee3ce2a40",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fab46-45e8-7081-a7aa-8b12e6e9eae6",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f73d4-6d0d-7497-8fce-237e3782c8eb",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f81a1-47b5-7b2c-8349-a2132c1d944f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f67fd-a2c0-780b-a8e8-a1bcaf874dc4",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f78ed-b426-7b15-a2a9-bffb1c0e94f2",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f502b-1437-79cf-8c94-18f22b8874d0",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6857-7617-7e21-8ebb-7885a530c1ce",
+   "lang": "vi",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb94d-dfa9-703c-ac13-bd930805500e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa2bb-d267-7e3a-9980-496edbe918e3",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8d4e-50ac-7f73-9244-0945ac54cb09",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa532-9fc3-7530-95df-d4082e466c20",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8341-1264-7c4a-b403-9eb3c2e626c9",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9f9f-c489-7205-9802-3a3caff59180",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f69f3-aea7-7190-b868-f3de05e747f0",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4ff4-6c58-748c-83cc-937cf00564b0",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5bdb-cf0f-70fa-8c62-cd75de73f1bf",
+   "lang": "no",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3a18-d765-70c1-9688-5ac2d1085f42",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f83c9-3201-7bd1-954f-eb38e9256ae8",
+   "lang": "und",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f86d1-24bc-721e-a334-9527aaddf4e3",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2700-26ee-7a0f-ab15-182a512f2ff9",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8173-ad02-7b47-941c-bdb197462b56",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f53b9-8a67-75da-a208-88e5c92601bd",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7128-f75f-75ed-b602-994290eb7563",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fae37-2d6a-792c-b7cf-eba00d8b16d9",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f1f79-605c-74f1-8929-059efd3f425c",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f31c9-6bd3-7696-894c-b8d501b39bed",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f38e3-821f-7f36-97d5-e29a7ca61886",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5625-ed9f-7063-9967-dce30a8f6ef7",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f685f-4d8b-78fa-a5b3-7cb6dd97ee18",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6105-c92b-7768-a15f-bfc63f2ad851",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f38b8-e9e8-72a4-90c1-c7d2945d062b",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9b53-2ebe-77a8-9088-904324a28314",
+   "lang": "es",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fb5b7-2262-714b-9053-cd503a64149f",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2789-31ca-7985-8541-0956e82ff4d8",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5fe0-5279-7624-8e3a-f9d44bdc5ba6",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fb2d4-15cb-7beb-a5d0-16926079a289",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f322b-5f1f-79d4-b200-d923e2792ba2",
+   "lang": "fr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f715d-2654-71df-bb2b-ed1c504cec52",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f929a-ab88-7bbb-b664-f4ddf216296a",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6e59-7084-7a81-96b0-341f64639c39",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fb825-4832-7791-b6ee-2461f0b1b529",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f69a9-cfda-74ce-878c-8c1eb5f2c090",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6ae6-79cc-70cb-bcfd-6a3c1c127fc0",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6873-2084-7fe3-a831-ee1e1bb12efa",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa240-e384-71a7-b6a7-5169dd481193",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa520-1d67-7ae3-8b07-b184a6dd24ff",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6659-dd6e-7227-84f9-f945d05d919d",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f75bc-f63a-7c1d-991c-a26d923422e5",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6924-1756-7d5f-ab47-eece9d14435b",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6ea9-a662-7639-ac6e-db00a6fc985a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fadef-e045-7d67-9fef-5b1aae91e038",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7ffe-5608-7d0f-b583-fe629313c227",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8c7b-40bf-7573-b7db-71cbfadd169f",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb9a7-b34f-756b-a9f9-50cb7262f781",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f273c-bf62-722b-a31a-63d490d6f497",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f5c0a-c08d-7a64-9e2a-2fe66c6c89ec",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f2740-0c0f-7f8c-91a3-642105c80230",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f5d38-131d-768f-805a-d04144328f99",
+   "lang": "ro",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5ec7-8274-7bef-950b-cd12bf31cfda",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f426d-56b8-712c-a66f-2142e9409474",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb154-7fbc-7efa-90c7-1894d188ea32",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f8355-6826-749d-b6b8-ade96550a629",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa2a8-5426-728d-9bd5-83e57824d4cd",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f292f-acbc-7be9-9588-15f6021367aa",
+   "lang": "tr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f5d06-4ae4-7890-8585-77d4c36bb9af",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7960-f1c4-7eec-91ae-b4b47caf907e",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6a7a-52d3-7ecd-8d68-bb5004a37670",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f465c-6f83-7f67-9f42-9ef3fd1302e3",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa88d-aa86-754e-9e1c-b080336418ac",
+   "lang": "id",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f9d68-c474-7c81-a925-94d58912eab1",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f5561-7375-751c-aa7e-c045a8553839",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f4d2b-4d27-70ef-b11f-1045022e288a",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f21e2-1668-720b-befd-2a6051239902",
+   "lang": "tr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fa6cb-31a6-7183-96c1-717a47e0c3be",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb157-1a5a-7cd1-a05f-ae06cb1f6a0f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6abb-a923-7d49-a8df-217ee4b0bc7f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fb150-4536-765b-832b-c4fe9cbe251e",
+   "lang": "id",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb237-bf51-7f31-81db-a15cb61776f0",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8647-6cbe-7451-a3ac-377639b1ce11",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8b05-aa26-764c-ab00-88704b41c507",
+   "lang": "th",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f644a-4cf9-7de2-b167-98485a7b08a0",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb818-47d5-7b54-aaaf-3883c34e48d1",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6027-4537-70be-b3f0-bf5c50a136f8",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6557-9c21-7013-912c-64f5d2c5b6e4",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9487-25ef-748f-bf6b-ce3ad9b91ab9",
+   "lang": "fr",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f5066-4456-7792-a9bb-06a25c89a222",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa44d-871d-7ab9-93f3-d8632d2df8f3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f7e2b-17f7-7224-98d7-cb165aff46e4",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fac9c-e09e-7fe2-9df7-f0bbb2e4b1d3",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f901b-acb1-7bb6-bacb-8b9359b0b273",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2db0-46b5-79c1-aa36-2833581970d2",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7582-d07e-7d4f-8761-527cc83ffd81",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6091-7ca8-7dd0-872d-3921343e410a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f525b-3755-7173-8bea-28edc87de816",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fb431-b25b-7a6d-82b2-d58b524c9eae",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f95c6-0e1d-7db2-9602-614e4238d84d",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9511-9774-711a-968a-be278fe133c8",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f92cd-a876-7f20-b53b-f63d819d7520",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019fb666-64a8-790b-9854-31bb2a6186ca",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f35a5-dd49-74e2-8d72-308fab7ca218",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8c9c-18bf-7802-83f8-ac6d6a2b583c",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f6786-0e97-7394-a59d-e6df31cd6ae5",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f99fa-71f1-7ae8-9b2d-1276657c9d45",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa2b3-e2bc-7245-b17a-f10aaa35e062",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f75b5-3532-7fa3-8cf7-ba1456277bd1",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8dc7-ba71-7c51-af89-3bdcef487386",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f99f2-9d34-7bf9-821a-06cfa1aa7bb6",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f60fb-7bea-71ae-8861-a269ad476463",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f97c7-5081-73a5-af9a-c3c5bbc1f419",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9db5-ea46-73a2-8af5-02941fbe4b6b",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7a42-0d42-7772-bc67-63221c1369c8",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fb908-41a6-7e50-a8ed-54f17bab2667",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4b9a-bc88-7edb-9b84-338454194af0",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f722d-3be5-7fbf-a6af-f9e4796f38d0",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6a7d-a536-72c0-bc73-8ade23f3f488",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6094-0862-7ed8-8708-754aa4a43ffc",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7965-a0d7-76be-8edd-9279c1753da8",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f92b0-8293-7d51-8a5a-1a6d07e7dcae",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f840c-c50b-79da-914d-8abb4b015b06",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9736-2549-70a1-a7f5-ba083c99751f",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f95b2-153f-7f84-9c56-132a1298768d",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb384-dd01-75bf-803d-359820a69f65",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6f61-6b45-76a0-a7cb-1af343eaf031",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8541-e8bf-7b04-8996-c418716aabdb",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6903-6d23-7a1e-a346-234acb747395",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f72ad-9583-70a3-acc1-604b7c2fdce8",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f78f5-d140-75fc-bb0a-baec2280d0d8",
+   "lang": "th",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7d7e-3bb8-7344-b4ab-1849f954e4e0",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6729-b20a-793e-bfb0-c743515f4093",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f5859-c50f-7ee9-8e4a-d81474d83ca7",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f7c39-fd3a-781d-b730-5f345288688a",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f699c-df5f-7a47-8aa0-9f1d2a5f6efd",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f44ab-21f6-777b-b94e-a25d5d51c3cc",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8283-159a-7c6c-9414-5b08b2811bfb",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6b35-f990-7a4f-9867-5c56bd818b01",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019faebc-187c-79df-a066-a8d04f857201",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8749-27d2-7e1e-a5aa-7f53fe0df07d",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa03c-a54d-7e17-bfed-f948eee35b2d",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f86b8-67fc-762c-ac18-1da67d328675",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f9edb-fe55-7954-942e-ec7d5a6379e4",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8c56-2f76-7eaf-aaab-9c485ccbb29e",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f6787-7a0d-7802-8d04-9dbe476b0101",
+   "lang": "other-script",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fa001-65f7-71eb-bbea-873636925829",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb77e-2add-7245-83fe-e2fe3fa30e62",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6f9d-3bde-7fdf-b6e9-46cff3a785d7",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6521-4959-7e51-b760-83c26d588b38",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f5697-9d19-793f-b81f-5ca499d22046",
+   "lang": "en",
+   "before": [
+    "ui",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019f8232-20e1-7ce7-b87e-10ed75bb685e",
+   "lang": "es",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb06e-81f6-711e-b9b0-b4161219103a",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6e6f-7a1c-7e80-ad48-6228b01232fc",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb2fc-3dc2-71b0-b9be-f9145e111300",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2430-d6e7-7223-8b57-b0c5f3fb668d",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2441-e570-735c-854c-fd6951f9a5ff",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb1a1-5154-7c57-85c6-04570be097e5",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4cc1-d74a-7699-ba97-7dc304978caa",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f1eb3-c403-7676-8955-24f19b034a1a",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f834f-a05b-74bf-b73c-6ab0333ea682",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f95e0-f299-74a3-842c-5d1a6137dfd3",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019f2790-4af4-75e1-bc10-0fa404659e2c",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7ed6-3d3e-71ea-a161-52150a9afc04",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fab3d-eb39-7f91-81fa-73f0f62421a5",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019faac4-dbf7-7bf8-b5f3-d7e8179d4224",
+   "lang": "en",
+   "before": [
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f7409-2bde-7b46-a82d-4a05f1bbe8a0",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f2bf2-9de1-7025-8de4-fd0a91cd22df",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f808f-9669-7fab-9b48-13b840c70873",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2f2d-8300-7ddb-8df6-c80f801cb452",
+   "lang": "pt",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f4ac7-0241-770d-90bc-327c0738a0d3",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3eeb-7dbf-79d5-b7cb-72f828e647b8",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f757a-57d6-7f4a-bdb3-a686342f5185",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f7b27-3e5a-780f-a6cd-3d96298ca499",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8917-cc33-75ce-be60-fa717fc1f509",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa68a-3c6a-741d-a0fc-3b3194507708",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f84fc-1dd1-70b0-be19-abaeb9d73565",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f2fa3-f6db-7194-b12d-6897fcd7b5c9",
+   "lang": "pt",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f3469-5ac3-791c-8f9f-a9ec31767e92",
+   "lang": "en",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "ui",
+    "code"
+   ]
+  },
+  {
+   "id": "019fa837-b683-7cd6-8ae5-8686ff27a2d4",
+   "lang": "en",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f9d3f-67a1-706b-9a31-118471038890",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f8d5c-8cae-7d05-8f9e-7e0db780c87e",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f8de1-0013-73d5-9fdf-d65bb06e26d6",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fa3cd-9c77-79f0-b89f-2cff02785ff0",
+   "lang": "en",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f97c8-c935-7a3d-b57c-3216a1604978",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4549-5e65-763b-a5b0-740e371c5422",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f216e-1ebf-7623-8429-e84a8eb0b028",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb7e9-9b65-7a1c-b8a7-2ffdb19e1ba3",
+   "lang": "id",
+   "before": [
+    "ui",
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019f4656-52bd-76dd-9f7b-d1eaed511f0d",
+   "lang": "en",
+   "before": [
+    "prose"
+   ],
+   "after": [
+    "ui",
+    "prose"
+   ]
+  },
+  {
+   "id": "019fabd4-253e-7b78-93ab-fcf562dc7ca0",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb44a-0c61-73e7-a5fa-7dc91415421f",
+   "lang": "da",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f72a6-69a9-72d6-810a-f75e381eeb9e",
+   "lang": "other-script",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f725b-9ce8-7e7b-924c-d2256dc86b95",
+   "lang": "fr",
+   "before": [
+    "code"
+   ],
+   "after": [
+    "code"
+   ]
+  },
+  {
+   "id": "019f9391-71bf-7b11-9cda-d061030ac86f",
+   "lang": "pt",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9dfb-b453-7626-8bc4-1193bd3b03fb",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f59dd-46c7-7728-9e06-b227fb0b7755",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f4246-1966-7bf3-9aec-34c2a32bac60",
+   "lang": "it",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019fad12-0e13-76a1-b1fe-2b0de7f5ed5f",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f9386-8de0-78cd-a608-54d0951f75a7",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f6a65-e03c-7db4-b612-821a9ef36166",
+   "lang": "en",
+   "before": [
+    "ui"
+   ],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019fb720-8d8a-7def-97c4-c14580e5f89f",
+   "lang": "other-script",
+   "before": [],
+   "after": []
+  },
+  {
+   "id": "019f4948-393b-7711-b6de-ba6470953ef4",
+   "lang": "en",
+   "before": [],
+   "after": [
+    "ui"
+   ]
+  },
+  {
+   "id": "019f460d-e8bc-73ec-a14a-3b85c04afa10",
+   "lang": "en",
+   "before": [
+    "ui",
+    "prose",
+    "code"
+   ],
+   "after": [
+    "ui",
+    "prose",
+    "code"
+   ]
+  }
+ ]
+}

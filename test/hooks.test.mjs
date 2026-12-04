@@ -248,3 +248,17 @@ test('intent detection works for any kind of interface and for accented imperati
   assert.deepEqual(classify('Explain the queue.'), []);
   assert.ok(classify('escribí un post para el blog').includes('prose'));
 });
+
+test('a request that only names the thing is a request; chat about a page is not', async () => {
+  const { classify } = await import('../lib/floors.mjs');
+  for (const prompt of ['landing para mi panadería', 'app de gastos', 'bakery website', 'a todo app', 'landing page for my bakery', 'un juego de la viborita', 'tienda online de ropa', 'site pra minha loja', 'dame una página para mi gimnasio', 'rediseñá el sitio', 'faça um site para estudos', 'create ms powerpoint clone', 'Build a tournament bracket visualizer', 'a website that will be hosted on neocities']) {
+    assert.ok(classify(prompt).includes('ui'), prompt);
+  }
+  for (const prompt of ['un mail para mi cliente', 'bio para instagram']) assert.ok(classify(prompt).includes('prose'), prompt);
+  for (const prompt of ['tienda de ropa', 'make a store for my candles']) assert.ok(classify(prompt).includes('ui'), prompt);
+  assert.deepEqual(classify('Crie um email para os clientes da loja'), ['prose']);
+  for (const prompt of ['qué es una landing?', 'cómo funciona el dashboard', 'the page looks great', 'la página quedó bien', 'subí la web a vercel', 'deploy the app', 'abrí el dashboard', 'go home', 'gracias', 'agendapastel.web.app', 'mirá https://example.com/app', 'lo hacemos al inicio', 'el desarrollo de la app va bien']) {
+    assert.deepEqual(classify(prompt), [], prompt);
+  }
+  assert.deepEqual(classify('the app crashes on login'), ['code']);
+});
