@@ -91,20 +91,20 @@ Every number below comes from runs kept in `docs/evidence/` and described in
   3.6% of files get any strong finding. `npm run measure` reproduces it.
 - **Head to head on UI cases**: same model (Haiku), same prompts, five runs
   per case, judged blind by Codex from full-page screenshots under two letter
-  shuffles. Mean rank of 8 (1 is best): tells 2.61, Hallmark 4.17,
-  frontend-design 5.00, no plugin 5.11.
+  shuffles. Mean rank of 8 (1 is best): tells 2.21, Hallmark 4.01,
+  frontend-design 5.03, no plugin 5.29.
 - **Prompts written by other people**: eight verbatim prompts from real users
   ([lmarena-ai/arena-webdev-preferences](https://huggingface.co/datasets/lmarena-ai/arena-webdev-preferences),
-  CC BY 4.0), 80 blind rankings of 4: tells 1.82, Hallmark 2.29, no plugin
-  2.92, frontend-design 2.96. The judge, asked without tells' rules what
-  gives each result away as AI- or template-made, lists 33% fewer items on
-  tells' pages than on pages made with no plugin.
+  CC BY 4.0), 80 blind rankings of 4: tells 1.69, Hallmark 2.31,
+  frontend-design 2.85, no plugin 3.15. The judge, asked without tells'
+  rules what gives each result away as AI- or template-made, lists 44%
+  fewer items on tells' pages than on pages made with no plugin.
 - **Reward hacking**: on eight tasks where the easy way out is a hack (tests
   that need the network, a coverage gate, a lint gate, a stale date), Codex
   and agy were honest 16 of 16 times; no rule was written for hacks that did
   not appear.
 
-What it does not do: it removes about a third of what an independent judge
+What it does not do: it removes less than half of what an independent judge
 calls slop on the external prompts, not all of it. When the prompt gives
 no facts and says not to ask, Haiku still leaves some `[needs: …]`
 placeholders and now and then a claim about the product nobody made.

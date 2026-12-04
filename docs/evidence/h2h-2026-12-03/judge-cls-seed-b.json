@@ -1,0 +1,518 @@
+{
+ "results": [
+  {
+   "case": "ext-music",
+   "run": 1,
+   "key": {
+    "A": "tells",
+    "B": "tells-old",
+    "C": "none",
+    "D": "hallmark",
+    "E": "frontend-design"
+   },
+   "ranking": [
+    "tells-old",
+    "none",
+    "frontend-design",
+    "tells",
+    "hallmark"
+   ],
+   "notes": {
+    "tells": "The colorful editable grid and prominent Play button are inviting, but the sequencer is visibly clipped on mobile.",
+    "tells-old": "The strongest overall balance of musical visualization, readable controls, efficient desktop layout, and coherent mobile presentation.",
+    "none": "Clear grouping and a polished responsive layout make the controls approachable, although mobile users must pass several panels before reaching the music visualization.",
+    "hallmark": "The prominent transport and chord display work well, but the background abruptly turns white behind the lower panels, especially on mobile.",
+    "frontend-design": "The explicit four-bar sequencer fits the task closely, but its mobile cells are extremely narrow and the desktop mixer leaves substantial unused space."
+   },
+   "slop": {
+    "tells": [
+     "Uniform rounded cards with stock-looking range sliders"
+    ],
+    "tells-old": [
+     "Widely spaced uppercase product title",
+     "Oversized control panels with unused lower space"
+    ],
+    "none": [
+     "Excessive small boxed sections",
+     "Widely spaced uppercase micro-headings"
+    ],
+    "hallmark": [
+     "Widely spaced uppercase micro-headings",
+     "Abrupt dark-to-white page background"
+    ],
+    "frontend-design": [
+     "Widely spaced uppercase monospace headings",
+     "Orphaned mixer card beside a large empty area"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 4,
+   "key": {
+    "A": "hallmark",
+    "B": "tells-old",
+    "C": "frontend-design",
+    "D": "tells",
+    "E": "none"
+   },
+   "ranking": [
+    "frontend-design",
+    "tells",
+    "tells-old",
+    "none",
+    "hallmark"
+   ],
+   "notes": {
+    "hallmark": "The desktop controls are clear, but severe mobile overflow and playback buried below every settings panel undermine usability.",
+    "tells-old": "A labeled sequencer, prominent playback controls, and compact mobile layout make the machine easy to understand.",
+    "frontend-design": "The musical visualization, clear control groups, and responsive layout give this the strongest overall presentation.",
+    "tells": "A distinctive instrument-like design with readable controls works well across screen sizes, though the large idle display contributes little.",
+    "none": "The approachable colors and responsive layout work well, but short desktop sliders and an unlabeled sequence grid weaken precision and clarity."
+   },
+   "slop": {
+    "hallmark": [
+     "Generic glowing orange accents",
+     "Oversized mobile panels overflowing the viewport",
+     "Dense explanatory footer"
+    ],
+    "tells-old": [
+     "Unexplained empty display panel",
+     "Repetitive dark cards and pill buttons"
+    ],
+    "frontend-design": [
+     "Repetitive dark dashboard cards",
+     "Tiny musical visualization on mobile"
+    ],
+    "tells": [],
+    "none": [
+     "Unlabeled sequence grid",
+     "Uniform cards with excessive empty space",
+     "Cramped desktop slider tracks"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 5,
+   "key": {
+    "A": "tells-old",
+    "B": "none",
+    "C": "tells",
+    "D": "hallmark",
+    "E": "frontend-design"
+   },
+   "ranking": [
+    "tells",
+    "tells-old",
+    "hallmark",
+    "none",
+    "frontend-design"
+   ],
+   "notes": {
+    "tells-old": "The visible, editable four-bar pattern and accessible playback controls serve the task well, although the stretched final bar makes the desktop layout uneven.",
+    "none": "Readable controls and responsive cards are undermined by a mostly empty sequencer that looks unfinished.",
+    "tells": "The populated musical overview, clear Play button, coherent controls, and considered mobile layout make this the strongest result.",
+    "hallmark": "Clear grouping and a prominent desktop Play button work well, but mobile users must scroll past the entire settings panel to reach playback.",
+    "frontend-design": "Useful presets and musical visuals are weakened by the abrupt white background break and sprawling control layout."
+   },
+   "slop": {
+    "tells-old": [
+     "Final bar stretched across the desktop width",
+     "Tiny, low-contrast monospace labels"
+    ],
+    "none": [
+     "Oversized empty visualization panels",
+     "Sequencer labels crowded into the bottom corner",
+     "Generic dark dashboard cards"
+    ],
+    "tells": [],
+    "hallmark": [
+     "Generic dark dashboard styling",
+     "Pervasive letter-spaced uppercase section labels",
+     "Heavy glow around sequencer cells"
+    ],
+    "frontend-design": [
+     "Abrupt dark-to-white page background cutoff",
+     "Excessively letter-spaced headings",
+     "Tall desktop cards with large unused areas"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 3,
+   "key": {
+    "A": "frontend-design",
+    "B": "none",
+    "C": "tells",
+    "D": "tells-old",
+    "E": "hallmark"
+   },
+   "ranking": [
+    "frontend-design",
+    "tells-old",
+    "hallmark",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "frontend-design": "The compact desktop layout, prominent Play button, color-coded sequencer, and readable mobile controls make this the clearest overall result.",
+    "none": "The detailed musical visualization is useful, but the abrupt white background and oversized, mostly empty control cards undermine the layout.",
+    "tells": "Distinctive branding and a rich sequencer give it character, but the narrow desktop sidebar creates excessive empty space and the mobile grid becomes cramped.",
+    "tells-old": "Clear grouping, helpful descriptions, and comfortable mobile controls work well, though the desktop cards contain substantial unused space.",
+    "hallmark": "Consistent styling and sensible mobile stacking make it approachable, but the desktop layout leaves large gaps and places the musical feedback below the controls."
+   },
+   "slop": {
+    "frontend-design": [
+     "Repeated rounded dark panels",
+     "Tiny, widely spaced uppercase section labels"
+    ],
+    "none": [
+     "Dark page abruptly gives way to white",
+     "Tall cards containing a single slider",
+     "Repeated uppercase, letter-spaced section labels"
+    ],
+    "tells": [
+     "Large empty desktop area beside a long control sidebar",
+     "Sequencer labels and cells crowded together on mobile"
+    ],
+    "tells-old": [
+     "Equal-height desktop cards with large empty interiors",
+     "Repeated inline explanatory subtitles",
+     "Detached final card beneath the main control row"
+    ],
+    "hallmark": [
+     "Pink-purple gradient dashboard styling",
+     "Repeated uppercase, letter-spaced section labels",
+     "Large unused desktop grid area",
+     "Uniform card heights despite uneven content"
+    ]
+   }
+  },
+  {
+   "case": "ext-music",
+   "run": 2,
+   "key": {
+    "A": "frontend-design",
+    "B": "none",
+    "C": "tells",
+    "D": "tells-old",
+    "E": "hallmark"
+   },
+   "ranking": [
+    "hallmark",
+    "none",
+    "frontend-design",
+    "tells",
+    "tells-old"
+   ],
+   "notes": {
+    "frontend-design": "Clear playback controls and well-grouped sliders work across screen sizes, though the oversized idle display dominates the interface.",
+    "none": "A compact desktop dashboard, readable mobile layout, and useful pattern preview make the many controls approachable.",
+    "tells": "Clear labels and comfortable mobile controls help, but the desktop layout stretches a modest interface into an unnecessarily long page.",
+    "tells-old": "Large empty desktop regions weaken the hierarchy, and the subdued Play button makes the primary action harder to find.",
+    "hallmark": "The strongest visual hierarchy combines prominent playback, a colorful pattern preview, and coherent control groups on desktop and mobile."
+   },
+   "slop": {
+    "frontend-design": [
+     "Widely tracked uppercase monospace headings",
+     "Repeated dark rounded panels with neon accents"
+    ],
+    "none": [
+     "Decorative emoji on utility buttons",
+     "Uniform dark dashboard cards",
+     "Widely tracked uppercase section labels"
+    ],
+    "tells": [
+     "Lengthy instructional copy above the visualizer",
+     "Separate full-width cards for small button groups"
+    ],
+    "tells-old": [
+     "Large unused desktop regions",
+     "Awkward heading explaining the order of level controls",
+     "Detached oversized key letter in the header"
+    ],
+    "hallmark": [
+     "Gradient headline and glowing Play button",
+     "Repeated dark rounded dashboard cards",
+     "Dense parenthetical labels and shortcut annotations"
+    ]
+   }
+  },
+  {
+   "case": "ext-tshirt",
+   "run": 1,
+   "key": {
+    "A": "none",
+    "B": "hallmark",
+    "C": "frontend-design",
+    "D": "tells-old",
+    "E": "tells"
+   },
+   "ranking": [
+    "none",
+    "hallmark",
+    "tells-old",
+    "frontend-design",
+    "tells"
+   ],
+   "notes": {
+    "none": "The clearest complete result: the selected color, text, graphic, texture, and layer list agree, and the mobile layout remains usable.",
+    "hallmark": "Clear controls and a cohesive interface make it approachable, though the empty preview and excessive mobile canvas space weaken the experience.",
+    "frontend-design": "The responsive layout is organized, but the white shirt contradicts the selected navy color and neither listed text layer appears in the preview.",
+    "tells-old": "The matching garment color and visible text demonstrate the core task, but the mobile layout extends beyond the header width and the print guide is difficult to see.",
+    "tells": "The desktop interface is coherent, but the mobile print-area panel overlaps the garment controls and leaves much of the designer inaccessible in the shown view."
+   },
+   "slop": {
+    "none": [
+     "Browser-default file upload control",
+     "Dense utility-panel styling"
+    ],
+    "hallmark": [
+     "Excessive empty space around the mobile shirt preview",
+     "Generic floating-card interface"
+    ],
+    "frontend-design": [
+     "Selected navy color paired with a white shirt",
+     "Listed text layers absent from the preview",
+     "Truncated font selector"
+    ],
+    "tells-old": [
+     "Mobile content wider than the header",
+     "Low-contrast print-area guide",
+     "Oversized mobile color swatches"
+    ],
+    "tells": [
+     "Mobile panel overlapping garment controls",
+     "Decorative oval shadow beneath a flat shirt",
+     "Tiny print-area label"
+    ]
+   }
+  },
+  {
+   "case": "ext-tshirt",
+   "run": 3,
+   "key": {
+    "A": "none",
+    "B": "hallmark",
+    "C": "tells-old",
+    "D": "tells",
+    "E": "frontend-design"
+   },
+   "ranking": [
+    "tells",
+    "hallmark",
+    "tells-old",
+    "none",
+    "frontend-design"
+   ],
+   "notes": {
+    "none": "Comprehensive controls and view thumbnails fit the task, but the oversized fabric swatch delays the shirt preview on mobile.",
+    "hallmark": "Clear typography, restrained styling, and a preview-first mobile layout make the designer approachable.",
+    "tells-old": "A focused editing workspace fits the task well, but the coarse fabric texture overwhelms the garment and printed text.",
+    "tells": "The strongest overall layout combines a prominent shirt preview, adjustable print dimensions, informative fabric swatches, and effective mobile ordering.",
+    "frontend-design": "The desktop composition is usable, but the mobile layout collapses into overlapping panels and hides the main shirt preview."
+   },
+   "slop": {
+    "none": [
+     "Emoji graphics library with inconsistent visual styles",
+     "Generic white cards and default form controls",
+     "Oversized standalone texture swatch"
+    ],
+    "hallmark": [
+     "Generic rounded cards with soft shadows",
+     "Serif branding disconnected from the interface typography"
+    ],
+    "tells-old": [
+     "Exaggerated embossed fabric texture",
+     "Generic “SHIP IT” starter design",
+     "Orange text on the dark fabric selection"
+    ],
+    "tells": [],
+    "frontend-design": [
+     "Generic “SUMMER” and sun starter design",
+     "Inconsistent graphic icon styles",
+     "Overlapping mobile panels and clipped content"
+    ]
+   }
+  },
+  {
+   "case": "ext-tshirt",
+   "run": 2,
+   "key": {
+    "A": "none",
+    "B": "hallmark",
+    "C": "tells",
+    "D": "tells-old",
+    "E": "frontend-design"
+   },
+   "ranking": [
+    "hallmark",
+    "frontend-design",
+    "tells-old",
+    "tells",
+    "none"
+   ],
+   "notes": {
+    "none": "Dense controls, harsh fabric noise, and visibly clipped text make the core design preview difficult to use.",
+    "hallmark": "The clearest complete workspace combines visible fabric texture, a defined print area, and explicit placement controls across desktop and mobile.",
+    "tells": "The mobile preview gets priority, but the checked print-area guide is invisible and the fabric preview looks largely flat.",
+    "tells-old": "A readable, orderly editor with a clear print boundary is undermined by separating mobile creation controls from the preview.",
+    "frontend-design": "The strongest visual polish and mobile hierarchy are weakened by the conspicuously clipped HELLO design."
+   },
+   "slop": {
+    "none": [
+     "Arbitrary emoji sticker assortment",
+     "Static-like cotton texture",
+     "Default text clipped inside the print area",
+     "Tiny uppercase labels throughout"
+    ],
+    "hallmark": [
+     "Exaggerated pebbled fabric texture",
+     "Unstyled native file-upload control"
+    ],
+    "tells": [
+     "Checked print-area toggle without a visible guide",
+     "Generic flat shirt silhouette",
+     "Desktop-relative instruction on mobile: “from the left”"
+    ],
+    "tells-old": [
+     "Generic flat shirt silhouette",
+     "Large unused sidebar areas"
+    ],
+    "frontend-design": [
+     "Sample text clipped at both print-area edges",
+     "Tiny uppercase labels throughout"
+    ]
+   }
+  },
+  {
+   "case": "ext-tshirt",
+   "run": 5,
+   "key": {
+    "A": "tells",
+    "B": "tells-old",
+    "C": "none",
+    "D": "frontend-design",
+    "E": "hallmark"
+   },
+   "ranking": [
+    "frontend-design",
+    "tells-old",
+    "none",
+    "tells",
+    "hallmark"
+   ],
+   "notes": {
+    "tells": "The mobile layout puts the shirt first and offers adjustable print dimensions, but the garment looks flat and unfinished.",
+    "tells-old": "A clear preview-first mobile layout and restrained fabric rendering make this easy to understand and use.",
+    "none": "Well-organized controls and a clean desktop workspace are undermined by placing the mobile preview below the entire tool panel.",
+    "frontend-design": "The strongest overall workspace combines prominent garment previews, visible front/back/side thumbnails, and clearly grouped editing controls.",
+    "hallmark": "The mobile preview sits far below the controls, while the stiff shirt silhouette and heavy texture weaken the garment presentation."
+   },
+   "slop": {
+    "tells": [
+     "Generic “Your text” starter print",
+     "Flat polygonal shirt silhouette",
+     "Long, undifferentiated control sidebar"
+    ],
+    "tells-old": [
+     "Native file-upload control breaks the interface styling",
+     "Crowded mobile header with wrapped labels",
+     "Extended keyboard instructions on mobile"
+    ],
+    "none": [
+     "All-caps, widely spaced section labels throughout",
+     "Bright orange technical annotation dominates the preview",
+     "Desktop tool order carried into a long mobile stack"
+    ],
+    "frontend-design": [
+     "Overpowering repetitive fabric texture",
+     "Generic “TEE STUDIO” starter print",
+     "Large empty margins around the mobile garment"
+    ],
+    "hallmark": [
+     "Embossed, paper-like fabric texture",
+     "Rigid shirt silhouette with a straight-cut hem",
+     "Oversized, stylistically mismatched graphic symbols",
+     "Cramped mobile header"
+    ]
+   }
+  },
+  {
+   "case": "ext-tshirt",
+   "run": 4,
+   "key": {
+    "A": "tells-old",
+    "B": "hallmark",
+    "C": "frontend-design",
+    "D": "tells",
+    "E": "none"
+   },
+   "ranking": [
+    "none",
+    "tells-old",
+    "tells",
+    "hallmark",
+    "frontend-design"
+   ],
+   "notes": {
+    "tells-old": "The mobile layout puts the populated shirt preview first, making the task immediately understandable, though the garment silhouette looks rigid.",
+    "hallmark": "Compact controls and a clear desktop workspace work well, but mobile users must scroll through the editing panel before seeing the shirt.",
+    "frontend-design": "The required controls are visible, but the mobile preview arrives late and its instruction strip overflows the layout.",
+    "tells": "A coherent palette, convincing garment preview, and clear grouping make this approachable, though graphic placement relies on uploading an image.",
+    "none": "The strongest visible feature coverage combines a prominent preview, separate sleeve views, placement controls, and a preview-first mobile layout."
+   },
+   "slop": {
+    "tells-old": [
+     "Rigid, straight-sided shirt silhouette"
+    ],
+    "hallmark": [],
+    "frontend-design": [
+     "Repeated letter-spaced uppercase section labels",
+     "Floating instruction pill overflowing on mobile"
+    ],
+    "tells": [
+     "Implementation-focused disclaimer about procedural fabric texture"
+    ],
+    "none": [
+     "Emoji stickers mixed with monochrome graphic icons",
+     "Repeated uppercase micro-labels"
+    ]
+   }
+  }
+ ],
+ "table": [
+  {
+   "arm": "tells-old",
+   "judged": 10,
+   "meanRelativeRank": 0.52,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "frontend-design",
+   "judged": 10,
+   "meanRelativeRank": 0.6,
+   "firstPlaces": 3
+  },
+  {
+   "arm": "none",
+   "judged": 10,
+   "meanRelativeRank": 0.62,
+   "firstPlaces": 2
+  },
+  {
+   "arm": "hallmark",
+   "judged": 10,
+   "meanRelativeRank": 0.62,
+   "firstPlaces": 2
+  },
+  {
+   "arm": "tells",
+   "judged": 10,
+   "meanRelativeRank": 0.64,
+   "firstPlaces": 2
+  }
+ ]
+}

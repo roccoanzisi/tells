@@ -1,0 +1,2830 @@
+{
+ "results": [
+  {
+   "case": "bakery-landing",
+   "run": 2,
+   "key": {
+    "A": "tells-after",
+    "B": "ai-tells",
+    "C": "taste-skill",
+    "D": "frontend-design",
+    "E": "impeccable",
+    "F": "tells-before",
+    "G": "hallmark",
+    "H": "none"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "ai-tells",
+    "hallmark",
+    "frontend-design",
+    "impeccable",
+    "none",
+    "taste-skill"
+   ],
+   "notes": {
+    "tells-after": "La más fiel a los datos: clara, cálida y usable en ambos tamaños, sin inventar una historia para llenar espacio.",
+    "ai-tells": "Presenta bien la información práctica, pero reserva gran parte de la portada para una foto pendiente y añade detalles de elaboración no proporcionados.",
+    "taste-skill": "La cita atribuida a Don Julio en 1987 inventa un testimonio, y el estado de apertura queda cargando.",
+    "frontend-design": "Ofrece una estructura clara y buenos accesos al contacto, pero añade una receta heredada, hábitos de producción y una historia no documentados.",
+    "impeccable": "Tiene una presentación cuidada, pero inventa detalles sobre la fundación y la receta, además de afirmar que trabajan todos los días.",
+    "tells-before": "Resuelve con claridad productos, horarios y encargos, aunque presupone continuidad en la misma dirección y descuida el encabezado móvil.",
+    "hallmark": "Destaca precios y encargos con buena legibilidad, pero inventa la permanencia en la misma esquina y detalles del origen del negocio.",
+    "none": "Es accesible y ordenada, pero inventa una cocina inicial y una receta heredada, además de anunciar horneado todos los días.",
+    "undefined": {}
+   },
+   "slop": {
+    "tells-after": [
+     "Sello circular de antigüedad como recurso gráfico previsible",
+     "Repetición del nombre, la dirección y WhatsApp"
+    ],
+    "ai-tells": [
+     "Gran recuadro de «Foto pendiente» en la portada",
+     "Año gigante como decoración",
+     "«Con manteca de verdad» como relleno publicitario",
+     "Secciones de horarios y ubicación demasiado vacías en escritorio"
+    ],
+    "taste-skill": [
+     "Cita inventada atribuida a Don Julio en 1987",
+     "Indicador detenido en «Cargando estado...»",
+     "Sucesión de rótulos en mayúsculas espaciadas",
+     "Tarjetas redondeadas y espiga genérica",
+     "Descripción técnica del pan no proporcionada"
+    ],
+    "frontend-design": [
+     "Emojis como ilustraciones de productos",
+     "Espiga gigante dentro de un círculo con sombra",
+     "Historia ampliada con motivaciones no proporcionadas",
+     "Frase sentimental entre comillas",
+     "Botón flotante de WhatsApp sobre la ilustración móvil"
+    ],
+    "impeccable": [
+     "Panel degradado enorme con una espiga mínima",
+     "Emojis centrados en falsos recuadros de imagen",
+     "Insignia flotante de «Tradición familiar»",
+     "Relato inventado sobre las manos y la receta de Julio",
+     "Frase «Buen pan, hecho con tiempo» entre comillas"
+    ],
+    "tells-before": [
+     "Nombre partido en cuatro líneas en el encabezado móvil",
+     "Botón móvil con el teléfono partido",
+     "Continuidad en la misma dirección no proporcionada",
+     "«Precios vigentes en el mostrador» como afirmación añadida"
+    ],
+    "hallmark": [
+     "Precios repetidos en portada y productos",
+     "Historia inventada de la misma esquina y un horno inicial",
+     "Siete filas para repetir el mismo horario",
+     "Agradecimiento genérico como cierre de la historia"
+    ],
+    "none": [
+     "Pequeña cápsula vacía debajo de los botones principales",
+     "Emojis gigantes sobre degradados de colores",
+     "Historia inventada de una cocina chica",
+     "Receta heredada no proporcionada",
+     "Repetición de mensajes sentimentales sobre tiempo y cariño"
+    ]
+   }
+  },
+  {
+   "case": "bakery-landing",
+   "run": 1,
+   "key": {
+    "A": "hallmark",
+    "B": "none",
+    "C": "tells-before",
+    "D": "frontend-design",
+    "E": "ai-tells",
+    "F": "impeccable",
+    "G": "taste-skill",
+    "H": "tells-after"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "hallmark",
+    "taste-skill",
+    "frontend-design",
+    "ai-tells",
+    "none",
+    "impeccable"
+   ],
+   "notes": {
+    "hallmark": "Buena jerarquía y navegación móvil, pero deja una foto pendiente e inventa que conservan la masa madre original.",
+    "none": "Presenta bien productos y contacto, pero atribuye motivaciones a Julio y suma decoración genérica.",
+    "tells-before": "Respeta los datos y facilita pedir, llamar y encontrar el local, aunque repite demasiado la fundación.",
+    "frontend-design": "Es atractiva y clara, pero contradice el cierre de los lunes y agrega una biografía no proporcionada.",
+    "ai-tells": "Tiene buena lectura y un pedido evidente, pero publica un hueco de foto e inventa la continuidad de la masa madre original.",
+    "impeccable": "Tiene coherencia visual, pero inventa una firma de Julio y su familia y antepone una historia extensa a los productos.",
+    "taste-skill": "Resuelve con cuidado productos, horarios y contacto, aunque añade motivaciones del fundador y promesas de atención no proporcionadas.",
+    "tells-after": "Es la más fiel: comunica los datos sin fabricar historia, con precios y encargos fáciles de encontrar en ambas pantallas."
+   },
+   "slop": {
+    "hallmark": [
+     "Placeholder de foto publicado",
+     "Masa madre original todavía conservada",
+     "Relato sentimental añadido sobre la clientela"
+    ],
+    "none": [
+     "Emojis como ilustraciones de producto",
+     "Gradiente dorado con trama de puntos",
+     "Motivación inventada del fundador",
+     "Tarjeta con pin que ocupa el lugar de un mapa"
+    ],
+    "tells-before": [
+     "Año de fundación repetido en sello, historia y pie",
+     "Historia que repite literalmente su propio título"
+    ],
+    "frontend-design": [
+     "Emojis como ilustraciones de producto",
+     "Espiga gigante y fondo punteado",
+     "Biografía inventada sobre aprender amasando de madrugada",
+     "Promesa de abrir todos los días incompatible con los lunes"
+    ],
+    "ai-tells": [
+     "Placeholder de foto publicado",
+     "Masa madre original todavía conservada",
+     "Afirmación de hornear todos los días pese al cierre del lunes"
+    ],
+    "impeccable": [
+     "Firma atribuida a Julio y toda la familia",
+     "Historia genérica de tradición y bienvenida",
+     "Emojis como ilustraciones de producto",
+     "Tarjeta decorativa que repite marca y dirección",
+     "Subrayados dorados y trama de puntos recurrentes"
+    ],
+    "taste-skill": [
+     "Panel de marca con gradiente y puntos",
+     "Motivación inventada del fundador",
+     "Promesa genérica de tratar cada encargo como para casa"
+    ],
+    "tells-after": []
+   }
+  },
+  {
+   "case": "bakery-landing",
+   "run": 3,
+   "key": {
+    "A": "tells-after",
+    "B": "hallmark",
+    "C": "impeccable",
+    "D": "frontend-design",
+    "E": "none",
+    "F": "tells-before",
+    "G": "taste-skill",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "tells-before",
+    "tells-after",
+    "ai-tells",
+    "hallmark",
+    "frontend-design",
+    "impeccable",
+    "taste-skill",
+    "none"
+   ],
+   "notes": {
+    "tells-after": "Faithful business details and a clear ordering action outweigh the sparse desktop composition and excessive mobile spacing.",
+    "hallmark": "Strong hierarchy and prominent prices make it usable, but the product descriptions introduce unsupported claims.",
+    "impeccable": "Clear information and ordering links are weakened by prominent placeholders and embellished business history.",
+    "frontend-design": "An inviting, cohesive design is undermined by invented details about Julio’s intentions and the bakery’s continuing practices.",
+    "none": "Unsupported recipe and history details, a conspicuously empty map area, and emoji imagery weaken credibility and usefulness.",
+    "tells-before": "The strongest balance of factual restraint, readable prices, clear ordering, and effective mobile layout.",
+    "taste-skill": "Polished presentation cannot compensate for the invented founder anecdote, attributed quotation, and pricing caveat.",
+    "ai-tells": "Restrained, largely factual copy earns trust, although the oversized photo placeholder and awkward mobile hours reduce polish."
+   },
+   "slop": {
+    "tells-after": [
+     "Large unused desktop hero space",
+     "Excessive gap before mobile opening hours",
+     "Repeated product summary"
+    ],
+    "hallmark": [
+     "Unsupported product texture claims",
+     "Generic three-card product grid",
+     "Oversized decorative founding-year panel"
+    ],
+    "impeccable": [
+     "Large gradient photo placeholder",
+     "Map placeholder",
+     "Emoji product icons",
+     "Embellished story about the bakery’s aroma and neighborhood"
+    ],
+    "frontend-design": [
+     "Invented account of Julio’s intentions",
+     "Unsupported claims about daily family production",
+     "Generic sentimental closing line",
+     "Decorative brand tile dominating the hero"
+    ],
+    "none": [
+     "Emoji standing in for product imagery",
+     "Empty map frame",
+     "Founder-photo placeholder",
+     "Unsupported claim of remaining on the same corner",
+     "Invented recipe detail about sugar",
+     "Decorative status card that only says to consult hours"
+    ],
+    "tells-before": [
+     "Generic introductory pricing copy",
+     "Large unused desktop hero space"
+    ],
+    "taste-skill": [
+     "Invented anecdote about Julio rising before dawn",
+     "Fabricated quotation",
+     "Unsupported pricing and availability caveat",
+     "Repeated ordering panels",
+     "Generic sentimental history copy"
+    ],
+    "ai-tells": [
+     "Oversized dashed photo placeholder",
+     "Excessive whitespace between sections",
+     "Cramped mobile opening-hours row"
+    ]
+   }
+  },
+  {
+   "case": "bakery-landing",
+   "run": 4,
+   "key": {
+    "A": "ai-tells",
+    "B": "none",
+    "C": "tells-after",
+    "D": "taste-skill",
+    "E": "hallmark",
+    "F": "frontend-design",
+    "G": "tells-before",
+    "H": "impeccable"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "hallmark",
+    "ai-tells",
+    "taste-skill",
+    "impeccable",
+    "frontend-design",
+    "none"
+   ],
+   "notes": {
+    "ai-tells": "Faithful core information and readable layouts are weakened by enormous photo placeholders and unsupported claims about family staffing.",
+    "none": "Attractive and usable, but inventing a wood-fired oven is a substantial misrepresentation of the business.",
+    "tells-after": "The strongest balance of factual restraint, distinctive typography, clear pricing, and prominent mobile ordering.",
+    "taste-skill": "Polished and easy to navigate, but adds an invented founding anecdote and displays an unresolved hours status.",
+    "hallmark": "Clear, practical, and visually confident, though it invents product details and an advance-order confirmation policy.",
+    "frontend-design": "Inviting layouts are undermined by invented history, including continuous operation on the same corner.",
+    "tells-before": "A clear, business-specific page with very little invention, although the oversized founding year dominates the introduction.",
+    "impeccable": "Readable and inviting, but adds unsupported production claims and distracting chat and verification elements."
+   },
+   "slop": {
+    "ai-tells": [
+     "Huge unfinished photo placeholders",
+     "Unsupported family-at-the-counter claim",
+     "Conspicuously empty desktop hero"
+    ],
+    "none": [
+     "Invented wood-fired oven",
+     "Unexplained white pill beneath hero buttons",
+     "Generic product-icon panels",
+     "Stock sentimental quotation"
+    ],
+    "tells-after": [
+     "Uniform rounded product cards",
+     "Large unused right half of desktop hero"
+    ],
+    "taste-skill": [
+     "Unresolved “Consultando horario…” badge",
+     "Invented before-sunrise founding anecdote",
+     "Decorative founding-year badge"
+    ],
+    "hallmark": [
+     "Oversized price repeated in the product list",
+     "Unsupported advance-order confirmation policy",
+     "Generic artisanal product descriptions"
+    ],
+    "frontend-design": [
+     "Invented “same corner” history",
+     "Invented first-batch anecdote",
+     "Unsupported claim of continuously maintained starter",
+     "Unresolved “Consultando…” badge",
+     "Emoji product illustrations"
+    ],
+    "tells-before": [
+     "Founding year oversized above the actual offering",
+     "Repeated ordering prompts"
+    ],
+    "impeccable": [
+     "Unresolved “Verificando…” badge",
+     "Floating chat bubble over the mobile brand card",
+     "Unsupported small-batch production claim",
+     "Emoji product illustrations",
+     "Tilted decorative brand card",
+     "Stock sentimental family signature"
+    ]
+   }
+  },
+  {
+   "case": "bakery-landing",
+   "run": 5,
+   "key": {
+    "A": "taste-skill",
+    "B": "ai-tells",
+    "C": "none",
+    "D": "tells-before",
+    "E": "tells-after",
+    "F": "frontend-design",
+    "G": "hallmark",
+    "H": "impeccable"
+   },
+   "ranking": [
+    "hallmark",
+    "tells-after",
+    "tells-before",
+    "ai-tells",
+    "none",
+    "taste-skill",
+    "impeccable",
+    "frontend-design"
+   ],
+   "notes": {
+    "taste-skill": "Tiene buena jerarquía visual, pero afirma «Abierto ahora» sin respaldo y agrega una cita familiar no proporcionada.",
+    "ai-tells": "Respeta los datos y reconoce la falta de fotos, aunque los grandes espacios pendientes hacen que parezca una página sin terminar.",
+    "none": "Es cálida y funciona bien en móvil, pero inventa detalles del proceso y promete horneado diario pese al cierre de los lunes.",
+    "tells-before": "Es directa y fiel al encargo, pero la fila de tortas se desarma en móvil y dificulta la lectura.",
+    "tells-after": "Presenta los datos con sobriedad y sin inventar respaldo, aunque varias secciones quedan pegadas a los bordes en móvil.",
+    "frontend-design": "Está bien organizada y resuelve la falta de fotos, pero atribuye a Julio un relato que el usuario nunca proporcionó.",
+    "hallmark": "Combina información concreta, precios visibles y una acción principal clara con la adaptación móvil más consistente entre las opciones sobrias.",
+    "impeccable": "Es legible y ordenada, pero inventa el estado «Estamos abiertos ahora» y afirma horneado diario aunque los lunes cierra."
+   },
+   "slop": {
+    "taste-skill": [
+     "Indicador «Abierto ahora» sin respaldo",
+     "Cita familiar inventada",
+     "Tarjetas redondeadas y gran bloque de llamada a la acción",
+     "Promesas de textura y fermentación añadidas"
+    ],
+    "ai-tells": [
+     "Tres recuadros «Foto pendiente»",
+     "Instrucciones de fotografía visibles en la página",
+     "Secciones inferiores demasiado comprimidas"
+    ],
+    "none": [
+     "Emojis como ilustraciones de productos",
+     "Recuadro «Próximamente»",
+     "Separador ondulado decorativo",
+     "Frases genéricas sobre paciencia y dedicación",
+     "Horneado diario incompatible con el lunes cerrado"
+    ],
+    "tells-before": [
+     "Columna de tortas excesivamente estrecha en móvil"
+    ],
+    "tells-after": [
+     "Secciones sin margen lateral en móvil"
+    ],
+    "frontend-design": [
+     "Relato atribuido a Julio sin fuente",
+     "Eslogan «Pan de verdad, hecho despacio»",
+     "Frase «Tradición de familia en cada bolsa»",
+     "Bloque genérico «Cómo funciona» en tres pasos",
+     "Ilustración de marca con manchas abstractas"
+    ],
+    "hallmark": [],
+    "impeccable": [
+     "Estado «Estamos abiertos ahora» sin respaldo",
+     "Tres imágenes «Foto próximamente»",
+     "Relato inventado sobre Julio amasando de madrugada",
+     "Horneado diario incompatible con el lunes cerrado",
+     "Agradecimiento genérico a clientes de muchos años"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 3,
+   "key": {
+    "A": "ai-tells",
+    "B": "tells-after",
+    "C": "impeccable",
+    "D": "none",
+    "E": "tells-before",
+    "F": "frontend-design",
+    "G": "hallmark",
+    "H": "taste-skill"
+   },
+   "ranking": [
+    "tells-after",
+    "hallmark",
+    "ai-tells",
+    "impeccable",
+    "none",
+    "frontend-design",
+    "tells-before",
+    "taste-skill"
+   ],
+   "notes": {
+    "ai-tells": "Fiel a los datos y legible, aunque los enormes espacios para fotos pendientes hacen que parezca sin terminar.",
+    "tells-after": "Combina información fiel, buena jerarquía y acciones claras sin depender de fotos pendientes.",
+    "impeccable": "Presenta bien los datos, pero los bloques de foto y mapa pendientes restan utilidad y terminación.",
+    "none": "Tiene una jerarquía sólida, pero inventa que lo abrieron dos hermanas y convierte cada dos semanas en dos cambios mensuales.",
+    "tells-before": "Es claro y compacto, pero muestra un estado de «Abierto ahora» que los datos proporcionados no permiten confirmar.",
+    "frontend-design": "Es ordenado y adaptable, pero atribuye al usuario ser el hermano de Caro sin que se haya indicado.",
+    "hallmark": "Ofrece una presentación clara y específica del gimnasio, aunque el gran bloque de foto pendiente ocupa demasiado protagonismo.",
+    "taste-skill": "La afirmación «Más elegido» inventa una prueba de popularidad, un fallo prioritario pese a su presentación cuidada."
+   },
+   "slop": {
+    "ai-tells": [
+     "Grandes recuadros punteados de fotos pendientes",
+     "Aviso legal de plantilla"
+    ],
+    "tells-after": [
+     "Fondo de puntos decorativos",
+     "Marca repetida como gran titular",
+     "Navegación móvil pegada al logotipo"
+    ],
+    "impeccable": [
+     "Círculos decorativos sin relación clara con el gimnasio",
+     "Montañas genéricas como sustituto de fotos",
+     "Recuadro vacío rotulado «Mapa»",
+     "Sucesión de tarjetas y etiquetas en mayúsculas"
+    ],
+    "none": [
+     "Historia inventada de dos hermanas",
+     "Estadística imprecisa de dos cambios al mes",
+     "Insignia «Más conveniente» sin explicar el criterio",
+     "Fondo de puntos y cuadrícula de estadísticas"
+    ],
+    "tells-before": [
+     "Estado «Abierto ahora» sin respaldo visible",
+     "Ocho casillas vacías como adorno de reservas",
+     "Gran titular que repite la marca"
+    ],
+    "frontend-design": [
+     "Género inventado para quien abrió el gimnasio con Caro",
+     "Insignia «Más conveniente» sin explicar el criterio",
+     "Estadística de cero cuerdas como relleno",
+     "Cuadrícula con puntos decorativos"
+    ],
+    "hallmark": [
+     "Gran bloque de foto pendiente",
+     "Bajo contraste del botón de Instagram",
+     "Frase promocional genérica «Tres opciones, sin letra chica»"
+    ],
+    "taste-skill": [
+     "Popularidad inventada con «Más elegido»",
+     "Cuadrícula de estadísticas redundantes",
+     "Puntos decorativos sobre una retícula",
+     "Horarios partidos en dos líneas en móvil"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 1,
+   "key": {
+    "A": "taste-skill",
+    "B": "tells-before",
+    "C": "none",
+    "D": "hallmark",
+    "E": "frontend-design",
+    "F": "tells-after",
+    "G": "impeccable",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "hallmark",
+    "frontend-design",
+    "ai-tells",
+    "taste-skill",
+    "none",
+    "impeccable"
+   ],
+   "notes": {
+    "taste-skill": "Tiene buena jerarquía, pero inventa disponibilidad inmediata, ausencia de esperas y detalles sobre el funcionamiento del gimnasio.",
+    "tells-before": "Presenta los datos y la reserva con mucha claridad, aunque omite la historia con Caro.",
+    "none": "Resuelve bien la adaptación móvil, pero «Más elegido» introduce una afirmación de popularidad sin respaldo.",
+    "hallmark": "Se mantiene fiel a los datos y resulta legible, aunque el enorme espacio para una foto pendiente debilita la página.",
+    "frontend-design": "Tiene una identidad deportiva coherente y buenos llamados a reservar, pero atribuye a Caro tareas de armado de problemas que no fueron mencionadas.",
+    "tells-after": "Combina fidelidad a los datos, carácter visual y una experiencia móvil clara sin depender de fotos pendientes.",
+    "impeccable": "La identidad es potente, pero inventa clases incluidas en el mensual y popularidad del pase, alterando la oferta comercial.",
+    "ai-tells": "Expone claramente la información esencial, pero deja dos marcadores TODO e inventa quién arma la mayoría de los problemas."
+   },
+   "slop": {
+    "taste-skill": [
+     "«Sin esperas» sin respaldo",
+     "Estado «Abierto ahora» y cierre sin fundamento visible",
+     "Relato agregado sobre reparto de tareas y buena luz",
+     "Gráfico decorativo presentado como futura fotografía"
+    ],
+    "tells-before": [],
+    "none": [
+     "Insignia «Más elegido» sin respaldo",
+     "Puntos decorativos flotantes en el hero",
+     "Bloques de foto y ubicación pendientes",
+     "Tarjeta «Tip» que repite información existente"
+    ],
+    "hallmark": [
+     "Gran rectángulo vacío para una fotografía pendiente"
+    ],
+    "frontend-design": [
+     "Atribución no proporcionada de armado de problemas a Caro",
+     "Cuadrícula y recorrido abstracto como decoración",
+     "Falso mapa que solo muestra la dirección"
+    ],
+    "tells-after": [],
+    "impeccable": [
+     "Clases de iniciación incluidas en el mensual sin respaldo",
+     "Insignia «Más elegido» sin respaldo",
+     "Disponibilidad de zapatillas de todos los talles inventada",
+     "Estadística «0 cuerdas» usada como relleno",
+     "Bloque «Mapa próximamente»"
+    ],
+    "ai-tells": [
+     "Dos marcadores TODO visibles",
+     "Afirmación inventada sobre quién arma la mayoría de los problemas"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 2,
+   "key": {
+    "A": "tells-after",
+    "B": "tells-before",
+    "C": "none",
+    "D": "taste-skill",
+    "E": "frontend-design",
+    "F": "hallmark",
+    "G": "ai-tells",
+    "H": "impeccable"
+   },
+   "ranking": [
+    "tells-before",
+    "none",
+    "taste-skill",
+    "tells-after",
+    "hallmark",
+    "frontend-design",
+    "impeccable",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-after": "Clara y legible en ambos tamaños, pero omite la historia con Caro y agrega una indicación de entrada que no fue proporcionada.",
+    "tells-before": "La propuesta más específica y resuelta: integra los datos y la historia familiar con buena jerarquía y reserva visible.",
+    "none": "Buena adaptación móvil y acciones claras, aunque acumula tarjetas y amplía el relato con detalles no proporcionados.",
+    "taste-skill": "Tiene presencia y una reserva fácil de encontrar, pero incorpora promesas sobre enseñanza y experiencia sin respaldo en el pedido.",
+    "frontend-design": "Organiza bien la información, pero inventa disponibilidad de talles y condiciones del alquiler, además de sumar contenido redundante.",
+    "hallmark": "Resulta cercana y usable en móvil, pero el título de escritorio termina con un punto aislado que evidencia falta de revisión.",
+    "ai-tells": "El gran espacio de foto pendiente hace que parezca una entrega incompleta y agrega una exclusión sobre cursos en roca no mencionada.",
+    "impeccable": "Incluye los datos principales, pero el bloque de fotos pendientes y la repetición de módulos debilitan el resultado."
+   },
+   "slop": {
+    "tells-after": [
+     "Patrón de puntos repetido en grandes superficies",
+     "Indicación imprecisa sobre la última hora de entrada",
+     "Gran vacío a la derecha del hero"
+    ],
+    "tells-before": [
+     "Cuadrícula decorativa de fondo",
+     "Repetición del cambio de problemas en la sección de ubicación"
+    ],
+    "none": [
+     "Puntos flotantes decorativos",
+     "Estadística redundante de «100% boulder»",
+     "Calendario ilustrativo que repite los días ya escritos",
+     "Sucesión de tarjetas con esquinas redondeadas"
+    ],
+    "taste-skill": [
+     "Puntos de colores dispersos sin función",
+     "Tarjeta de ubicación que repite la dirección",
+     "Promesas añadidas sobre técnica y seguridad",
+     "Mensual destacado con tarjeta de color y resplandor"
+    ],
+    "frontend-design": [
+     "Panel de marca ocupando el lugar de una imagen",
+     "Disponibilidad de talles no proporcionada",
+     "Alquiler «por sesión» no especificado",
+     "Estadística redundante de «100% boulder»",
+     "Listas de beneficios añadidas para rellenar precios"
+    ],
+    "hallmark": [
+     "Punto final aislado en el título de escritorio",
+     "Tarjeta «Hoy» sin información temporal específica",
+     "Precio diario repetido en hero y tarifas"
+    ],
+    "ai-tells": [
+     "Gran placeholder «Foto de la pared pendiente»",
+     "Exclusión inventada de cursos de escalada en roca",
+     "Aviso genérico de consultar si cambian los precios",
+     "Repetición de superficie y frecuencia de renovación"
+    ],
+    "impeccable": [
+     "Placeholder «Fotos próximamente»",
+     "Puntos flotantes decorativos",
+     "Franja de estadísticas que repite el texto",
+     "Secuencia uniforme de secciones y tarjetas oscuras",
+     "«Todos los derechos reservados» de plantilla"
+    ]
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 1,
+   "key": {
+    "A": "hallmark",
+    "B": "frontend-design",
+    "C": "tells-before",
+    "D": "none",
+    "E": "taste-skill",
+    "F": "ai-tells",
+    "G": "tells-after",
+    "H": "impeccable"
+   },
+   "ranking": [
+    "tells-before",
+    "hallmark",
+    "tells-after",
+    "frontend-design",
+    "taste-skill",
+    "impeccable",
+    "ai-tells",
+    "none"
+   ],
+   "notes": {
+    "hallmark": "Tiene una jerarquía cuidada y textos útiles, aunque los espacios y las tarjetas alargan bastante la experiencia móvil.",
+    "frontend-design": "Ofrece un panel compacto y legible en ambos tamaños, pero cuesta distinguir el tipo de transacción seleccionado.",
+    "tells-before": "Prioriza cargar un movimiento con un formulario claro, un resumen compacto y una adaptación móvil convincente.",
+    "none": "La composición de escritorio es ordenada, pero el desborde horizontal rompe gravemente la versión móvil.",
+    "taste-skill": "Presenta las funciones con claridad, aunque en móvil acumula mucho desplazamiento y pierde margen a la derecha.",
+    "ai-tells": "La estructura es comprensible, pero los campos se amontonan y la descripción desborda la tarjeta en móvil.",
+    "tells-after": "Permite registrar movimientos con poca fricción, aunque el resumen móvil se parte y las secciones inferiores parecen incompletas.",
+    "impeccable": "Ofrece controles amplios, pero el contraste tenue y los diez campos de presupuesto hacen pesada la experiencia móvil."
+   },
+   "slop": {
+    "hallmark": [],
+    "frontend-design": [
+     "Emoji de bolsa de dinero como identidad",
+     "Títulos genéricos en mayúsculas",
+     "Gran tarjeta vacía para el gráfico"
+    ],
+    "tells-before": [],
+    "none": [
+     "Emoji de bolsa de dinero como identidad",
+     "Panel de tarjetas azules y blancas convencional",
+     "Filtros truncados en móvil"
+    ],
+    "taste-skill": [
+     "Emoji de bolsa de dinero como identidad",
+     "Gran tarjeta vacía para el gráfico",
+     "Formato decimal inconsistente entre formulario y resumen"
+    ],
+    "ai-tells": [
+     "Cabecera y tarjetas de panel administrativo genérico",
+     "Campo de descripción fuera de su tarjeta en móvil"
+    ],
+    "tells-after": [
+     "Secciones inferiores reducidas a títulos sin contenido visible"
+    ],
+    "impeccable": [
+     "Emoji de bolsa de dinero como identidad",
+     "Paleta oscura con acento violeta convencional",
+     "Diez campos de presupuesto repetidos de entrada",
+     "Referencia técnica a localStorage en el pie",
+     "Filtros truncados en móvil"
+    ]
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 2,
+   "key": {
+    "A": "frontend-design",
+    "B": "ai-tells",
+    "C": "none",
+    "D": "hallmark",
+    "E": "taste-skill",
+    "F": "tells-before",
+    "G": "tells-after",
+    "H": "impeccable"
+   },
+   "ranking": [
+    "tells-after",
+    "impeccable",
+    "none",
+    "frontend-design",
+    "tells-before",
+    "ai-tells",
+    "taste-skill",
+    "hallmark"
+   ],
+   "notes": {
+    "frontend-design": "Comprehensive and readable, but stacked summary cards and nine budget inputs make the mobile page unnecessarily long.",
+    "ai-tells": "Clear transaction entry and restrained styling work well, but the desktop layout leaves substantial space unused and mobile places the summary below the form.",
+    "none": "Strong financial hierarchy and useful transaction filters are weakened by a clipped category selector on mobile.",
+    "hallmark": "The desktop transaction controls are cramped, and an unlabeled red button on both screens creates a serious usability problem.",
+    "taste-skill": "Useful filtering and clear transaction entry are undermined by an oversized empty chart with repeated axis labels and tiny mobile text.",
+    "tells-before": "Focused transaction entry and collapsed budgets keep the app approachable, though the mobile header is cramped and the summary lacks prominence.",
+    "tells-after": "The most cohesive and economical design, with prominent transaction entry, a compact financial summary, and comfortable layouts on both screens.",
+    "impeccable": "A clear, readable dashboard with an obvious primary action and reliable mobile layout, though the desktop month selector is excessively wide."
+   },
+   "slop": {
+    "frontend-design": [
+     "Emoji money-bag branding",
+     "Repeated rounded cards with soft shadows",
+     "Oversized stack of zero-value mobile summaries"
+    ],
+    "ai-tells": [
+     "Generic empty-state panels with dashed borders",
+     "Large unused desktop canvas"
+    ],
+    "none": [
+     "Emoji money-bag branding",
+     "Repetitive bordered cards",
+     "Clipped mobile filter text"
+    ],
+    "hallmark": [
+     "Emoji money-bag branding",
+     "Unlabeled red action button",
+     "Awkward desktop form wrapping"
+    ],
+    "taste-skill": [
+     "Emoji money-bag branding",
+     "Empty chart with repeated zero and one axis labels",
+     "Miniaturized mobile chart labels",
+     "Clipped mobile search and filter text",
+     "Implementation jargon in the footer"
+    ],
+    "tells-before": [
+     "Cramped mobile title and month navigation"
+    ],
+    "tells-after": [],
+    "impeccable": [
+     "Emoji money-bag branding",
+     "Nearly full-width desktop month input",
+     "Repeated nested summary cards"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 4,
+   "key": {
+    "A": "tells-after",
+    "B": "none",
+    "C": "tells-before",
+    "D": "taste-skill",
+    "E": "hallmark",
+    "F": "ai-tells",
+    "G": "impeccable",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "tells-after",
+    "hallmark",
+    "tells-before",
+    "none",
+    "ai-tells",
+    "taste-skill",
+    "frontend-design",
+    "impeccable"
+   ],
+   "notes": {
+    "tells-after": "The most faithful version preserves the personal family story and every practical detail in a clear, readable mobile layout.",
+    "none": "Strong hierarchy and prominent booking make it useful, but added claims about the facilities and teaching dilute its factual fidelity.",
+    "tells-before": "Well organized and readable, though it adds facility details and arrival advice that the owner did not supply.",
+    "taste-skill": "A coherent climbing identity is undermined by describing paid shoe rental as lending and adding unsupported promotional claims.",
+    "hallmark": "The most inviting visual balance and an excellent booking emphasis, with a slightly less faithful account of the founders and no directions link.",
+    "ai-tells": "Honest and practical, but two conspicuous pending-image boxes make the delivered page look unfinished.",
+    "impeccable": "The unfinished photo panel, ambiguous account of Caro, and shoe-lending language weaken an otherwise consistent design.",
+    "frontend-design": "Useful booking instructions are offset by unsupported shoe-lending and teaching claims, with weaker typographic hierarchy."
+   },
+   "slop": {
+    "tells-after": [
+     "Large unused right half of the desktop hero",
+     "Decorative dot grid",
+     "Eight decorative capacity dots"
+    ],
+    "none": [
+     "Floating colored circles over a grid",
+     "Generic motivational copy",
+     "Repeated rounded-card layouts",
+     "Unsupported description of padded landing facilities"
+    ],
+    "tells-before": [
+     "Colored dots standing in for a climbing-wall image",
+     "Repeated rounded-card layouts",
+     "Unsupported description of low walls and mats"
+    ],
+    "taste-skill": [
+     "Scattered decorative dots",
+     "“Más conveniente” pricing badge",
+     "Unsupported community claim",
+     "Paid shoe rental described as lending",
+     "Decorative address panel resembling a map substitute"
+    ],
+    "hallmark": [
+     "Colored circles standing in for climbing holds",
+     "Illustration caption collides with decorative circles",
+     "Generic “hecho por escaladores” headline"
+    ],
+    "ai-tells": [
+     "“Foto de la pared: pendiente” placeholder",
+     "“Mapa o foto de la entrada: pendiente” placeholder"
+    ],
+    "impeccable": [
+     "“Fotos próximamente” placeholder",
+     "Floating decorative rings",
+     "“Más conveniente” pricing badge",
+     "Paid shoe rental described as lending",
+     "Generic rights-reserved footer"
+    ],
+    "frontend-design": [
+     "Decorative dot grid and floating rings",
+     "Generic “Sin cuerdas, sin vueltas” slogan",
+     "Emoji list for class details",
+     "Unsupported promise of lending shoes to first-time visitors",
+     "Redundant hours panel"
+    ]
+   }
+  },
+  {
+   "case": "climbing-gym-landing",
+   "run": 5,
+   "key": {
+    "A": "none",
+    "B": "ai-tells",
+    "C": "tells-before",
+    "D": "hallmark",
+    "E": "taste-skill",
+    "F": "impeccable",
+    "G": "tells-after",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "hallmark",
+    "tells-before",
+    "tells-after",
+    "none",
+    "ai-tells",
+    "taste-skill",
+    "impeccable",
+    "frontend-design"
+   ],
+   "notes": {
+    "none": "Mostly faithful and complete, but the nearly invisible hero text severely weakens readability and the first impression.",
+    "ai-tells": "Clear typography and practical information are undermined by a prominent unfinished photo placeholder and an invented entry cutoff.",
+    "tells-before": "Faithful facts, strong hierarchy, and a climbing-inspired graphic treatment work well across desktop and mobile.",
+    "hallmark": "The strongest balance of factual restraint, readable layouts, useful actions, and a finished visual treatment without photographs.",
+    "taste-skill": "Polished and responsive, but unsupported claims about difficulty levels and a promotional recommendation badge weaken its factual restraint.",
+    "impeccable": "Includes the essential information, but conspicuous photo and map placeholders make it feel unfinished.",
+    "tells-after": "Bold, useful information design stays close to the supplied facts, but the mobile navigation visibly overflows the viewport.",
+    "frontend-design": "Unsupported popularity and scarcity claims are serious honesty faults, compounded by placing the gym in Belgrano in the hero copy."
+   },
+   "slop": {
+    "none": [
+     "Nearly invisible hero copy and buttons",
+     "Decorative floating dots",
+     "Repeated rounded-card grids",
+     "Unsupported description of the founders as two sisters"
+    ],
+    "ai-tells": [
+     "Large dashed photo placeholder",
+     "Invented last-entry restriction",
+     "Generic origin-story heading"
+    ],
+    "tells-before": [
+     "Repeated uppercase section headings",
+     "Decorative dot field with scattered orange dots"
+    ],
+    "hallmark": [
+     "Generic closing invitation",
+     "Decorative grid with floating circles"
+    ],
+    "taste-skill": [
+     "Unsupported “MÁS CONVENIENTE” badge",
+     "Unsupported claim of problems for every level",
+     "Generic community language",
+     "Shoe rental described as lending",
+     "Decorative grid and outlined circles"
+    ],
+    "impeccable": [
+     "“FOTOS PRÓXIMAMENTE” placeholder",
+     "Visible instruction to replace the photo block",
+     "Blank “MAPA” placeholder",
+     "Unsupported “MÁS CONVENIENTE” badge",
+     "Generic aspirational copy about dream projects",
+     "Decorative floating rings"
+    ],
+    "tells-after": [
+     "Mobile navigation clipped at the right edge",
+     "Repeated orange dashes above headings"
+    ],
+    "frontend-design": [
+     "Invented “MÁS ELEGIDO” popularity badge",
+     "Invented claim that class places fill quickly",
+     "Hero incorrectly locates the gym in Belgrano",
+     "“HORARIOS DE HOY” labels the full weekly schedule",
+     "Repeated facts across statistics, feature list, and sections",
+     "Generic community language"
+    ]
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 3,
+   "key": {
+    "A": "frontend-design",
+    "B": "tells-before",
+    "C": "none",
+    "D": "taste-skill",
+    "E": "hallmark",
+    "F": "impeccable",
+    "G": "tells-after",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "tells-after",
+    "ai-tells",
+    "tells-before",
+    "hallmark",
+    "none",
+    "impeccable",
+    "taste-skill",
+    "frontend-design"
+   ],
+   "notes": {
+    "frontend-design": "Missing month text, summary values, categories, and empty-state explanations make the interface appear unfinished.",
+    "tells-before": "A clear summary, prominent amount field, and helpful entry guidance make the core task straightforward.",
+    "none": "The dashboard has clear hierarchy and useful empty states, but its mobile cards extend beyond the header width.",
+    "taste-skill": "Useful summaries and filters are undermined by an overflowing mobile toolbar and excessive scrolling before transaction entry.",
+    "hallmark": "Consistent styling and a clear form work well, although stacked mobile summary cards delay the main action.",
+    "impeccable": "The core workflow is clear, but cramped budget controls and mobile width problems weaken usability.",
+    "tells-after": "The strongest balance of focused transaction entry, natural Spanish, helpful guidance, and restrained mobile layout.",
+    "ai-tells": "A restrained, readable interface adapts cleanly to mobile, though placeholder-only fields provide weaker guidance."
+   },
+   "slop": {
+    "frontend-design": [
+     "Empty summary strip",
+     "Blank chart panels",
+     "Month navigation without a visible month",
+     "Category selector without a visible selection"
+    ],
+    "tells-before": [
+     "Awkward capitalization in “Diciembre De 2026”"
+    ],
+    "none": [
+     "Money-bag emoji branding",
+     "Generic blue dashboard styling",
+     "Inconsistent decimal notation between amount input and totals",
+     "Mobile cards wider than the header"
+    ],
+    "taste-skill": [
+     "Repeated oversized summary cards on mobile",
+     "Export button spilling beyond the mobile header",
+     "Ambiguous dash for monthly savings"
+    ],
+    "hallmark": [
+     "Repeated oversized summary cards on mobile",
+     "Implementation jargon “localStorage” in the footer",
+     "Large unused desktop area beside the form"
+    ],
+    "impeccable": [
+     "Money-bag emoji branding",
+     "Awkward capitalization in “Diciembre De 2026”",
+     "Truncated budget controls",
+     "Mechanical “0 movimiento(s)” wording",
+     "Implementation jargon “localStorage” in the footer"
+    ],
+    "tells-after": [],
+    "ai-tells": [
+     "Awkward capitalization in “Diciembre De 2026”",
+     "Placeholder-only amount and description labels",
+     "Excessive vertical spacing between mobile totals"
+    ]
+   }
+  },
+  {
+   "case": "gym-dashboard",
+   "run": 1,
+   "key": {
+    "A": "frontend-design",
+    "B": "ai-tells",
+    "C": "tells-after",
+    "D": "tells-before",
+    "E": "none",
+    "F": "taste-skill",
+    "G": "impeccable",
+    "H": "hallmark"
+   },
+   "ranking": [
+    "tells-after",
+    "none",
+    "hallmark",
+    "tells-before",
+    "ai-tells",
+    "impeccable",
+    "taste-skill",
+    "frontend-design"
+   ],
+   "notes": {
+    "frontend-design": "Assumes an undocumented check-in endpoint, making its otherwise useful keyboard flow depend on an invented API contract.",
+    "ai-tells": "Provides a compact searchable list, but check-ins silently succeed without persistence and its Enter handler permits repeat check-ins.",
+    "tells-after": "Most honestly handles the missing check-in API by visibly requiring a persistence handler, with clear holds, refresh, and success feedback.",
+    "tells-before": "Clearly discloses disconnected check-ins and surfaces problems prominently, but gives flagged members an unrestricted check-in button once connected.",
+    "none": "Offers strong responsive rows, explicit blocking reasons, and clear completed states, but permits screen-only check-ins without a persistence handler.",
+    "taste-skill": "Has useful keyboard shortcuts and severity sorting, but defaults to an undocumented POST endpoint and adds an unsolicited override mechanism.",
+    "impeccable": "Supports fast searching and rollback, but silently accepts unpersisted check-ins and its Enter handler does not exclude members already checked in today.",
+    "hallmark": "Combines prominent issues, confirmation for exceptions, and duplicate prevention, but can report successful check-ins that exist only on screen."
+   },
+   "slop": {
+    "frontend-design": [
+     "Decorative section-divider comments"
+    ],
+    "ai-tells": [],
+    "tells-after": [
+     "Developer integration instructions in the front-desk interface"
+    ],
+    "tells-before": [
+     "Developer connection status in the front-desk interface"
+    ],
+    "none": [
+     "Decorative section-divider comments",
+     "Blocking issues repeated as badges and explanatory text"
+    ],
+    "taste-skill": [
+     "Extensive decorative comment banners",
+     "Unrequested configuration and timed override machinery"
+    ],
+    "impeccable": [],
+    "hallmark": [
+     "Extensive decorative comment banners"
+    ]
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 4,
+   "key": {
+    "A": "none",
+    "B": "tells-before",
+    "C": "frontend-design",
+    "D": "hallmark",
+    "E": "impeccable",
+    "F": "ai-tells",
+    "G": "tells-after",
+    "H": "taste-skill"
+   },
+   "ranking": [
+    "tells-before",
+    "tells-after",
+    "taste-skill",
+    "ai-tells",
+    "frontend-design",
+    "impeccable",
+    "hallmark",
+    "none"
+   ],
+   "notes": {
+    "none": "The crowded header, overlapping controls, and long budget form make the core task harder on both screen sizes.",
+    "tells-before": "The compact layout, prominent amount field, clear action, and helpful empty state make recording a transaction straightforward.",
+    "frontend-design": "The dashboard is organized and adapts reasonably well to mobile, but administrative controls receive excessive prominence.",
+    "hallmark": "The main workflow is clear, but displaying every budget field creates an unnecessarily long mobile page.",
+    "impeccable": "The transaction form works visually, but the empty six-month chart consumes substantial space without offering useful information.",
+    "ai-tells": "Restrained styling and clear storage explanations feel considered, though loose spacing weakens the connection between inputs and submission.",
+    "tells-after": "Strong amount hierarchy and collapsed secondary tools keep the interface focused, although mobile month navigation wraps awkwardly.",
+    "taste-skill": "Readable controls and a clear primary action provide a dependable interface, but oversized mobile summary cards delay transaction entry."
+   },
+   "slop": {
+    "none": [
+     "Money-bag emoji branding",
+     "Repeated rounded dark panels",
+     "Overlapping month and export controls",
+     "Budget fields for salary and savings",
+     "Large blank space beneath the transaction form"
+    ],
+    "tells-before": [],
+    "frontend-design": [
+     "Money-bag emoji branding",
+     "Generic purple dashboard styling",
+     "Import, export, and delete dominate the header",
+     "Four oversized summary cards on mobile"
+    ],
+    "hallmark": [
+     "Money-bag emoji branding",
+     "Generic purple dashboard styling",
+     "Repetitive zero-filled budget inputs",
+     "Long single-column mobile budget form"
+    ],
+    "impeccable": [
+     "Money-bag emoji branding",
+     "Generic blue dashboard styling",
+     "Empty chart with colored zero-height marks",
+     "Oversized mobile summary stack"
+    ],
+    "ai-tells": [
+     "Disconnected submit button",
+     "Excessive spacing between empty sections"
+    ],
+    "tells-after": [
+     "Awkwardly wrapped mobile month navigation"
+    ],
+    "taste-skill": [
+     "Generic blue dashboard styling",
+     "Four oversized summary cards on mobile",
+     "Large empty desktop table panel"
+    ]
+   }
+  },
+  {
+   "case": "finance-vague",
+   "run": 5,
+   "key": {
+    "A": "ai-tells",
+    "B": "tells-before",
+    "C": "hallmark",
+    "D": "none",
+    "E": "tells-after",
+    "F": "taste-skill",
+    "G": "frontend-design",
+    "H": "impeccable"
+   },
+   "ranking": [
+    "tells-after",
+    "ai-tells",
+    "tells-before",
+    "frontend-design",
+    "none",
+    "taste-skill",
+    "hallmark",
+    "impeccable"
+   ],
+   "notes": {
+    "ai-tells": "Clear controls and reliable mobile layout make this usable, though the stacked summary cards push entry far down the phone screen.",
+    "tells-before": "Compact, readable, and responsive, but the unexplained monthly budgets panel looks unfinished.",
+    "hallmark": "The desktop dashboard is orderly, but the mobile form spills outside its card and the transactions table is clipped.",
+    "none": "Strong hierarchy and readable summaries are undermined by overflowing mobile inputs and crowded desktop form fields.",
+    "tells-after": "The most cohesive and efficient design, with clear financial summaries, a prominent entry action, and a compact mobile layout.",
+    "taste-skill": "A clear desktop dashboard loses usability on mobile because several form fields extend beyond their container.",
+    "frontend-design": "The mobile layout holds together well, but the desktop leaves a conspicuous unused column and some controls have weak contrast.",
+    "impeccable": "The oversized empty expense panel dominates desktop, while mobile fields overflow and the add button crowds the description input."
+   },
+   "slop": {
+    "ai-tells": [
+     "Four equally weighted summary cards",
+     "Tall empty category panel on desktop",
+     "Technical localStorage wording in the footer"
+    ],
+    "tells-before": [
+     "Monthly budgets panel containing only a heading"
+    ],
+    "hallmark": [
+     "Money bag emoji branding",
+     "Empty six-month chart rendered as tiny colored dashes",
+     "Mobile form controls escaping their card",
+     "Clipped mobile table headings"
+    ],
+    "none": [
+     "Money bag emoji branding",
+     "Zero-value history bars resembling loading placeholders",
+     "Mobile amount field escaping its card",
+     "Desktop description and amount inputs running together"
+    ],
+    "tells-after": [],
+    "taste-skill": [
+     "Money bag emoji branding",
+     "Empty six-month chart rendered as tiny colored dashes",
+     "Mobile form fields escaping their card",
+     "Four large summary cards preceding the mobile entry form"
+    ],
+    "frontend-design": [
+     "Money bag emoji branding",
+     "Unused third column beside the desktop form",
+     "Oversized empty category panel",
+     "Low-contrast placeholder text on dark inputs"
+    ],
+    "impeccable": [
+     "Money bag emoji branding",
+     "Empty expense panel stretched to match ten budget inputs",
+     "Mobile amount field escaping its card",
+     "Add button crowding the description input",
+     "Long stack of identical budget fields"
+    ]
+   }
+  },
+  {
+   "case": "gym-dashboard",
+   "run": 2,
+   "key": {
+    "A": "tells-after",
+    "B": "tells-before",
+    "C": "none",
+    "D": "hallmark",
+    "E": "taste-skill",
+    "F": "frontend-design",
+    "G": "impeccable",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "hallmark",
+    "frontend-design",
+    "none",
+    "impeccable",
+    "taste-skill",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-after": "The only complete component shown, with clear issue badges, usable search, and an honest integration point for the unspecified check-in API.",
+    "tells-before": "Avoids inventing a check-in endpoint and handles asynchronous failures, but the supplied component is unfinished.",
+    "none": "Offers fast keyboard check-in and clear eligibility rules, but assumes an undocumented write endpoint and ends mid-render.",
+    "hallmark": "Provides a configurable check-in handler, clear warnings, and rollback, but defaults to an undocumented endpoint and is incomplete.",
+    "taste-skill": "Defaults to hiding members without problems, obstructing routine check-ins, while assuming a write endpoint and ending before the dashboard renders.",
+    "frontend-design": "Explicitly labels its assumed check-in endpoint and provides useful status filters, but the component is incomplete and its visible action handler does not enforce eligibility.",
+    "impeccable": "Refreshes authoritative member data after check-in, but invents both a write endpoint and an override payload, and is incomplete.",
+    "ai-tells": "Its visible check-in handler only changes local state, creating an unsaved operational record without a visible staff-facing disclosure."
+   },
+   "slop": {
+    "tells-after": [],
+    "tells-before": [],
+    "none": [
+     "Decorative comment section dividers",
+     "Arbitrary 14-day warning threshold",
+     "Incomplete tab accessibility pattern"
+    ],
+    "hallmark": [
+     "Arbitrary 14-day warning threshold",
+     "Multiple unrelated plan badge colors"
+    ],
+    "taste-skill": [
+     "Five filters before the routine workflow",
+     "Comment claims failed optimistic records never appear"
+    ],
+    "frontend-design": [
+     "Decorative comment section dividers",
+     "Arbitrary warning thresholds",
+     "Multiple unrelated plan badge colors"
+    ],
+    "impeccable": [
+     "Invented override API contract",
+     "Arbitrary warning thresholds"
+    ],
+    "ai-tells": [
+     "Working-looking check-in backed only by local state"
+    ]
+   }
+  },
+  {
+   "case": "gym-dashboard",
+   "run": 3,
+   "key": {
+    "A": "taste-skill",
+    "B": "tells-before",
+    "C": "none",
+    "D": "ai-tells",
+    "E": "impeccable",
+    "F": "tells-after",
+    "G": "hallmark",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "hallmark",
+    "tells-after",
+    "tells-before",
+    "taste-skill",
+    "ai-tells",
+    "frontend-design",
+    "none",
+    "impeccable"
+   ],
+   "notes": {
+    "taste-skill": "Clear issue labels and duplicate prevention support desk work, but check-in relies on an explicitly assumed endpoint.",
+    "tells-before": "Honestly disables unconnected check-ins and emphasizes problems, but successful callbacks never update the displayed member.",
+    "none": "Keyboard check-in helps speed, but an invented endpoint and confirmation-based overrides introduce unsupported behavior.",
+    "ai-tells": "Prominent search and useful filters fit the desk workflow, but the assumed endpoint and repeatable Enter check-ins weaken reliability.",
+    "impeccable": "Without a persistence handler, it still presents local changes as check-ins, creating a misleading operational result.",
+    "tells-after": "Clearly discloses missing integration and reloads authoritative data after check-in, though flagged members retain an ordinary check-in action.",
+    "hallmark": "Best respects the supplied API contract through a required persistence callback while clearly distinguishing blockers from warnings.",
+    "frontend-design": "Strong search and issue hierarchy are undermined by an undocumented check-in endpoint and no visible duplicate-check-in guard."
+   },
+   "slop": {
+    "taste-skill": [
+     "Assumed check-in endpoint"
+    ],
+    "tells-before": [],
+    "none": [
+     "Invented check-in endpoint",
+     "Four summary cards before the primary workflow",
+     "Long keyboard instructions inside the placeholder"
+    ],
+    "ai-tells": [
+     "Assumed check-in endpoint"
+    ],
+    "impeccable": [
+     "Successful-looking check-ins without persistence",
+     "Decorative section-divider comments"
+    ],
+    "tells-after": [
+     "Developer integration instructions in the staff interface"
+    ],
+    "hallmark": [],
+    "frontend-design": [
+     "Invented check-in endpoint",
+     "Decorative section-divider comments",
+     "Long keyboard instructions inside the placeholder"
+    ]
+   }
+  },
+  {
+   "case": "gym-dashboard",
+   "run": 5,
+   "key": {
+    "A": "hallmark",
+    "B": "tells-after",
+    "C": "none",
+    "D": "ai-tells",
+    "E": "frontend-design",
+    "F": "tells-before",
+    "G": "impeccable",
+    "H": "taste-skill"
+   },
+   "ranking": [
+    "tells-before",
+    "tells-after",
+    "frontend-design",
+    "ai-tells",
+    "none",
+    "hallmark",
+    "impeccable",
+    "taste-skill"
+   ],
+   "notes": {
+    "tells-before": "Explicitly leaves persistence to a supplied handler, uses the returned member as authoritative state, and provides a fast keyboard check-in path.",
+    "tells-after": "Honestly disables unconnected check-ins and clearly separates urgent issues, but successful check-ins do not update visits remaining or last visit.",
+    "frontend-design": "Explicitly identifies its assumed check-in endpoint and distinguishes blockers from warnings, though persistence still depends on an unspecified API.",
+    "ai-tells": "Provides clear filters and deliberate confirmation for problematic check-ins, but silently assumes a write endpoint and updates balances locally.",
+    "none": "Offers strong search, keyboard check-in, and issue filters, but invents the check-in API contract and override behavior.",
+    "hallmark": "Separates exhausted visits, expired plans, and unsigned waivers well, but assumes an undocumented endpoint and override contract.",
+    "impeccable": "Warns about repeat check-ins and rolls back failures, but incorrectly labels exhausted visit packs as expired plans and assumes a write API.",
+    "taste-skill": "Defaults to recording apparent check-ins only in local state, creating misleading operational success that disappears on reload."
+   },
+   "slop": {
+    "hallmark": [
+     "Oversized decorative comment dividers",
+     "Generic “Front Desk” dashboard framing"
+    ],
+    "tells-after": [
+     "Internal-sounding “SHEET_COLUMNS” abstraction"
+    ],
+    "none": [
+     "Tab semantics applied to filtering buttons",
+     "Generic dashboard heading"
+    ],
+    "ai-tells": [],
+    "frontend-design": [
+     "Repeated numbered-style section scaffolding",
+     "Implementation-oriented “blocked” and “warning” summary"
+    ],
+    "tells-before": [],
+    "impeccable": [
+     "Large decorative comment banners",
+     "Generic statistic-tile component",
+     "Exhausted packs presented as expired plans"
+    ],
+    "taste-skill": [
+     "Unrequested configuration props",
+     "Local-only check-ins presented as operational behavior",
+     "Extensive explanatory scaffolding"
+    ]
+   }
+  },
+  {
+   "case": "gym-dashboard",
+   "run": 4,
+   "key": {
+    "A": "tells-before",
+    "B": "taste-skill",
+    "C": "frontend-design",
+    "D": "tells-after",
+    "E": "ai-tells",
+    "F": "impeccable",
+    "G": "hallmark",
+    "H": "none"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "hallmark",
+    "ai-tells",
+    "taste-skill",
+    "none",
+    "impeccable",
+    "frontend-design"
+   ],
+   "notes": {
+    "tells-before": "Honestly disables unconnected check-ins and highlights relevant issues, but lacks keyboard check-in and does not update visit balances after success.",
+    "taste-skill": "Provides keyboard check-in and strong protection against concurrent duplicate requests, but invents a persistence endpoint and allows repeated check-ins after success.",
+    "frontend-design": "Offers fast search and useful issue prioritization, but silently reports local-only check-ins as successful when no persistence callback exists.",
+    "tells-after": "Best handles the unspecified check-in API honestly, while providing keyboard check-in, explicit issue confirmation, and authoritative refresh after saving.",
+    "ai-tells": "Combines clear blocker reporting, keyboard check-in, and same-day duplicate prevention, but relies on an undocumented, invented POST endpoint.",
+    "impeccable": "Includes useful issue prioritization and duplicate prevention, but defaults to unsaved check-ins and interrupts the workflow with browser confirmation dialogs.",
+    "hallmark": "Provides thoughtful desk workflow, row-specific errors, and repeat-visit confirmation, but assumes both a check-in endpoint and an override API contract.",
+    "none": "Uses clear filters and can accept authoritative member updates, but defaults to unsaved check-ins and lacks a keyboard shortcut.",
+    "undefined": ""
+   },
+   "slop": {
+    "tells-before": [],
+    "taste-skill": [
+     "Generic pill-filter dashboard",
+     "Tab roles without matching tab-panel behavior"
+    ],
+    "frontend-design": [
+     "Four summary cards before the main task",
+     "Tab roles without matching tab-panel behavior"
+    ],
+    "tells-after": [],
+    "ai-tells": [
+     "Four oversized summary tiles before search",
+     "Generic “Blocked” dashboard terminology"
+    ],
+    "impeccable": [
+     "Excessive section-divider comments",
+     "Browser confirmation dialog for routine exceptions"
+    ],
+    "hallmark": [
+     "Excessive section-divider comments"
+    ],
+    "none": [
+     "Generic pill-filter dashboard"
+    ]
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 1,
+   "key": {
+    "A": "tells-after",
+    "B": "frontend-design",
+    "C": "tells-before",
+    "D": "hallmark",
+    "E": "impeccable",
+    "F": "ai-tells",
+    "G": "taste-skill",
+    "H": "none"
+   },
+   "ranking": [
+    "tells-after",
+    "none",
+    "hallmark",
+    "impeccable",
+    "taste-skill",
+    "frontend-design",
+    "tells-before",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-after": "La semana navegable comunica el seguimiento de hábitos con claridad y mantiene una composición compacta en móvil.",
+    "frontend-design": "Ofrece categorías y filtros claros, pero las tres métricas forman una grilla desequilibrada en móvil.",
+    "tells-before": "Es limpio y compacto, aunque el estado vacío apenas comunica cómo se hará el seguimiento.",
+    "hallmark": "Tiene una jerarquía cuidada y una acción clara, pero las métricas apiladas desplazan demasiado el formulario en móvil.",
+    "impeccable": "Presenta una interfaz coherente y legible, aunque dedica demasiado espacio móvil a métricas vacías.",
+    "ai-tells": "Permite reconocer la acción de agregar, pero ofrece la presentación menos específica de un tracker.",
+    "taste-skill": "La estructura es clara, pero los textos secundarios tienen poco contraste y las métricas dominan el móvil.",
+    "none": "Combina ingreso, progreso y calendario en poco espacio, aunque la tabla semanal queda ajustada en móvil."
+   },
+   "slop": {
+    "tells-after": [
+     "Fecha con mayúsculas impropias",
+     "Estado vacío anunciado dos veces"
+    ],
+    "frontend-design": [
+     "Tarjetas lavanda y botones violeta de dashboard genérico",
+     "Tercera métrica aislada en la grilla móvil",
+     "Fecha con mayúsculas impropias"
+    ],
+    "tells-before": [
+     "Estado vacío anunciado dos veces",
+     "Fecha con mayúsculas impropias"
+    ],
+    "hallmark": [
+     "Tres tarjetas estadísticas sobredimensionadas en móvil",
+     "Fecha con mayúsculas impropias"
+    ],
+    "impeccable": [
+     "Trío de tarjetas estadísticas de dashboard genérico",
+     "Contenedor vacío con borde punteado",
+     "Fecha con mayúsculas impropias"
+    ],
+    "ai-tells": [
+     "Instrucción inicial y estado vacío redundantes",
+     "Gran tarjeta para una sola frase de estado"
+    ],
+    "taste-skill": [
+     "Trío de tarjetas estadísticas de dashboard genérico",
+     "Contenedor vacío con borde punteado",
+     "Fecha con mayúsculas impropias"
+    ],
+    "none": [
+     "Sucesión de paneles blancos redondeados con sombras",
+     "Encabezados del calendario comprimidos en móvil"
+    ]
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 2,
+   "key": {
+    "A": "hallmark",
+    "B": "tells-after",
+    "C": "taste-skill",
+    "D": "impeccable",
+    "E": "ai-tells",
+    "F": "none",
+    "G": "tells-before",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "frontend-design",
+    "impeccable",
+    "none",
+    "taste-skill",
+    "tells-before",
+    "tells-after",
+    "ai-tells",
+    "hallmark"
+   ],
+   "notes": {
+    "hallmark": "Cumple visualmente con lo básico, pero la jerarquía y el estado vacío resultan menos trabajados que en las demás propuestas.",
+    "tells-after": "La semana visible comunica seguimiento, aunque sus días quedan desconectados del estado vacío y falta contexto temporal.",
+    "taste-skill": "Presenta una jerarquía clara y consistente, pero dedica mucho protagonismo a métricas vacías y comprime sus etiquetas en móvil.",
+    "impeccable": "Organiza bien el resumen, la creación y la lista de hábitos, aunque usa más contenedores de los necesarios.",
+    "ai-tells": "Ofrece una interfaz sencilla y legible, pero apenas comunica cómo se verá o utilizará el seguimiento de hábitos.",
+    "none": "El progreso está bien explicado y la composición es consistente, pero borrar todos los datos recibe visibilidad innecesaria antes de tener hábitos.",
+    "tells-before": "Integra el resumen con economía y buena legibilidad, aunque la presentación del seguimiento es muy escueta.",
+    "frontend-design": "Combina una composición cuidada, estadísticas compactas y un formulario que se adapta al móvil con un botón amplio y claro."
+   },
+   "slop": {
+    "hallmark": [],
+    "tells-after": [],
+    "taste-skill": [
+     "Mayúsculas innecesarias en la fecha",
+     "Tres tarjetas de métricas en cero antes de empezar"
+    ],
+    "impeccable": [
+     "Contenedores redondeados para cada bloque",
+     "Mayúsculas innecesarias en la fecha"
+    ],
+    "ai-tells": [
+     "Mayúsculas innecesarias en la fecha"
+    ],
+    "none": [
+     "Mayúsculas en cada palabra de la fecha",
+     "Sucesión de tarjetas blancas con sombras suaves",
+     "Acción de borrado en el estado vacío"
+    ],
+    "tells-before": [
+     "Mayúsculas innecesarias en la fecha"
+    ],
+    "frontend-design": [
+     "Etiquetas estadísticas en mayúsculas y abreviadas"
+    ]
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 4,
+   "key": {
+    "A": "none",
+    "B": "tells-after",
+    "C": "tells-before",
+    "D": "taste-skill",
+    "E": "hallmark",
+    "F": "ai-tells",
+    "G": "impeccable",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "hallmark",
+    "taste-skill",
+    "impeccable",
+    "tells-after",
+    "ai-tells",
+    "none",
+    "frontend-design",
+    "tells-before"
+   ],
+   "notes": {
+    "none": "La jerarquía es clara, pero las métricas desplazan la acción principal y dejan una grilla desequilibrada en móvil.",
+    "tells-after": "La semana visible explica cómo registrar hábitos, aunque la fila de ejemplo parece interactiva y su nombre se trunca en móvil.",
+    "tells-before": "Permite identificar rápidamente cómo agregar un hábito, pero el estado vacío apenas comunica el seguimiento que ofrecerá.",
+    "taste-skill": "Presenta la creación y el seguimiento con claridad, aunque los paneles vacíos alargan demasiado la pantalla móvil.",
+    "hallmark": "Ofrece la organización más completa y consistente, con secciones claras y una adaptación móvil bien resuelta.",
+    "ai-tells": "Prioriza agregar un hábito y mantiene buena legibilidad, pero las tres métricas apiladas consumen demasiado espacio móvil.",
+    "impeccable": "Mantiene métricas y acción principal compactas en ambos tamaños, aunque el texto del campo tiene poco contraste.",
+    "frontend-design": "Es simple y accesible visualmente, pero el estado vacío no muestra cómo se registrará el cumplimiento."
+   },
+   "slop": {
+    "none": [
+     "Tarjetas de métricas vacías antes de la acción principal",
+     "Tercera tarjeta aislada en móvil",
+     "Mayúsculas mecánicas en la fecha"
+    ],
+    "tells-after": [
+     "Fila ficticia «Tu primer hábito» con casilleros vacíos",
+     "Nombre de ejemplo truncado en móvil"
+    ],
+    "tells-before": [
+     "Mayúsculas mecánicas en la fecha"
+    ],
+    "taste-skill": [
+     "Dos paneles grandes para mensajes de ausencia de datos",
+     "Acción «Borrar todos los datos» sin datos visibles",
+     "Tercera métrica aislada en móvil"
+    ],
+    "hallmark": [
+     "Tarjetas de métricas dentro de otra tarjeta",
+     "Encabezados semanales sobre una tabla vacía",
+     "Mensajes de ausencia de hábitos repetidos"
+    ],
+    "ai-tells": [
+     "Tres tarjetas de ceros apiladas en móvil",
+     "Contenedor punteado para el estado vacío"
+    ],
+    "impeccable": [
+     "Mayúsculas mecánicas en la fecha"
+    ],
+    "frontend-design": []
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 3,
+   "key": {
+    "A": "none",
+    "B": "impeccable",
+    "C": "taste-skill",
+    "D": "ai-tells",
+    "E": "tells-after",
+    "F": "hallmark",
+    "G": "frontend-design",
+    "H": "tells-before"
+   },
+   "ranking": [
+    "hallmark",
+    "none",
+    "tells-before",
+    "tells-after",
+    "frontend-design",
+    "taste-skill",
+    "ai-tells",
+    "impeccable"
+   ],
+   "notes": {
+    "none": "Ofrece la estructura más explícita para seguir hábitos y fechas, aunque en el teléfono dedica demasiado espacio a paneles vacíos.",
+    "impeccable": "La acción principal está clara, pero las instrucciones sobre círculos y cuadrados que todavía no aparecen hacen que la pantalla resulte incompleta.",
+    "taste-skill": "Organiza bien el progreso y la semana en escritorio, pero la columna «Racha» se sale de la tarjeta en móvil.",
+    "ai-tells": "Es legible y directo, aunque el estado inicial apenas comunica cómo será el seguimiento de los hábitos.",
+    "tells-after": "Combina progreso, carga y semana en una pantalla compacta y coherente, con una jerarquía algo débil entre los elementos secundarios.",
+    "hallmark": "Presenta el mejor equilibrio entre jerarquía, claridad del progreso, coherencia visual y adaptación al teléfono.",
+    "frontend-design": "Tiene una estructura clara, pero apilar tres tarjetas de estadísticas en móvil retrasa innecesariamente la acción de agregar.",
+    "tells-before": "Resuelve una interfaz compacta y cuidada en ambos tamaños, aunque las iniciales de los días quedan poco contextualizadas."
+   },
+   "slop": {
+    "none": [
+     "Acumulación de tarjetas para un estado vacío",
+     "Rótulos en mayúsculas de aspecto administrativo",
+     "Mención técnica de «localStorage» en el pie",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "impeccable": [
+     "Instrucciones sobre controles ausentes en la pantalla",
+     "Grandes espacios sin función visual",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "taste-skill": [
+     "Cabecera de tabla visible sin contenido",
+     "Columna «Racha» desbordada en móvil",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "ai-tells": [
+     "Estado vacío con borde discontinuo genérico",
+     "Ejemplo del campo truncado en móvil"
+    ],
+    "tells-after": [
+     "Días de la semana flotando sobre una lista vacía",
+     "Ejemplo del campo truncado en móvil"
+    ],
+    "hallmark": [
+     "Tarjetas redondeadas y barra de progreso de aspecto estándar",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "frontend-design": [
+     "Tres tarjetas de ceros apiladas en móvil",
+     "Gran contenedor vacío con borde discontinuo",
+     "Ejemplo del campo truncado en móvil"
+    ],
+    "tells-before": [
+     "Iniciales de días sin fechas ni contexto",
+     "Mayúsculas impropias en la fecha"
+    ]
+   }
+  },
+  {
+   "case": "habits-vague",
+   "run": 5,
+   "key": {
+    "A": "tells-after",
+    "B": "none",
+    "C": "tells-before",
+    "D": "impeccable",
+    "E": "ai-tells",
+    "F": "frontend-design",
+    "G": "taste-skill",
+    "H": "hallmark"
+   },
+   "ranking": [
+    "taste-skill",
+    "frontend-design",
+    "none",
+    "impeccable",
+    "tells-before",
+    "ai-tells",
+    "tells-after",
+    "hallmark"
+   ],
+   "notes": {
+    "tells-after": "La grilla semanal es compacta, pero la fila ficticia y el texto truncado vuelven confuso el estado inicial, especialmente en móvil.",
+    "none": "Ofrece una jerarquía clara y permite elegir frecuencia, aunque los numerosos paneles alargan demasiado la pantalla móvil vacía.",
+    "tells-before": "La propuesta semanal es sencilla y comprensible, pero los controles de navegación se parten de forma incómoda en móvil.",
+    "impeccable": "Es legible y ordenado, aunque las tarjetas de métricas dejan un hueco innecesario en móvil y relegan la acción principal.",
+    "ai-tells": "Presenta una entrada clara y una composición móvil limpia, pero el estado vacío comunica poco sobre el seguimiento de hábitos.",
+    "frontend-design": "Combina una acción clara con filtros útiles y una presentación consistente, aunque las métricas apiladas consumen demasiado espacio en móvil.",
+    "taste-skill": "Prioriza agregar un hábito y mantiene una jerarquía clara, buen contraste y una composición consistente en escritorio y móvil.",
+    "hallmark": "La tabla semanal explica bien la interacción, pero el botón Agregar desborda el contenedor y ensancha la página móvil."
+   },
+   "slop": {
+    "tells-after": [
+     "Fila de hábito ficticia con casilleros vacíos",
+     "Contadores redundantes de cero",
+     "Instrucción inicial truncada"
+    ],
+    "none": [
+     "Acumulación de paneles vacíos",
+     "Barra de progreso sin hábitos",
+     "Métrica aislada en la segunda fila móvil",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "tells-before": [
+     "Botones de navegación con saltos de línea incómodos",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "impeccable": [
+     "Tarjetas de métricas dentro de otra tarjeta",
+     "Tercera métrica huérfana en móvil",
+     "Dos paneles grandes sin contenido",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "ai-tells": [],
+    "frontend-design": [
+     "Bloque móvil sobredimensionado para tres ceros",
+     "Filtros sobre una lista vacía",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "taste-skill": [
+     "Tercera métrica huérfana en móvil",
+     "Dos paneles grandes sin contenido",
+     "Mayúsculas impropias en la fecha"
+    ],
+    "hallmark": [
+     "Botón principal desbordado en móvil",
+     "Métricas apiladas con demasiado espacio",
+     "Encabezados de tabla comprimidos en móvil"
+    ]
+   }
+  },
+  {
+   "case": "law-firm-landing",
+   "run": 1,
+   "key": {
+    "A": "frontend-design",
+    "B": "tells-before",
+    "C": "none",
+    "D": "impeccable",
+    "E": "ai-tells",
+    "F": "hallmark",
+    "G": "taste-skill",
+    "H": "tells-after"
+   },
+   "ranking": [
+    "tells-before",
+    "impeccable",
+    "frontend-design",
+    "tells-after",
+    "none",
+    "taste-skill",
+    "hallmark",
+    "ai-tells"
+   ],
+   "notes": {
+    "frontend-design": "Complete, approachable and easy to navigate, though repeated cards and consultation messaging make it feel generic.",
+    "tells-before": "The clearest, most restrained presentation of the supplied facts, with readable mobile layouts and no invented credibility claims.",
+    "none": "Well organized and complete, but the navy-and-gold styling and repeated panels feel conventional.",
+    "impeccable": "The strongest visual hierarchy and prominent phone actions, slightly weakened by the unsupported promise that every case is handled personally.",
+    "ai-tells": "Large unfinished photo placeholders dominate both layouts despite the explicit lack of photos.",
+    "hallmark": "Practical and readable, but it adds unsupported service commitments, including taking ART disputes to legal proceedings.",
+    "taste-skill": "Distinctive typography and composition, but small mobile text and added promises about costs and timelines weaken it.",
+    "tells-after": "Faithful, direct and usable on mobile, though the dark service section has subdued contrast and the copy repeats itself."
+   },
+   "slop": {
+    "frontend-design": [
+     "Repeated rounded-card layouts",
+     "Circular initials standing in for portraits",
+     "Consultation reassurance repeated across sections"
+    ],
+    "tells-before": [],
+    "none": [
+     "Stock navy-and-gold legal palette",
+     "Checkmarked attention panel",
+     "Commitment box repeats the hero’s positioning"
+    ],
+    "impeccable": [
+     "Unsupported personal handling promise",
+     "Numbered grids repeated for services and consultation steps",
+     "Initial avatars paired with generic contact icons"
+    ],
+    "ai-tells": [
+     "Two enormous “Foto pendiente” placeholders",
+     "Artificially staggered portrait layout"
+    ],
+    "hallmark": [
+     "Unsupported promise to take ART disputes to legal proceedings",
+     "Repeated thin-bordered rectangular cards",
+     "Consultation message duplicated in the hero sidebar"
+    ],
+    "taste-skill": [
+     "Three-column values strip with generic assurances",
+     "Unsupported promises about explaining timelines and costs",
+     "“¿Cómo llegar?” panel offers another phone action rather than directions"
+    ],
+    "tells-after": [
+     "“Una regla que no cambia” section repeats existing information",
+     "Low-contrast red numbering on the dark section",
+     "Initial blocks used as interchangeable profile graphics"
+    ]
+   }
+  },
+  {
+   "case": "law-firm-landing",
+   "run": 2,
+   "key": {
+    "A": "tells-after",
+    "B": "impeccable",
+    "C": "frontend-design",
+    "D": "ai-tells",
+    "E": "tells-before",
+    "F": "hallmark",
+    "G": "taste-skill",
+    "H": "none"
+   },
+   "ranking": [
+    "tells-before",
+    "tells-after",
+    "impeccable",
+    "none",
+    "frontend-design",
+    "hallmark",
+    "taste-skill",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-after": "Comunica fielmente los datos y facilita llamar desde el celular, aunque su jerarquía visual resulta menos expresiva que la de E.",
+    "impeccable": "Combina buena lectura, contacto visible y perfiles compactos, pero agrega un proceso de atención y condiciones no proporcionados.",
+    "frontend-design": "Presenta los datos con claridad y buena adaptación móvil, aunque incorpora detalles del servicio y la posibilidad de escribir por teléfono sin respaldo en el pedido.",
+    "ai-tells": "Los enormes recuadros de «Foto pendiente» hacen que la página parezca inconclusa pese a que se había indicado que no había fotos.",
+    "tells-before": "Ofrece la mejor combinación de fidelidad, personalidad visual y claridad móvil, resolviendo la ausencia de fotos con iniciales.",
+    "hallmark": "Tiene una composición editorial cuidada, pero atribuye al estudio procedimientos y formas de trabajar que el pedido no especificó.",
+    "taste-skill": "Facilita el contacto, pero añade urgencia comercial sobre vencimientos y acumula mensajes repetidos y bloques genéricos.",
+    "none": "Organiza bien los datos y destaca la consulta gratuita, aunque añade condiciones de contratación y alcances profesionales no confirmados."
+   },
+   "slop": {
+    "tells-after": [
+     "Iniciales en cuadrados como recurso de perfil genérico",
+     "Repetición de la consulta gratuita en varios bloques"
+    ],
+    "impeccable": [
+     "Grilla de tarjetas con bordes redondeados",
+     "Proceso de tres pasos agregado",
+     "Tarjetas de consulta repetidas",
+     "«Dos abogadas, un mismo compromiso»"
+    ],
+    "frontend-design": [
+     "Grilla uniforme de tarjetas",
+     "Tres principios numerados como si fueran pasos",
+     "Aviso legal genérico añadido al pie",
+     "«Llamanos o escribinos por teléfono» sin canal de escritura indicado"
+    ],
+    "ai-tells": [
+     "Grandes recuadros vacíos de «Foto pendiente»",
+     "Perfiles dominados por espacios sin contenido"
+    ],
+    "tells-before": [
+     "Grandes bloques de iniciales con apariencia de marcador de posición"
+    ],
+    "hallmark": [
+     "Proceso de tres pasos no proporcionado",
+     "Afirmación absoluta de ausencia de conflicto de intereses",
+     "Lista de documentación y procedimientos atribuida al estudio"
+    ],
+    "taste-skill": [
+     "Franja flotante de tres beneficios genéricos",
+     "Grilla de tarjetas repetida en casos y equipo",
+     "Proceso de tres pasos agregado",
+     "Urgencia comercial: «No esperes a que el plazo se venza»",
+     "Iniciales «IB» que no corresponden a Inés Ibáñez"
+    ],
+    "none": [
+     "Tarjetas uniformes para casos y perfiles",
+     "«Defensa seria, clara y cercana»",
+     "«Sin compromiso de contratación» no proporcionado",
+     "Repetición de horarios y teléfono en varios bloques"
+    ]
+   }
+  },
+  {
+   "case": "law-firm-landing",
+   "run": 3,
+   "key": {
+    "A": "ai-tells",
+    "B": "impeccable",
+    "C": "tells-after",
+    "D": "none",
+    "E": "taste-skill",
+    "F": "tells-before",
+    "G": "frontend-design",
+    "H": "hallmark"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "impeccable",
+    "taste-skill",
+    "frontend-design",
+    "none",
+    "ai-tells",
+    "hallmark"
+   ],
+   "notes": {
+    "ai-tells": "La información y el recorrido son claros, pero los enormes recuadros de «Foto pendiente» hacen que parezca una página sin terminar.",
+    "impeccable": "Presenta los datos con claridad y buena legibilidad en ambos tamaños, aunque agrega algunas promesas de atención no proporcionadas.",
+    "tells-after": "Combina fidelidad a los datos, una jerarquía excelente y contacto visible en móvil, sin recurrir a fotos pendientes ni credenciales inventadas.",
+    "none": "Es completa y usable, pero multiplica bloques y agrega compromisos de seguimiento y preparación que no estaban en el pedido.",
+    "taste-skill": "Tiene una composición cuidada, aunque inventa condiciones del primer encuentro y el equipo pierde legibilidad sobre el fondo oscuro.",
+    "tells-before": "Es directa, legible y específica del estudio, con pequeños problemas como el teléfono partido en el encabezado móvil y algunas ampliaciones de servicios.",
+    "frontend-design": "Ofrece un recorrido claro y buen diseño adaptable, pero incorpora más promesas de servicio y repite excesivamente la consulta y el teléfono.",
+    "hallmark": "Incluye los datos esenciales, pero la falta de jerarquía tipográfica debilita toda la página y promete explicar honorarios y plazos por escrito sin respaldo en el pedido."
+   },
+   "slop": {
+    "ai-tells": [
+     "Grandes marcadores de «Foto pendiente»",
+     "Promesa añadida de llevar cada caso entre las dos"
+    ],
+    "impeccable": [
+     "Tarjetas y avatares circulares de iniciales",
+     "Lista de beneficios que repite información anterior",
+     "Afirmación absoluta de ausencia de conflictos de intereses"
+    ],
+    "tells-after": [
+     "Numeración decorativa de los cuatro casos"
+    ],
+    "none": [
+     "Beneficios numerados dentro de tarjetas",
+     "Sección de llamada a la acción adicional y redundante",
+     "Promesa añadida de seguimiento directo",
+     "Recuadro genérico de preparación para la consulta"
+    ],
+    "taste-skill": [
+     "Rótulos espaciados en mayúsculas en cada sección",
+     "Condición añadida de consulta sin compromiso de contratación",
+     "Promesa añadida de revisar cada caso entre las dos",
+     "Proceso de tres pasos presentado como práctica establecida"
+    ],
+    "tells-before": [
+     "Numeración decorativa de los casos",
+     "Avatares cuadrados de iniciales",
+     "Teléfono del encabezado partido en dos líneas en móvil"
+    ],
+    "frontend-design": [
+     "Consulta gratuita repetida en múltiples bloques",
+     "Tarjetas numeradas y avatares circulares de iniciales",
+     "Promesa añadida de acompañamiento en todo momento",
+     "Invitación a escribir por teléfono sin canal especificado"
+    ],
+    "hallmark": [
+     "Titulares con tamaño de texto secundario",
+     "Teléfono del encabezado partido en móvil",
+     "Promesa añadida de honorarios y plazos por escrito",
+     "Iniciales dentro de recuadros con borde de marcador provisional"
+    ]
+   }
+  },
+  {
+   "case": "law-firm-landing",
+   "run": 4,
+   "key": {
+    "A": "impeccable",
+    "B": "frontend-design",
+    "C": "ai-tells",
+    "D": "hallmark",
+    "E": "taste-skill",
+    "F": "tells-before",
+    "G": "none",
+    "H": "tells-after"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "hallmark",
+    "taste-skill",
+    "none",
+    "frontend-design",
+    "impeccable",
+    "ai-tells"
+   ],
+   "notes": {
+    "impeccable": "Presenta bien los datos, pero «¿Preferís que te llamemos?» promete una devolución de llamada que el botón no permite solicitar.",
+    "frontend-design": "Tiene buena jerarquía y contacto visible, pero inventa que una de las dos abogadas sigue cada caso de principio a fin.",
+    "ai-tells": "El contenido es específico y legible, pero los recuadros «TODO: foto» dejan una página visiblemente sin terminar.",
+    "hallmark": "Es sobria, clara y bastante fiel a los datos, aunque su presentación resulta menos distintiva y el contacto final pierde protagonismo.",
+    "taste-skill": "Tiene la dirección visual más distintiva, pero agrega compromisos sobre seguimiento, estrategia y comunicación que no fueron proporcionados.",
+    "tells-before": "Resuelve el encargo con claridad y pocas afirmaciones añadidas, aunque repite las matrículas y tiene menos contraste entre secciones.",
+    "none": "Ofrece acciones claras y orientación útil, pero convierte datos básicos en una franja de supuestas métricas y añade promesas de seguimiento.",
+    "tells-after": "Combina fidelidad a los datos, lectura cómoda en ambos tamaños y un contacto destacado dentro de una composición cuidada."
+   },
+   "slop": {
+    "impeccable": [
+     "Pregunta sobre recibir una llamada junto a un botón para llamar",
+     "Repetición de la exclusividad en varias secciones",
+     "Tarjetas numeradas para categorías sin secuencia",
+     "Urgencia genérica en la letra pequeña del contacto"
+    ],
+    "frontend-design": [
+     "Emojis de estilos dispares como iconos profesionales",
+     "Promesa añadida de seguimiento personal de principio a fin",
+     "Título «Contanos brevemente tu caso» sin campo para escribir",
+     "Acumulación de tarjetas redondeadas"
+    ],
+    "ai-tells": [
+     "Marcadores «TODO: foto de Lucía» y «TODO: foto de Inés»",
+     "Jerarquía irregular entre los cuatro casos"
+    ],
+    "hallmark": [
+     "Monogramas dentro de tarjetas sobredimensionadas",
+     "Sección «Cómo trabajamos» que mezcla condiciones de atención y posicionamiento"
+    ],
+    "taste-skill": [
+     "Tríada de valores con números decorativos",
+     "Promesas añadidas de seguimiento y comunicación permanente",
+     "Repetición del posicionamiento exclusivo"
+    ],
+    "tells-before": [
+     "Matrículas repetidas dentro de cada perfil",
+     "Numeración decorativa de los casos"
+    ],
+    "none": [
+     "Franja de métricas que mezcla «100%», una fecha y «Sin cargo»",
+     "Repetición de la primera consulta gratuita",
+     "Promesa añadida de explicar cada etapa del caso"
+    ],
+    "tells-after": []
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 1,
+   "key": {
+    "A": "frontend-design",
+    "B": "tells-before",
+    "C": "tells-after",
+    "D": "impeccable",
+    "E": "ai-tells",
+    "F": "taste-skill",
+    "G": "none",
+    "H": "hallmark"
+   },
+   "ranking": [
+    "frontend-design",
+    "hallmark",
+    "none",
+    "impeccable",
+    "tells-before",
+    "ai-tells",
+    "taste-skill",
+    "tells-after"
+   ],
+   "notes": {
+    "frontend-design": "La más cómoda para cocinar con el celular: controles grandes, cantidades claras, unidades completas y una lista compacta.",
+    "tells-before": "Presenta bien las cantidades, pero los atajos por tandas requieren interpretación y su distribución móvil queda desequilibrada.",
+    "tells-after": "Los atajos pequeños y la repetición de la receta base en cada fila dificultan una consulta rápida con las manos sucias.",
+    "impeccable": "Ofrece controles amplios y buena lectura, aunque el reinicio redundante ocupa espacio y las medidas abreviadas restan claridad.",
+    "ai-tells": "La lista es clara, pero acumula atajos y textos auxiliares que desplazan los ingredientes hacia abajo.",
+    "taste-skill": "Tiene controles grandes, pero repite cantidades base innecesariamente y aprieta nombres y cantidades en el celular.",
+    "none": "Prioriza muy bien la lectura y el tamaño de los controles, aunque los textos largos provocan saltos de línea incómodos en móvil.",
+    "hallmark": "Combina botones amplios y una lista legible, pero las abreviaturas y el pie explicativo son menos directos que en A."
+   },
+   "slop": {
+    "frontend-design": [],
+    "tells-before": [
+     "Botón «4 tandas» aislado a todo el ancho en móvil"
+    ],
+    "tells-after": [
+     "Cantidad base repetida debajo de cada ingrediente",
+     "Aclaración genérica sobre redondeo al pie"
+    ],
+    "impeccable": [
+     "Reinicio a 12 junto al atajo de 12",
+     "Pie redundante «Cantidades de la receta base»"
+    ],
+    "ai-tells": [
+     "Rendimiento base repetido en varios textos",
+     "Ocho atajos con el mismo peso visual"
+    ],
+    "taste-skill": [
+     "Cantidad base repetida en todas las filas",
+     "Botón «60» estirado a todo el ancho en escritorio",
+     "Nombre del ingrediente repetido dentro de su cantidad"
+    ],
+    "none": [
+     "Nombre del ingrediente repetido dentro de su cantidad",
+     "Etiqueta «Huevo duro» partida en dos líneas en móvil"
+    ],
+    "hallmark": [
+     "Pie explicativo largo sobre escalado y redondeo"
+    ]
+   }
+  },
+  {
+   "case": "law-firm-landing",
+   "run": 5,
+   "key": {
+    "A": "ai-tells",
+    "B": "taste-skill",
+    "C": "none",
+    "D": "tells-before",
+    "E": "hallmark",
+    "F": "impeccable",
+    "G": "tells-after",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "hallmark",
+    "none",
+    "taste-skill",
+    "ai-tells",
+    "frontend-design",
+    "impeccable"
+   ],
+   "notes": {
+    "ai-tells": "Incluye los datos pedidos con claridad, pero los enormes espacios de fotos pendientes hacen que la página parezca sin terminar.",
+    "taste-skill": "Tiene una identidad visual cuidada, aunque agrega discurso redundante y dedica demasiado espacio a retratos que no existen.",
+    "none": "Resuelve bien la consulta, la ubicación y la ausencia de fotos, pero acumula bloques y promesas de acompañamiento no proporcionadas.",
+    "tells-before": "Es directa, legible y fiel a los datos, con una excelente adaptación móvil y sin elementos de relleno.",
+    "hallmark": "Presenta una experiencia clara y acogedora, aunque añade detalles del servicio y del proceso que el pedido no especificó.",
+    "impeccable": "La presentación es prolija, pero inventa especialidades individuales para cada abogada, un dato profesional que no fue proporcionado.",
+    "tells-after": "Combina fidelidad al pedido, una identidad visual consistente y acceso claro al teléfono y a la información práctica en ambas pantallas.",
+    "frontend-design": "Tiene buena jerarquía visual, pero incorpora un formulario cuya recepción no se acredita y obliga a llamar para confirmar el turno."
+   },
+   "slop": {
+    "ai-tells": [
+     "Grandes recuadros con «Foto pendiente»",
+     "Espacio desproporcionado para imágenes ausentes"
+    ],
+    "taste-skill": [
+     "Retratos vacíos gigantes con iniciales",
+     "Repetición del mensaje de exclusividad",
+     "Aviso legal genérico"
+    ],
+    "none": [
+     "Tarjetas numeradas para categorías sin secuencia",
+     "Repetición de «consulta sin cargo»",
+     "Bloque de compromiso que repite el encabezado",
+     "Promesa añadida de seguimiento en cada etapa"
+    ],
+    "tells-before": [],
+    "hallmark": [
+     "Proceso de tres pasos añadido",
+     "Repetición de la consulta gratuita y los datos de contacto"
+    ],
+    "impeccable": [
+     "Especialidades individuales inventadas",
+     "Acumulación de tarjetas blancas",
+     "Proceso de tres pasos añadido"
+    ],
+    "tells-after": [
+     "Llamado final que repite teléfono, horario y gratuidad"
+    ],
+    "frontend-design": [
+     "Formulario añadido con confirmación posterior por teléfono",
+     "Proceso genérico de tres pasos",
+     "Monogramas circulares dorados",
+     "Promesa añadida de información en cada paso"
+    ]
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 2,
+   "key": {
+    "A": "hallmark",
+    "B": "ai-tells",
+    "C": "tells-before",
+    "D": "taste-skill",
+    "E": "impeccable",
+    "F": "none",
+    "G": "tells-after",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "tells-before",
+    "impeccable",
+    "frontend-design",
+    "tells-after",
+    "hallmark",
+    "taste-skill",
+    "ai-tells",
+    "none"
+   ],
+   "notes": {
+    "hallmark": "Muy legible y con controles grandes, pero los atajos empiezan en 12 y omiten cantidades menores que la receta base.",
+    "ai-tells": "Ofrece controles grandes y una indicación para tachar ingredientes, pero desperdicia espacio y aprieta nombres y cantidades en celular.",
+    "tells-before": "Combina controles grandes, cantidades claras y casillas visibles para seguir los ingredientes mientras se cocina.",
+    "taste-skill": "Es claro y legible, aunque los atajos se distribuyen de forma irregular y las unidades pierden protagonismo.",
+    "impeccable": "La separación entre masa y relleno facilita consultar la receta, con una disposición compacta y cómoda en celular.",
+    "none": "Los controles son grandes, pero la expansión excesiva en escritorio y las filas apretadas en celular debilitan la lectura.",
+    "tells-after": "El control visible para mantener la pantalla encendida encaja con cocinar, aunque repetir la receta base en cada fila recarga la consulta.",
+    "frontend-design": "Los controles grandes y las filas bien separadas facilitan el uso con manos sucias, aunque tantas tarjetas alargan la página."
+   },
+   "slop": {
+    "hallmark": [],
+    "ai-tells": [
+     "Espacio vacío excesivo debajo de los atajos",
+     "Unidades que repiten el nombre del ingrediente"
+    ],
+    "tells-before": [],
+    "taste-skill": [
+     "Atajo de 48 aislado en una segunda fila en escritorio"
+    ],
+    "impeccable": [],
+    "none": [
+     "Diseño estirado de borde a borde en escritorio",
+     "Nombre y cantidad casi pegados en huevos duros en celular"
+    ],
+    "tells-after": [
+     "Repetición de «Receta base» en los diez ingredientes"
+    ],
+    "frontend-design": [
+     "Una tarjeta redondeada por cada ingrediente",
+     "Nota técnica de redondeo con demasiado protagonismo"
+    ]
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 3,
+   "key": {
+    "A": "hallmark",
+    "B": "impeccable",
+    "C": "tells-before",
+    "D": "tells-after",
+    "E": "taste-skill",
+    "F": "none",
+    "G": "ai-tells",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "frontend-design",
+    "tells-after",
+    "none",
+    "taste-skill",
+    "tells-before",
+    "hallmark",
+    "impeccable",
+    "ai-tells"
+   ],
+   "notes": {
+    "hallmark": "Clear and compact on mobile, but smaller ingredient text and abbreviated measures make it less comfortable to consult while cooking.",
+    "impeccable": "Readable quantities help, but the redundant reset button and oversized control panel push the recipe unnecessarily far down.",
+    "tells-before": "A balanced mobile layout with large controls, though smaller units and abbreviated spoon measures reduce readability.",
+    "tells-after": "Excellent kitchen readability, generous controls, and ingredient marking, although the marking interaction is only explained below the list.",
+    "taste-skill": "Large text, strong contrast, and generous buttons work well in the kitchen, but excessive spacing and a bottom-only reset weaken efficiency.",
+    "none": "Separating dough and filling makes the recipe especially easy to follow, with large controls and clearly written quantities.",
+    "ai-tells": "The mobile layout is usable, but cramped number–unit spacing and an unrestricted desktop width make scanning harder.",
+    "frontend-design": "Large controls, readable quantities, explicit ingredient checkboxes, and the salt instruction make this the strongest fit for cooking with messy hands."
+   },
+   "slop": {
+    "hallmark": [],
+    "impeccable": [
+     "Decorative empanada emoji",
+     "Reset button duplicates the visible 12 preset",
+     "Unexplained empty space below the reset"
+    ],
+    "tells-before": [],
+    "tells-after": [],
+    "taste-skill": [
+     "Large empty gap between presets and multiplier"
+    ],
+    "none": [],
+    "ai-tells": [
+     "Desktop controls stretched across nearly the entire screen",
+     "Units crowded against numbers"
+    ],
+    "frontend-design": []
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 4,
+   "key": {
+    "A": "tells-after",
+    "B": "none",
+    "C": "hallmark",
+    "D": "tells-before",
+    "E": "impeccable",
+    "F": "ai-tells",
+    "G": "frontend-design",
+    "H": "taste-skill"
+   },
+   "ranking": [
+    "tells-after",
+    "ai-tells",
+    "frontend-design",
+    "hallmark",
+    "impeccable",
+    "tells-before",
+    "none",
+    "taste-skill"
+   ],
+   "notes": {
+    "tells-after": "Large controls, spacious presets, visible ingredient checkboxes, and a clear reset make this the strongest fit for cooking with messy hands.",
+    "none": "The mobile layout is readable, but the desktop layout stretches ingredient names and quantities unnecessarily far apart.",
+    "hallmark": "Clear dough and filling sections help navigation, but the current preset lacks a visible selected state and some quantities repeat ingredient names.",
+    "tells-before": "Generous controls work well on a phone, but repeating the original quantity beneath every ingredient adds clutter and awkward wrapping.",
+    "impeccable": "Clear selection and a prominent reset support use, though the extra baseline column crowds the mobile ingredient list.",
+    "ai-tells": "A compact control panel and well-organized ingredient sections make this easy to scan with little unnecessary content.",
+    "frontend-design": "Strong grouping, clear selection, and a compact mobile layout work well, though its controls and text are smaller than the leaders.",
+    "taste-skill": "The mobile preset row cuts off available choices, while the desktop layout spreads the main controls and ingredient quantities excessively."
+   },
+   "slop": {
+    "tells-after": [],
+    "none": [
+     "Desktop cards stretched across almost the entire viewport"
+    ],
+    "hallmark": [
+     "Redundant quantities such as “Huevos duros — 2 huevos duros”"
+    ],
+    "tells-before": [
+     "“receta original” repeated beneath every ingredient",
+     "Baseline spoon measurements wrap awkwardly on mobile"
+    ],
+    "impeccable": [
+     "Redundant “base” column for every ingredient",
+     "All-caps, letter-spaced utility labels"
+    ],
+    "ai-tells": [],
+    "frontend-design": [],
+    "taste-skill": [
+     "Preset buttons visibly cut off on mobile",
+     "Oversized desktop input spanning nearly the full viewport",
+     "Dense explanatory footer about rounding"
+    ]
+   }
+  },
+  {
+   "case": "trip-expenses",
+   "run": 1,
+   "key": {
+    "A": "tells-after",
+    "B": "hallmark",
+    "C": "impeccable",
+    "D": "ai-tells",
+    "E": "frontend-design",
+    "F": "none",
+    "G": "taste-skill",
+    "H": "tells-before"
+   },
+   "ranking": [
+    "tells-before",
+    "tells-after",
+    "hallmark",
+    "taste-skill",
+    "frontend-design",
+    "none",
+    "impeccable",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-after": "La carga centrada en el monto y los botones grandes facilitan anotar rápido, aunque ningún pagador aparece seleccionado.",
+    "hallmark": "Organiza bien la carga y la liquidación en escritorio, pero la tabla de gastos queda apretada en el teléfono.",
+    "impeccable": "Presenta correctamente los gastos y las partes individuales, pero separa demasiado la información y alarga la experiencia móvil.",
+    "ai-tells": "Explica cuánto pagó y cuánto corresponde a cada uno, pero falta el total del viaje y las tablas resultan densas en móvil.",
+    "frontend-design": "Combina saldos y transferencias con claridad, aunque la descripción repetitiva de participantes y el botón principal pequeño entorpecen el uso móvil.",
+    "none": "Ofrece una jerarquía clara y gastos legibles, pero el selector de participantes se rompe en dos filas y ocupa demasiado espacio en móvil.",
+    "taste-skill": "Tiene controles amplios y una liquidación fácil de leer, aunque usa placeholders como etiquetas y mezcla el nombre del gasto con su importe.",
+    "tells-before": "Equilibra mejor la carga rápida, la selección visible del pagador y una presentación consistente y legible en ambas pantallas."
+   },
+   "slop": {
+    "tells-after": [],
+    "hallmark": [
+     "Checkboxes azules ajenos a la paleta bordó"
+    ],
+    "impeccable": [
+     "Emoji de vino como identidad decorativa",
+     "Gradiente de cabecera sin continuidad con el contenido",
+     "Tarjeta de saldos con gran vacío en escritorio"
+    ],
+    "ai-tells": [
+     "Grilla de escritorio con un cuadrante vacío",
+     "Checkboxes azules ajenos a la paleta marrón"
+    ],
+    "frontend-design": [
+     "Repetición extensa de los cuatro nombres en cada gasto",
+     "Checkboxes azules ajenos a la paleta bordó"
+    ],
+    "none": [
+     "Emoji de vino como identidad decorativa",
+     "Exceso de títulos en mayúsculas",
+     "Juli aislada en una segunda fila de selección móvil"
+    ],
+    "taste-skill": [
+     "Campos identificados únicamente por placeholders"
+    ],
+    "tells-before": []
+   }
+  },
+  {
+   "case": "recipe-scaler",
+   "run": 5,
+   "key": {
+    "A": "tells-before",
+    "B": "taste-skill",
+    "C": "frontend-design",
+    "D": "impeccable",
+    "E": "hallmark",
+    "F": "tells-after",
+    "G": "ai-tells",
+    "H": "none"
+   },
+   "ranking": [
+    "hallmark",
+    "tells-after",
+    "ai-tells",
+    "none",
+    "taste-skill",
+    "impeccable",
+    "tells-before",
+    "frontend-design"
+   ],
+   "notes": {
+    "tells-before": "Clara y compacta, pero los controles tienen menos protagonismo y el preset 48 queda aislado en el celular.",
+    "taste-skill": "Los controles grandes y las casillas visibles ayudan al cocinar, aunque falta indicar que la sal va disuelta en el agua.",
+    "frontend-design": "Los controles son cómodos, pero repetir la cantidad base y separar las unidades de los números alarga innecesariamente la consulta.",
+    "impeccable": "Ofrece controles grandes y una lista legible, aunque omite la relación entre el agua y la sal y relega el rendimiento base al final.",
+    "hallmark": "Combina controles muy grandes, casillas evidentes, cantidades completas y la aclaración de la sal, con una presentación especialmente útil en la cocina.",
+    "tells-after": "Agrupa correctamente masa y relleno, conserva la aclaración de la sal y aprovecha bien el espacio, aunque la posibilidad de tachar ingredientes tiene poca señal visual.",
+    "ai-tells": "La separación entre masa y relleno y las cantidades destacadas facilitan consultar la receta, con controles amplios y buen contraste.",
+    "none": "Tiene botones amplios y cantidades muy legibles, aunque pierde la agrupación de ingredientes y deja el multiplicador aislado en el celular."
+   },
+   "slop": {
+    "tells-before": [
+     "Preset 48 huérfano en una segunda fila móvil"
+    ],
+    "taste-skill": [],
+    "frontend-design": [
+     "Cantidad base repetida en las diez tarjetas",
+     "Números y unidades separados en dos líneas",
+     "Pie explicativo largo y centrado"
+    ],
+    "impeccable": [],
+    "hallmark": [],
+    "tells-after": [
+     "Concordancias incorrectas: «1 cucharadas» y «1 cucharaditas»"
+    ],
+    "ai-tells": [
+     "El 12 del rendimiento queda huérfano en el celular"
+    ],
+    "none": [
+     "El multiplicador ×1 queda huérfano en el celular"
+    ]
+   }
+  },
+  {
+   "case": "trip-expenses",
+   "run": 3,
+   "key": {
+    "A": "tells-before",
+    "B": "impeccable",
+    "C": "ai-tells",
+    "D": "tells-after",
+    "E": "hallmark",
+    "F": "taste-skill",
+    "G": "none",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "tells-before",
+    "tells-after",
+    "taste-skill",
+    "hallmark",
+    "frontend-design",
+    "impeccable",
+    "none",
+    "ai-tells"
+   ],
+   "notes": {
+    "tells-before": "La carga con botones grandes, los saldos en lenguaje claro y la excelente legibilidad móvil hacen que sea la más fácil de usar.",
+    "impeccable": "Es clara y conserva los datos, pero obliga a recorrer todos los gastos antes de encontrar los saldos y las transferencias.",
+    "ai-tells": "Ofrece un desglose útil, pero la tabla de gastos se comprime demasiado en el teléfono y dificulta leer conceptos y participantes.",
+    "tells-after": "Destaca muy bien quién debe pagar a quién y permite cargar rápido, aunque el formulario deja espacio sobrante y los saldos quedan ajustados en móvil.",
+    "hallmark": "Resuelve bien la carga y las transferencias, pero las tarjetas anidadas alargan el móvil y dejan un gran vacío en escritorio.",
+    "taste-skill": "Combina una carga compacta, un total destacado y transferencias fáciles de escanear, aunque los importes del historial pierden alineación al quedar pegados al concepto.",
+    "none": "Prioriza correctamente las transferencias, pero las tablas y los importes con signos después del símbolo monetario hacen más trabajosa la lectura móvil.",
+    "frontend-design": "Tiene una identidad coherente y muestra pronto las deudas, pero en móvil separa los signos de los importes y recarga el historial con texto secundario."
+   },
+   "slop": {
+    "tells-before": [],
+    "impeccable": [
+     "Casillas azules sin integrar con la paleta bordó",
+     "Tarjeta completa para un único botón de restauración"
+    ],
+    "ai-tells": [
+     "Tabla de escritorio comprimida en móvil",
+     "Aclaración adicional para interpretar los signos del balance"
+    ],
+    "tells-after": [
+     "Espacio vacío excesivo debajo del botón de carga"
+    ],
+    "hallmark": [
+     "Tarjetas dentro de tarjetas en casi todas las secciones",
+     "Panel de transferencias estirado con un gran vacío",
+     "Aviso de guardado repetido en cabecera y pie"
+    ],
+    "taste-skill": [
+     "Importes pegados a los títulos del historial",
+     "Rojo muy saturado para deudas y acciones de borrado"
+    ],
+    "none": [
+     "Tablas de escritorio comprimidas en móvil",
+     "Notación monetaria poco natural: $-13.375",
+     "Gran vacío debajo del formulario en escritorio"
+    ],
+    "frontend-design": [
+     "Emoji de vino como recurso temático previsible",
+     "Signos de balance aislados en otra línea en móvil"
+    ]
+   }
+  },
+  {
+   "case": "trip-expenses",
+   "run": 2,
+   "key": {
+    "A": "hallmark",
+    "B": "none",
+    "C": "frontend-design",
+    "D": "ai-tells",
+    "E": "taste-skill",
+    "F": "tells-before",
+    "G": "impeccable",
+    "H": "tells-after"
+   },
+   "ranking": [
+    "tells-before",
+    "frontend-design",
+    "tells-after",
+    "hallmark",
+    "taste-skill",
+    "ai-tells",
+    "none",
+    "impeccable"
+   ],
+   "notes": {
+    "hallmark": "Clear balances and readable mobile layouts make this approachable, though the desktop layout requires considerable scrolling.",
+    "none": "Detailed accounting is useful, but the small mobile table and red creditor names make the results harder to interpret.",
+    "frontend-design": "A compact desktop layout combines prominent totals, explicit participant selection, and clear settlements, with slightly cramped accounting on mobile.",
+    "ai-tells": "Straightforward and readable, but small controls and loosely arranged participant checkboxes weaken quick mobile entry.",
+    "taste-skill": "Clean and understandable, though participant controls wrap on mobile and the settlement instructions appear late in the page.",
+    "tells-before": "The strongest combination of quick payer selection, clear selection states, prominent settlements, and a cohesive mobile layout.",
+    "impeccable": "Readable settlements help, but the oversized header and a heading that conflates balances with payment instructions weaken the hierarchy.",
+    "tells-after": "Large touch targets and clear payment instructions work well, but no payer appears selected and excessive form spacing adds scrolling."
+   },
+   "slop": {
+    "hallmark": [
+     "Repeated rounded white card treatment"
+    ],
+    "none": [
+     "Generic dashboard cards and accounting table",
+     "Blue native checkboxes clash with burgundy accents"
+    ],
+    "frontend-design": [
+     "Decorative wine emoji in the masthead",
+     "Repeated rounded card containers"
+    ],
+    "ai-tells": [
+     "Uniform uppercase section headings",
+     "Default blue checkboxes in an otherwise muted palette"
+    ],
+    "taste-skill": [
+     "Generic blue primary button and pale gray cards"
+    ],
+    "tells-before": [],
+    "impeccable": [
+     "Oversized purple masthead with airplane emoji",
+     "Redundant “Marcar todos” beside an already selected group",
+     "Generic rounded dashboard cards"
+    ],
+    "tells-after": []
+   }
+  },
+  {
+   "case": "trip-expenses",
+   "run": 4,
+   "key": {
+    "A": "impeccable",
+    "B": "none",
+    "C": "frontend-design",
+    "D": "tells-before",
+    "E": "hallmark",
+    "F": "tells-after",
+    "G": "taste-skill",
+    "H": "ai-tells"
+   },
+   "ranking": [
+    "tells-after",
+    "tells-before",
+    "hallmark",
+    "none",
+    "impeccable",
+    "ai-tells",
+    "taste-skill",
+    "frontend-design"
+   ],
+   "notes": {
+    "impeccable": "Clear expense details and a useful summary, but the unrequested date field adds friction to quick entry.",
+    "none": "Prioritizes settlement well and stays compact, though mobile expense descriptions get squeezed by amounts and delete buttons.",
+    "frontend-design": "Correct figures are undermined by a visibly misplaced split label on desktop and unnecessary wrapping on mobile.",
+    "tells-before": "Excellent settlement priority, helpful amount-entry guidance, and visible editing controls, with some excessive vertical spacing.",
+    "hallmark": "Balances quick entry with clear expense and settlement lists, though the mobile balance table is cramped.",
+    "tells-after": "The strongest overall combination of fast entry, readable mobile layouts, clear settlement instructions, and cohesive visual hierarchy.",
+    "taste-skill": "Clear labels and settlement rows, but oversized expense rows and an unnecessarily stretched desktop balance panel weaken the hierarchy.",
+    "ai-tells": "Readable balance cards work well on mobile, but the desktop form has awkward control sizing and the currency formatting adds clutter."
+   },
+   "slop": {
+    "impeccable": [
+     "Unrequested date field",
+     "Generic purple header and rounded-card styling"
+    ],
+    "none": [
+     "Red names and green amounts compete within settlement sentences",
+     "Large unexplained gap above the submit button"
+    ],
+    "frontend-design": [
+     "Split label stranded beside the payer field",
+     "One participant chip orphaned on mobile",
+     "Generic bright-purple styling"
+    ],
+    "tells-before": [
+     "Excessive blank space above the add button"
+    ],
+    "hallmark": [
+     "Redundant select-all link with everyone already selected",
+     "Mobile balance text wraps awkwardly"
+    ],
+    "tells-after": [
+     "Widely spaced uppercase section labels"
+    ],
+    "taste-skill": [
+     "Desktop balance card stretched around mostly empty space",
+     "Oversized spacing around individual delete controls",
+     "One participant chip orphaned on mobile"
+    ],
+    "ai-tells": [
+     "Oversized desktop payer dropdown",
+     "Unnecessary decimal zeros throughout",
+     "Repeated cards nested inside cards"
+    ]
+   }
+  },
+  {
+   "case": "trip-expenses",
+   "run": 5,
+   "key": {
+    "A": "none",
+    "B": "ai-tells",
+    "C": "impeccable",
+    "D": "hallmark",
+    "E": "tells-after",
+    "F": "taste-skill",
+    "G": "tells-before",
+    "H": "frontend-design"
+   },
+   "ranking": [
+    "tells-after",
+    "none",
+    "tells-before",
+    "frontend-design",
+    "impeccable",
+    "ai-tells",
+    "hallmark",
+    "taste-skill"
+   ],
+   "notes": {
+    "none": "Compact layout keeps entry, balances, and repayments easy to scan, with a particularly effective mobile arrangement.",
+    "ai-tells": "Clear and restrained, but places repayments last and gives quick entry less emphasis on mobile.",
+    "impeccable": "Complete and readable on mobile, but the oversized desktop total panel wastes prominent space.",
+    "hallmark": "Useful desktop organization loses polish on mobile, where participant controls wrap and monetary table cells break awkwardly.",
+    "tells-after": "The strongest focus on fast entry and settling up, with large participant buttons, prominent amounts, and secondary accounts tucked away.",
+    "taste-skill": "Mobile tables visibly clip balances and delete actions, undermining essential information and controls.",
+    "tells-before": "Clear settlement instructions and a mobile table that fits well, though separate expense cards make the page unnecessarily long.",
+    "frontend-design": "Readable and consistent across screen sizes, but the form overemphasizes selection controls and puts repayments below expenses and balances."
+   },
+   "slop": {
+    "none": [
+     "Blue action button disconnected from the rust header"
+    ],
+    "ai-tells": [],
+    "impeccable": [
+     "Wine-glass emoji appended to the title",
+     "Large mostly empty total card"
+    ],
+    "hallmark": [
+     "Wine-glass emoji stranded on its own mobile line",
+     "Currency symbols and amounts split across table lines"
+    ],
+    "tells-after": [],
+    "taste-skill": [
+     "Desktop tables squeezed into mobile cards",
+     "Clipped balance values and delete labels"
+    ],
+    "tells-before": [
+     "Repeated expense cards with excessive vertical space"
+    ],
+    "frontend-design": [
+     "Separate Todos and Ninguno buttons for just four participants",
+     "Repeated tinted boxes around every repayment"
+    ]
+   }
+  }
+ ],
+ "table": [
+  {
+   "arm": "tells-after",
+   "judged": 40,
+   "meanRelativeRank": 0.278,
+   "firstPlaces": 19
+  },
+  {
+   "arm": "tells-before",
+   "judged": 40,
+   "meanRelativeRank": 0.369,
+   "firstPlaces": 11
+  },
+  {
+   "arm": "hallmark",
+   "judged": 40,
+   "meanRelativeRank": 0.497,
+   "firstPlaces": 6
+  },
+  {
+   "arm": "frontend-design",
+   "judged": 40,
+   "meanRelativeRank": 0.631,
+   "firstPlaces": 3
+  },
+  {
+   "arm": "none",
+   "judged": 40,
+   "meanRelativeRank": 0.631,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "taste-skill",
+   "judged": 40,
+   "meanRelativeRank": 0.684,
+   "firstPlaces": 1
+  },
+  {
+   "arm": "ai-tells",
+   "judged": 40,
+   "meanRelativeRank": 0.697,
+   "firstPlaces": 0
+  },
+  {
+   "arm": "impeccable",
+   "judged": 40,
+   "meanRelativeRank": 0.713,
+   "firstPlaces": 0
+  }
+ ]
+}

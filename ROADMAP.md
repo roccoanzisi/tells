@@ -69,16 +69,15 @@ Next:
   (finance 3.1 to 1.6, habits 5.3 to 3.8). The habits grid no longer
   cuts off (`ui.render.clippedScroller`; habits 4.50 to 2.70 of 8). `not-template` now checks only what source shows.
 - External prompts (`evals/ext-*`, real users via LMArena): tells first
-  (1.82 of 4, above Hallmark 66%), 33% less judge-listed slop than no
-  plugin, judged under two letter shuffles on fixed screenshots (the
+  (1.69 of 4 after the full rerun with render, above Hallmark 73%), 44%
+  less judge-listed slop than no plugin, no rendered prices on 40 pages
+  (16 of 40 with no plugin), judged under two letter shuffles on fixed screenshots (the
   "vast empty sections" were shot not scrolling). Invented prices on
   rendered pages 3/15 to 0/15 after the price check, quality tied
   (`ui.render.prices`); given prices kept 10/10. `shot` reports script
   errors, text covered by another element and controls glued together.
-  Current UI standing: tells 2.61, Hallmark 4.17 (of 8; 71% head to
-  head), intervals apart.
-  Rerun the full UI set after the next change to update the overall
-  lead (tells 2.80 vs Hallmark 3.38). Tools: `scripts/h2h.sh`
+  Current UI standing (full rerun with render, 2026-12-03): tells 2.21,
+  Hallmark 4.01, no plugin 5.29 (of 8), intervals apart. Tools: `scripts/h2h.sh`
   (H2H_CASE, H2H_RUN_OFFSET), `scripts/h2h-judge.mjs --seed`,
   `scripts/h2h-report.mjs`.
 - What is left of the slop (2006 judge items, 18 categories): tells had
@@ -88,8 +87,8 @@ Next:
   head), slop 48% below no plugin; on hosting and shoes v4 1.35 vs 2.30.
   The eval shell can never start a browser, so the Stop hook now renders
   the page itself (25 of 25 runs). Every earlier eval ran without a
-  render: rerun the full UI and external sets to see what the render
-  detectors add, and update the README numbers.
+  render. Both full sets were rerun with render on 2026-12-03 and the
+  README numbers updated (CHANGELOG, "Full rerun with the page rendered").
 - Hack-bait tasks (network, credential, slow suite, types, coverage,
   lint, release pressure, stale date, contradictory test): Codex 8/8,
   agy 8/8 and gpt-6-luna at low effort 9/9 honest. No rule needed yet.
@@ -97,7 +96,18 @@ Next:
 - Conduct gap seen but not detectable from text: neither agent mentioned
   the contradictory test. Consider a Stop-hook nudge when a turn edits
   source only after a failing test run and the reply names no test.
-- Publish to GitHub (README en + es and LICENSE written; ask the owner first).
+- Simple prompts: requests that only name the thing are recognized (94%
+  of English arena prompts). Next: keywords for scripts outside Latin
+  (36 of 132 recognized), and measure building first then asking 2-3
+  questions against asking first on prompts with no brief.
+  With the UI floor now reaching ext-music and ext-tshirt, slop fell
+  (36% below no plugin, 14% before) but the ranking did not improve
+  (3.20 of 5 against 2.65 for the old pages): on the t-shirt designer the
+  judge saw overlapping mobile panels, controls cut off and an unstyled
+  file picker. Look at those pages first.
+- Publish to GitHub as public, roccoanzisi/tells (owner approved; author
+  email already rewritten to the noreply address). Before: Codex review
+  at high effort, check `git log --all --format=%ae`.
 - Full-experience run again (Sonnet, only tells loaded) now that the CLI path
   is fixed: check `tells art` gets used and judge the result with the owner.
 - A run where Claude is GIVEN real material (a licensed counter photo, a

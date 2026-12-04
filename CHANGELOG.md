@@ -931,3 +931,57 @@ for writing. Languages outside `langs` are still not recognized, on purpose.
 Two of the eight external cases were affected: `ext-music` got no floor at
 all and `ext-tshirt` only the prose floor, so the external numbers in this
 file were measured without the UI floor on those two.
+
+## Full rerun with the page rendered (2026-12-03)
+
+Every earlier eval ran without a render (see above). Both sets were rerun
+with the Stop hook rendering the pages, same model (Haiku), five runs per
+case, judged blind by Codex under two letter shuffles. Run data no longer
+fits in the plugin directory (`claude plugin eval` refuses more than 20000
+entries), so it lives outside the repo, linked as `corpus/h2h-runs`.
+
+UI set, eight cases, mean rank of 8 (`report-full-ui.json`):
+
+| Arm | Mean rank | 95% | Slop vs no plugin |
+|---|---|---|---|
+| tells | 2.21 | 1.77–2.70 | 63% fewer |
+| tells, previous commit's pages | 2.84 | 2.24–3.48 | 66% fewer |
+| Hallmark | 4.01 | 3.38–4.66 | 35% fewer |
+| frontend-design | 5.03 | 4.38–5.63 | 4% fewer |
+| no plugin | 5.29 | 4.78–5.79 | |
+
+The README had tells 2.61 and Hallmark 4.17. Slop per page did not drop
+against the previous pages (1.16 items against 1.06); the gain is in the
+ranking.
+
+External set, the eight LMArena prompts, mean rank of 4
+(`report-full-ext.json`): tells 1.69 (1.41–2.00), Hallmark 2.31,
+frontend-design 2.85, no plugin 3.15, against 1.82, 2.29, 2.96 and 2.92
+before. tells ranks above Hallmark in 73% of rankings, above no plugin in
+81%. Judge-listed slop per result: tells 2.51, Hallmark 3.29, no plugin
+4.53, 44% fewer than no plugin (33% before). The judge picked the same
+winner under new letters in 80% of 40 pairs.
+
+Rendered prices on the external pages, none of which the prompts gave:
+0 of 40 tells pages, 16 of 40 pages made with no plugin.
+
+These external tells pages were made before the simple-prompt change, so
+`ext-music` and `ext-tshirt` ran without the UI floor. Both were
+rerun with the new classifier (five runs each, the UI floor now reaches
+them) and judged against the same rivals' pages and the old tells pages
+(`report-cls.json`, 20 rankings of 5):
+
+| Arm | ext-music | ext-tshirt | Both | Slop vs no plugin |
+|---|---|---|---|---|
+| tells, UI floor | 2.80 | 3.60 | 3.20 | 36% fewer |
+| tells, no UI floor | 2.60 | 2.70 | 2.65 | 14% fewer |
+| Hallmark | 3.50 | 2.60 | 3.05 | 14% fewer |
+| frontend-design | 2.60 | 3.20 | 2.90 | 12% fewer |
+| no plugin | 3.50 | 2.90 | 3.20 | |
+
+The floor cut judge-listed slop (1.85 items per result against 2.50) but
+did not win the ranking, and on the t-shirt designer it lost: the judge
+saw mobile control panels overlapping the shirt, desktop controls cut
+off at the bottom, an unstyled file picker and a generic "Your text"
+starter. Intervals overlap (20 rankings); worth a closer look before
+building on it.
