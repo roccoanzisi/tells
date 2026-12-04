@@ -1035,3 +1035,22 @@ Also seen: after the Stop hook's self-review, the final reply of all
 seven runs no longer had the questions (they were in an earlier message of
 the same turn), and some replies answered the render as "your image". Not
 fixed in this round.
+
+## The final reply keeps the questions (2026-12-04)
+
+The Stop hook's last review step said "Then reply, with one line on what
+the review changed". Models took the review and its screenshots as coming
+from the user, and the final reply was about the review. It now says the
+user did not send the review and will not see it, and that the final reply
+keeps what the user needs from the previous one, questions word for word.
+
+Same `nb-*` cases, build first, Haiku, 16 runs each:
+
+| | Before | After |
+|---|---|---|
+| Runs with questions for the user anywhere | 7 | 10 |
+| Runs whose final reply has them | 0 | 10 |
+| Replies treating the render as the user's ("your image") | 4 | 0 |
+| Pages with rendered prices | 0 | 0 |
+
+Pages were not judged again: the change is to the reply, not the page.

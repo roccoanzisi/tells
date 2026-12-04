@@ -101,8 +101,8 @@ Next:
   Japanese, Korean, Russian, Arabic and Persian too (116 of 132). With no
   brief, tells now builds first and ends with up to three questions
   (measured against asking first, CHANGELOG "Build first").
-  Open: the Stop hook's self-review made the final reply answer the
-  render as if the user had sent it, and drop those questions.
+  The final reply keeps those questions after the Stop hook's review
+  (0 of 16 runs before, 10 of 16 after).
   With the UI floor now reaching ext-music and ext-tshirt, slop fell
   (36% below no plugin, 14% before) but the ranking did not improve
   (3.20 of 5 against 2.65 for the old pages): on the t-shirt designer the
